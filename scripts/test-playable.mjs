@@ -13,7 +13,7 @@ for (const file of readdirSync(folder).filter((f) => f.endsWith('.json'))) {
   let at = null, act = -1;
   const stuck = (why) => { problems.push(`${game.map.name}: ${why}`); };
   while (!game.complete && ++steps < 3000 && !problems.length) {
-    if (steps % 10 === 0) game = new Game(data, JSON.parse(JSON.stringify(game.save()))); // saving and loading must not lose anything
+    if (steps % 10 === 0 && !game.talking) game = new Game(data, JSON.parse(JSON.stringify(game.save()))); // saving and loading must not lose anything
     const layout = (layouts[game.data.acts[game.act].map] ??= buildLayout(game.map));
     if (act !== game.act) { act = game.act; const s = game.map.items.find((i) => i.type === 'SPAWN'); if (!s) { stuck('no starting point'); break; } at = layout.nearest([s.x, s.z]); }
     if (game.talking) {

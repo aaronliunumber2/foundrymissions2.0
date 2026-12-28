@@ -130,8 +130,8 @@ function convert(id, tree, options) {
     for (const [cid, c] of components) {
       const place = child(c, 'Placement');
       const type = raw(c, 'Type') ?? 'SPAWN';
-      if (raw(place, 'MapName') !== mapId || !raw(place, 'Position') || ['ACTOR', 'DIALOG_TREE', 'RESPAWN', 'PATROL_POINT', 'WHOLE_MAP'].includes(type)) continue;
-      const [x, y, z] = raw(place, 'Position').split(',').map((n) => Math.round(Number(n) * 10) / 10);
+      if (raw(place, 'MapName') !== mapId || ['ACTOR', 'DIALOG_TREE', 'RESPAWN', 'PATROL_POINT', 'WHOLE_MAP'].includes(type)) continue;
+      const [x, y, z] = (raw(place, 'Position') ?? '0,0,0').split(',').map((n) => Math.round(Number(n) * 10) / 10);
       const members = ids(raw(c, 'ChildIDs')).map((n) => raw(child(components.get(n), 'Placement'), 'Position')).filter(Boolean).map((p) => p.split(',').map((n) => Math.round(Number(n) * 10) / 10)).map((p) => [p[0], p[2]]);
       items.push({
         id: cid, type, name: text(c, 'VisibleName').replace(/ #\d+$/, '').replace(type === 'KILL' ? /(?: enemy)? (squad(?:ron)?)\b.*/i : /$^/, ' $1'), x, z, y, rot: Math.round(Number(raw(place, 'Rotation') ?? 0)),

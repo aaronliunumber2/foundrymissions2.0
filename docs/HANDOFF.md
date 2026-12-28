@@ -63,34 +63,24 @@ Outdoor ground maps have no style yet and come out as `rooms`.
 
 On 2026-12-28 the converter and the playthrough test were run on a scratch copy with all 60 missions that are in both `missions.json` and `MissionExports`.
 
-| Version | Play through | Fail | Don't convert |
-|---|---|---|---|
-| As committed | 21 | 34 | 5 |
-| With fix 1 | 38 | 17 | 5 |
-| With fixes 1 and 2 | 43 | 12 | 5 |
+**44 play through, 11 fail and 5 don't convert.** A pass means the rules work and everything can be reached. It says nothing about whether a map looks right, and no friendly squads had been marked.
 
-A pass means the rules work and everything can be reached. It says nothing about whether a map looks right, and no friendly squads had been marked.
-
-**Fixes 1 and 2 are not in the repo.** Neither affects finishing "The Great Escape".
-
-1. **Test:** `test-playable.mjs` saves and reloads every 10 steps, which restarts any long conversation forever. Change the condition to `if (steps % 10 === 0 && !game.talking)`.
-2. **Converter:** `build-playable.mjs` skips components with no `Position`. Remove `!raw(place, 'Position') ||` from the check, and read the position as `(raw(place, 'Position') ?? '0,0,0')`.
-
-**Still failing after both**
+**Still failing**
 
 | Problem | Missions |
 |---|---|
-| Don't convert: the first objective is in the normal game world, so it has no map | 10, 42, 43, 47, 48. Mission 2138 also has such objectives |
+| Don't convert: the first objective is in the normal game world, so it has no map | Remains of the DaiMon (10), Kai Hard (42), Mind Games (43), The Honour of Profit (47), The Mysteries of Pon Farr (48). Honor of Ferasa (2138) also has such objectives |
 | "Forcefield can be walked around": the layout doesn't close off the gap. The first three can still be finished | Ghosts of the Polmar Ree, Starfleet Experimentation, The Galaxy's Fair, Duritanium Man |
 | Can't get to an objective, probably because of a force field | AA: Adrift, Duritanium Man, Shore Leave Under Siege, The Improbable Bulk |
 | The target never appears. In Honor of Ferasa the person isn't on that map; the others weren't looked into | Honor of Ferasa, The Anger in the Sky, Wibbly Wobbly Timey Wimey |
 | The test goes round in circles; not looked into | Valley of the Shadow 1 |
-| Took over 20 seconds; not looked into | [AEI] Lightning in a Bottle |
+
+[AEI] Lightning in a Bottle passes, but takes about 35 seconds to test. Not looked into.
 
 ## Good next steps
 
 1. Ask the owner what playtest feedback has come in on Discord.
-2. Apply fixes 1 and 2, then handle objectives in the normal game world.
+2. Handle objectives in the normal game world.
 3. Before enabling a mission: mark its friendly squads, look at every map, and run the test. Raise its `version` whenever its data changes, so old saves aren't loaded.
 4. Consider combining what different missions placed on the same stock map. The 303 ready-made maps use only 121 different layouts, so this could give much better floor plans. Not tried.
 5. Use asset names for better icons: `node scripts/export.mjs names` lists 458 of them.
