@@ -51,7 +51,7 @@ npm run playable   # rebuild public/play/*.json from ../MissionExports
 npm run test:play  # play each one from start to finish and report where it gets stuck
 ```
 
-Raise a mission's `version` when its data changes, so that old saved games are not loaded. The game itself is in `src/play`, and the export format is described in `../MissionExports/FORMAT.md`.
+Raise a mission's `version` when its data changes, so that old saved games are not loaded. The game itself is in `src/play`, and the export format is described in [docs/FORMAT.md](docs/FORMAT.md). To continue this work, start with [docs/HANDOFF.md](docs/HANDOFF.md).
 
 ## Adding images to a mission
 

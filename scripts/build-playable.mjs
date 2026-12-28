@@ -1,6 +1,6 @@
 // Turns Foundry exports into the data the browser game reads: public/play/<link>.json.
 // Run with: npm run playable. Missions and their settings are listed in src/data/playable.json.
-// The export format is described in ../MissionExports/FORMAT.md.
+// The export format is described in docs/FORMAT.md.
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { inflateRawSync } from 'node:zlib';
 
