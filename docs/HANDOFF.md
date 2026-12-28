@@ -42,7 +42,7 @@ The mistakes that are easiest to make with this format:
 | `src/play/types.ts` | The shape of that JSON |
 | `src/play/game.ts` | The rules: objectives, triggers, dialog, saving. No graphics |
 | `src/play/layout.ts` | Works out a floor plan, and finds paths through it |
-| `src/play/draw.ts`, `src/play/player.ts` | Drawing, and the screen, controls and feedback form |
+| `src/play/draw.ts`, `src/play/player.ts` | Drawing, and the screen, controls and feedback message |
 | `src/components/Play.astro`, `src/styles/play.css` | Page markup and styles |
 | `scripts/test-playable.mjs` | Plays every listed mission to the end. Run with `npm run test:play` |
 
@@ -56,7 +56,7 @@ Outdoor ground maps have no style yet and come out as `rooms`.
 **Decisions made so far**
 - Combat is one button and always won. The story is what matters.
 - The play button is in the right sidebar, and under the title on phones. The owner turned down a large banner.
-- Feedback opens a pre-filled GitHub issue. It needs an account; a form without one was discussed but not built.
+- Feedback goes to the owner on Discord (username Zorbane). The end of the mission and the Feedback button both say so. An earlier form that opened a GitHub issue was removed at the owner's request.
 - The default character (Captain Sam Reyes, U.S.S. Endeavour, NCC-93001) is invented. The owner was asked whether to change it and has not answered.
 
 ## Trying the other missions
@@ -89,7 +89,7 @@ A pass means the rules work and everything can be reached. It says nothing about
 
 ## Good next steps
 
-1. Read the playtest feedback: https://github.com/aaronliunumber2/foundrymissions2.0/issues
+1. Ask the owner what playtest feedback has come in on Discord.
 2. Apply fixes 1 and 2, then handle objectives in the normal game world.
 3. Before enabling a mission: mark its friendly squads, look at every map, and run the test. Raise its `version` whenever its data changes, so old saves aren't loaded.
 4. Consider combining what different missions placed on the same stock map. The 303 ready-made maps use only 121 different layouts, so this could give much better floor plans. Not tried.

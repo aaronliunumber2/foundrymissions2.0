@@ -6,7 +6,6 @@ import { draw, type View } from './draw.ts';
 import type { Item, Playable } from './types.ts';
 
 interface Character { rank: string; first: string; last: string; ship: string }
-const ISSUES = 'https://github.com/aaronliunumber2/foundrymissions2.0/issues/new';
 const read = <T>(key: string): T | null => { try { return JSON.parse(localStorage.getItem(key) ?? 'null'); } catch { return null; } };
 const write = (key: string, value: unknown) => { try { if (value === null) localStorage.removeItem(key); else localStorage.setItem(key, JSON.stringify(value)); } catch { /* private browsing: play without saving */ } };
 
@@ -208,7 +207,7 @@ export async function open(link: string): Promise<void> {
   function nextMap() { transition(data.acts[game.act + 1], () => { hidePanel(); game.leave(); changed(); }, () => { staying = true; hidePanel(); changed(); }); }
   function finish() {
     write(saveKey, null); running = false; $('go').hidden = true;
-    show('Mission complete', `You finished ${data.name}. Thank you for testing it! If anything seemed wrong or confusing, please send feedback.`, [['Send feedback', feedback], ['Close', () => root.close(), true]]);
+    show('Mission complete', `You finished ${data.name}. Thank you for testing it! If you have any feedback, or anything seemed wrong or confusing, please message me on Discord. My username is Zorbane.`, [['Close', () => root.close()]]);
   }
 
   // --- Buttons and keys ---
@@ -238,12 +237,7 @@ export async function open(link: string): Promise<void> {
   document.addEventListener('play:reopened', () => { if (game) { last = performance.now(); requestAnimationFrame(frame); } });
 
   // --- Feedback ---
-  const report = $<HTMLFormElement>('report');
   const where = () => (game ? `${game.map.name}, ${game.active()[0]?.text ?? (game.complete ? 'finished' : 'all objectives done')}` : 'Start screen');
-  function feedback() { $('where').textContent = where(); $('report-box').hidden = false; report.querySelector('textarea')!.focus(); }
-  const message = () => `${String(new FormData(report).get('text')).trim()}\n\n---\nMission: ${data.name} (version ${data.version})\nWhere: ${where()}${game?.talking ? `\nConversation: ${game.talking.id}, prompt ${game.talking.prompt}` : ''}`;
-  $('feedback').addEventListener('click', feedback);
+  $('feedback').addEventListener('click', () => { $('where').textContent = plain(where()); $('report-box').hidden = false; $('report-close').focus(); });
   $('report-close').addEventListener('click', () => { $('report-box').hidden = true; });
-  $('copy').addEventListener('click', async () => { try { await navigator.clipboard.writeText(message()); $('copy').textContent = 'Copied'; } catch { $('copy').textContent = 'Could not copy'; } setTimeout(() => { $('copy').textContent = 'Copy instead'; }, 2500); });
-  report.addEventListener('submit', (e) => { e.preventDefault(); window.open(`${ISSUES}?${new URLSearchParams({ title: `Playtest: ${data.name}`, body: message() })}`, '_blank', 'noopener'); $('report-box').hidden = true; });
 }

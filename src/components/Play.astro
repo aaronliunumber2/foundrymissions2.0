@@ -40,13 +40,12 @@ const { name } = Astro.props;
     </form>
   </div>
   <div class="play-cover" data-play="report-box" hidden>
-    <form class="play-card" data-play="report">
-      <h2>Send feedback</h2>
-      <label>What happened, or what could be better?<textarea name="text" rows="5" required maxlength="3000"></textarea></label>
-      <p class="play-help">We'll add where you are: <span data-play="where"></span></p>
-      <p class="play-help">This opens GitHub, where your feedback will be public. You need a GitHub account.</p>
-      <div class="play-choices"><button class="button">Continue on GitHub</button><button type="button" class="button quiet" data-play="copy">Copy instead</button><button type="button" class="button quiet" data-play="report-close">Cancel</button></div>
-    </form>
+    <div class="play-card">
+      <h2>Feedback</h2>
+      <p>If something is wrong or confusing, or could be better, message me on Discord. My username is <b>Zorbane</b>.</p>
+      <p class="play-help">It helps to say where you are: <span data-play="where"></span></p>
+      <div class="play-choices"><button type="button" class="button" data-play="report-close">Close</button></div>
+    </div>
   </div>
 </dialog>
 <script>
