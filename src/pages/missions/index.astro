@@ -48,7 +48,7 @@ const SHOWN_TAGS = 12;
         {missions.map((m) => (
           <div class="cell" data-faction={FACTIONS[m.faction].toLowerCase()} data-length={m.length} data-level={m.minLevel}
             data-author={slugify(m.author)} data-tags={m.tags.join('|')} data-has={[imagesOf(m).length && 'images', m.videos.length && 'video'].filter(Boolean).join('|')}
-            data-text={`${m.name} ${m.author} ST-${m.crypticId} ${m.tags.join(' ')} ${cleanDescription(m.description)}`.replace(/\s+/g, ' ').replace(/[’‘]/g, "'").toLowerCase()}
+            data-text={`${m.name} ${m.author} ${m.crypticId && `ST-${m.crypticId}`} ${m.tags.join(' ')} ${cleanDescription(m.description)}`.replace(/\s+/g, ' ').replace(/[’‘]/g, "'").toLowerCase()}
             set:html={cardHtml(toCard(m))} />
         ))}
       </div>

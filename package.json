@@ -4,10 +4,11 @@
   "type": "module",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
+    "build": "node scripts/check-data.mjs && astro build",
+    "check-data": "node scripts/check-data.mjs",
     "preview": "astro preview",
     "images": "node scripts/build-images.mjs",
-    "check": "astro check"
+    "check": "astro check",
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.8",

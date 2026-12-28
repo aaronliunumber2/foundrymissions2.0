@@ -1,6 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import { authors, imageCount, missions, videoCount } from '../lib/data';
+import { authors, imageCount, MISSION_FORM_URL, missions, videoCount } from '../lib/data';
 const stats = [[missions.length, 'missions'], [authors.length, 'authors'], [imageCount, 'screenshots and banners'], [videoCount, 'videos']];
 ---
 <Base title="About" section="About" description="What the Star Trek Online Foundry was, and what this archive keeps.">
@@ -15,7 +15,15 @@ const stats = [[missions.length, 'missions'], [authors.length, 'authors'], [imag
       <h2>Can I still play these missions?</h2>
       <p>No. They can’t be played in the game any more. What remains here are the descriptions, screenshots and videos their authors shared.</p>
       <h2>Is every Foundry mission here?</h2>
-      <p>No. Only missions that were added to FoundryMissions.com are included. Many more were published in the game.</p>
+      <p>No. Only missions that were added to FoundryMissions.com, or sent in by their authors since, are included. Many more were published in the game.</p>
+      <h2 id="contribute">Can I add a mission, images or a correction?</h2>
+      <p>Yes, please do.</p>
+      <ul>
+        <li><b>Your own mission.</b> {MISSION_FORM_URL ? 'If it was published in the Foundry, fill in the form below.' : 'If it was published in the Foundry, message me with its title, your author name, the faction, a description and roughly how long it took to play. Images, videos, the mission ID and the series it belongs to are welcome too.'}</li>
+        <li><b>Images of any mission here.</b> Send me the original files, or a link to them. Tell me which mission they’re from and who to credit.</li>
+        <li><b>A change to your mission’s page.</b> Tell me what to fix, add or remove.</li>
+      </ul>
+      {MISSION_FORM_URL && <p><a class="button" href={MISSION_FORM_URL}>Add your mission</a></p>}
       <h2>How can I get in touch?</h2>
       <p>If you want to contact me, find me on Discord. My username is <b>Zorbane</b>.</p>
       <p>If an image here is yours and you’d like it credited differently or removed, contact me.</p>

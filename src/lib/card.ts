@@ -42,7 +42,7 @@ export function metaHtml(m: Pick<CardData, 'faction' | 'length' | 'minLevel' | '
 }
 
 export function cardHtml(m: CardData, showAuthor = true): string {
-  return `<a class="card f${m.faction}" href="/missions/${m.link}/"><div class="pic">${pictureHtml(m.image, m.faction, `ST-${m.crypticId}`)}</div>` +
+  return `<a class="card f${m.faction}" href="/missions/${m.link}/"><div class="pic">${pictureHtml(m.image, m.faction, m.crypticId && `ST-${m.crypticId}`)}</div>` +
     `<i class="bar"></i><h3>${escapeHtml(m.name)}</h3>${showAuthor ? `<p class="author">${escapeHtml(m.author)}</p>` : ''}` +
     `${metaHtml(m)}${m.part ? `<p class="part">${escapeHtml(m.part)}</p>` : ''}</a>`;
 }

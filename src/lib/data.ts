@@ -11,18 +11,22 @@ export interface Mission {
 }
 export interface MissionImage { file: string; original: string; w: number; h: number; focus?: string }
 export interface Series { slug: string; name: string; parts: string[]; related?: string[]; groups?: { name: string; count: number }[] }
-interface Credit { source: string; uploader: string | null; uploaderPage?: string; uploadedByAuthor?: boolean; files: string[] }
+/** Images from the STO Wiki have a source page. Images people sent in only have an uploader. */
+interface Credit { source?: string; uploader: string; uploaderPage?: string; uploadedByAuthor?: boolean; files: string[] }
 
 /** A to Z, ignoring brackets and other punctuation at the start of a name. */
 const sortKey = (s: string) => s.replace(/^[^\p{L}\p{N}]+/u, '');
 const byName = (a: string, b: string) => sortKey(a).localeCompare(sortKey(b), 'en', { sensitivity: 'base', numeric: true });
+
+/** The Google Form for new missions. The About page shows a button for it once this is filled in. */
+export const MISSION_FORM_URL: string = '';
 
 export const missions = (missionsJson as Mission[]).slice().sort((a, b) => byName(a.name, b.name));
 export const series = (seriesJson.series as Series[]).slice().sort((a, b) => byName(a.name, b.name));
 export const collections = seriesJson.collections as Series[];
 const factionVersions = seriesJson.factionVersions as string[][];
 const images = imagesJson as Record<string, MissionImage[]>;
-const credits = creditsJson as unknown as Record<string, Credit>;
+const credits = creditsJson as unknown as Record<string, Credit | Credit[]>;
 
 const byLink = new Map(missions.map((m) => [m.link, m]));
 export function getMission(link: string): Mission {
@@ -40,7 +44,7 @@ export const imagesOf = (m: Mission) => images[m.id] ?? [];
 export const imageUrl = (m: Mission, image: MissionImage, small = false) => `/images/missions/${m.id}/${image.file}${small ? '-640' : ''}.webp`;
 /** Banners and posters would lose their titles if cropped, so they are shown whole. */
 export const showWhole = (image: MissionImage) => image.w / image.h > 1.85 || (image.w / image.h < 0.9 && !image.focus);
-export const creditOf = (m: Mission) => credits[m.id];
+export const creditsOf = (m: Mission) => [credits[m.id] ?? []].flat();
 
 export function mainPicture(m: Mission): CardData['image'] {
   const image = imagesOf(m)[0];

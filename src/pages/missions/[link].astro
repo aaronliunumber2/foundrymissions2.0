@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { cardHtml, FACTIONS, LENGTHS, playIcon, emblem } from '../../lib/card';
-import { authors, authorUrl, cleanDescription, collectionsOf, creditOf, excerpt, imagesOf, imageUrl, missions, missionUrl, otherVersion, relatedSeriesOf, seriesOf, toCard, type Mission } from '../../lib/data';
+import { authors, authorUrl, cleanDescription, collectionsOf, creditsOf, excerpt, imagesOf, imageUrl, missions, missionUrl, otherVersion, relatedSeriesOf, seriesOf, toCard, type Mission } from '../../lib/data';
 
 export const getStaticPaths = () => missions.map((mission) => ({ params: { link: mission.link }, props: { mission } }));
 const { mission: m } = Astro.props as { mission: Mission };
@@ -11,7 +11,7 @@ const main = images[0];
 const inSeries = seriesOf(m);
 const relatedSeries = relatedSeriesOf(m);
 const twin = otherVersion(m);
-const credit = creditOf(m);
+const credits = creditsOf(m);
 const more = authors.find((a) => a.name === m.author)!.missions.filter((x) => x.link !== m.link)
   .sort((a, b) => Number(imagesOf(b).length > 0) - Number(imagesOf(a).length > 0)).slice(0, 4);
 const paragraphs = cleanDescription(m.description).split(/\n\s*\n/).filter((p) => p.trim());
@@ -50,8 +50,12 @@ const groups = inSeries && (inSeries.series.groups ?? [{ name: '', count: inSeri
                 ))}
               </div>
             )}
-            {credit && !credit.uploadedByAuthor && <p class="credit">Images from the <a href={credit.source}>Star Trek Online Wiki</a>, uploaded by {credit.uploaderPage ? <a href={credit.uploaderPage}>{credit.uploader}</a> : credit.uploader}</p>}
-            {credit?.uploadedByAuthor && <p class="credit">Image from the <a href={credit.source}>Star Trek Online Wiki</a>, uploaded by the author</p>}
+            {credits.map((credit) => {
+              const all = credit.files.length === images.length;
+              const what = credit.files.length === 1 ? (all ? 'Image' : 'One image') : (all ? 'Images' : `${credit.files.length} images`);
+              const who = credit.uploadedByAuthor ? 'the author' : credit.uploaderPage ? <a href={credit.uploaderPage}>{credit.uploader}</a> : credit.uploader;
+              return <p class="credit">{credit.source ? <>{what} from the <a href={credit.source}>Star Trek Online Wiki</a>, uploaded by {who}</> : <>{what} shared by {who}</>}</p>;
+            })}
           </div>
         )}
         <section class="description">
@@ -64,7 +68,7 @@ const groups = inSeries && (inSeries.series.groups ?? [{ name: '', count: inSeri
           <div><dt>Faction</dt><dd><img class="faction-icon" src={`/icons/${FACTIONS[m.faction].toLowerCase()}.png`} alt="" width="20" height="20" />{FACTIONS[m.faction]}</dd></div>
           <div><dt>Minimum level</dt><dd>{m.minLevel <= 1 ? 'Any level' : m.minLevel}</dd></div>
           <div><dt>Length</dt><dd>{LENGTHS[m.length]}</dd></div>
-          <div><dt>Mission ID</dt><dd>ST-{m.crypticId}</dd></div>
+          {m.crypticId && <div><dt>Mission ID</dt><dd>ST-{m.crypticId}</dd></div>}
           {twin && <div><dt>{FACTIONS[twin.faction]} version</dt><dd><a href={missionUrl(twin.link)}>{twin.name}</a></dd></div>}
         </dl>
         {inSeries && groups && (
@@ -81,6 +85,7 @@ const groups = inSeries && (inSeries.series.groups ?? [{ name: '', count: inSeri
         {relatedSeries && <section class="series-box"><h2>Related series</h2><p><a class="link" href={`/series/${relatedSeries.slug}/`}>{relatedSeries.name}</a></p></section>}
         {collectionsOf(m).map((c) => <section class="series-box"><h2>Part of a collection</h2><p><a class="link" href={`/series/${c.slug}/`}>{c.name}</a></p></section>)}
         {m.tags.length > 0 && <section class="tags-box"><h2>Tags</h2><div class="chips">{m.tags.map((t) => <a class="chip" href={`/missions/?tag=${encodeURIComponent(t)}`}>{t}</a>)}</div></section>}
+        <p class="contribute"><a class="link" href="/about/#contribute">Have images or a correction?</a></p>
       </aside>
     </div>
     {more.length > 0 && <section class="more-by"><h2>More by <a href={authorUrl(m.author)}>{m.author}</a></h2><div class="grid four" set:html={more.map((x) => cardHtml(toCard(x), false)).join('')} /></section>}
