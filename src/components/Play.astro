@@ -1,0 +1,63 @@
+---
+// The full-screen player, opened by the #play button in the mission page sidebar.
+import '../styles/play.css';
+interface Props { name: string }
+const { name } = Astro.props;
+---
+<dialog id="player" class="player" aria-label={`Play ${name}`}>
+  <canvas data-play="map" tabindex="0" aria-label="Mission map. Use the arrow keys to move and E to interact, or choose Take me there."></canvas>
+  <header>
+    <div><b>{name}</b><span data-play="place"></span></div>
+    <button type="button" class="button quiet" data-play="feedback">Feedback</button>
+    <button type="button" class="button quiet" data-close>Close</button>
+  </header>
+  <aside>
+    <h3>Objectives</h3>
+    <ol data-play="objectives"></ol>
+    <button type="button" class="button quiet" data-play="go" hidden>Take me there</button>
+    <button type="button" class="button" data-play="leave" hidden>Continue mission</button>
+  </aside>
+  <p class="play-note" data-play="note" role="status" hidden></p>
+  <button type="button" class="button play-use" data-play="use" hidden><kbd>E</kbd><span data-play="use-text"></span></button>
+  <div class="play-panel" data-play="panel" tabindex="-1" hidden>
+    <h3 data-play="speaker"></h3>
+    <div class="play-body" data-play="body" aria-live="polite"></div>
+    <div class="play-choices" data-play="choices"></div>
+  </div>
+  <div class="play-cover" data-play="start">
+    <form class="play-card" data-play="form">
+      <h2>{name}</h2>
+      <div class="play-body" data-play="intro">Loading…</div>
+      <fieldset>
+        <legend>Your character</legend>
+        <label>Rank<select name="rank">{['Lieutenant', 'Lieutenant Commander', 'Commander', 'Captain', 'Rear Admiral', 'Vice Admiral', 'Admiral'].map((r) => <option>{r}</option>)}</select></label>
+        <label>Ship<input name="ship" maxlength="30" autocomplete="off" /></label>
+        <label>First name<input name="first" maxlength="30" autocomplete="off" /></label>
+        <label>Last name<input name="last" maxlength="30" autocomplete="off" /></label>
+      </fieldset>
+      <p class="play-help">Click or tap to move, or use the arrow keys or WASD. Press E to interact. Your progress is saved in this browser.</p>
+      <div class="play-choices"><button class="button" data-play="resume" hidden>Continue mission</button><button class="button" data-play="begin">Begin mission</button></div>
+    </form>
+  </div>
+  <div class="play-cover" data-play="report-box" hidden>
+    <form class="play-card" data-play="report">
+      <h2>Send feedback</h2>
+      <label>What happened, or what could be better?<textarea name="text" rows="5" required maxlength="3000"></textarea></label>
+      <p class="play-help">We'll add where you are: <span data-play="where"></span></p>
+      <p class="play-help">This opens GitHub, where your feedback will be public. You need a GitHub account.</p>
+      <div class="play-choices"><button class="button">Continue on GitHub</button><button type="button" class="button quiet" data-play="copy">Copy instead</button><button type="button" class="button quiet" data-play="report-close">Cancel</button></div>
+    </form>
+  </div>
+</dialog>
+<script>
+  const button = document.getElementById('play') as HTMLButtonElement;
+  const player = document.getElementById('player') as HTMLDialogElement;
+  button.addEventListener('click', async () => {
+    const again = player.dataset.ready;
+    // The game is only downloaded when someone wants to play.
+    const { open } = await import('../play/player');
+    await open(button.dataset.link!);
+    if (again) document.dispatchEvent(new Event('play:reopened'));
+  });
+  player.querySelector('[data-close]')!.addEventListener('click', () => player.close());
+</script>

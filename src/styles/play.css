@@ -1,0 +1,57 @@
+.play-box { margin-bottom: 20px; text-align: center; }
+.play-box .button { width: 100%; display: flex; align-items: center; justify-content: center; gap: 10px; font-size: 24px; padding: 10px 24px; }
+.play-box svg { width: 20px; height: 20px; }
+.play-box p { color: var(--muted); font-size: 14px; margin-top: 7px; }
+
+html:has(.player[open]) { overflow: hidden; scrollbar-gutter: auto; }
+.player { width: 100vw; height: 100dvh; max-width: none; max-height: none; border: 0; padding: 0; background: #070b14; color: var(--text); overflow: hidden; }
+.player::backdrop { background: #070b14; }
+.player canvas { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: none; outline: none; }
+.player header { position: absolute; inset: 0 0 auto; display: flex; gap: 8px; align-items: center; padding: 14px 18px; background: linear-gradient(#070b14f2, #070b1400); pointer-events: none; }
+.player header > div { flex: 1; min-width: 0; border-left: 8px solid var(--sand); padding-left: 14px; line-height: 1.2; }
+.player header b { font: 600 26px/1.1 var(--head); display: block; }
+.player header span { color: var(--muted); }
+.player header .button { pointer-events: auto; font-size: 18px; padding: 6px 18px; }
+.player aside { position: absolute; left: 18px; top: 92px; width: 280px; background: #0c1422e6; border-radius: 14px; padding: 14px 18px 16px; }
+.player h3 { font-size: 20px; color: var(--sand); }
+.player aside ol { list-style: none; padding: 0; margin: 6px 0 12px; max-height: 32vh; overflow-y: auto; }
+.player aside li { padding: 4px 0 4px 24px; position: relative; line-height: 1.35; }
+.player aside li::before { content: ''; position: absolute; left: 3px; top: 10px; width: 10px; height: 10px; border-radius: 50%; background: var(--sand); }
+.player aside li.done { color: var(--muted); }
+.player aside li.done::before { background: none; border: 2px solid #56657d; }
+.player aside .button { font-size: 18px; padding: 5px 18px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.play-note { position: absolute; top: 96px; left: 50%; transform: translateX(-50%); background: #0c1422e6; border-radius: 16px; padding: 8px 20px; max-width: 50vw; }
+.play-use { position: absolute; left: 50%; bottom: 40px; transform: translateX(-50%); display: flex; gap: 12px; align-items: center; max-width: calc(100vw - 36px); }
+.play-use kbd { font: 600 16px var(--head); border: 2px solid currentColor; border-radius: 6px; padding: 0 7px; }
+.play-panel { position: absolute; left: 50%; bottom: 28px; transform: translateX(-50%); width: min(760px, calc(100vw - 36px)); max-height: 70dvh; display: flex; flex-direction: column; background: #0f1828f7; border-top: 6px solid var(--sand); border-radius: 0 0 18px 18px; padding: 18px 26px 22px; box-shadow: 0 10px 50px #000a; outline: none; }
+.play-panel h3 { font-size: 25px; margin-bottom: 6px; }
+.play-body { white-space: pre-line; overflow-y: auto; font-size: 17px; line-height: 1.6; overflow-wrap: anywhere; }
+.play-body .ooc { color: #a9d59a; }
+.play-body .missioninfo { color: var(--sand); }
+.play-choices { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+.play-choices .button { font-size: 19px; padding: 7px 22px; text-align: left; }
+.play-cover { position: absolute; inset: 0; display: grid; place-items: center; background: #070b14d9; padding: 18px; overflow-y: auto; }
+.play-card { width: min(680px, 100%); background: var(--panel); border-radius: 18px; padding: 28px 32px; }
+.play-card h2 { margin-bottom: 10px; }
+.play-card fieldset { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 18px; margin: 22px 0 0; }
+.play-card label { display: block; color: var(--muted); font-size: 15px; }
+.play-card :is(input, select, textarea) { display: block; width: 100%; margin-top: 4px; background-color: var(--field); border: 0; border-radius: 8px; padding: 10px 14px; color: var(--text); font-size: 16px; }
+.play-help { color: var(--muted); font-size: 15px; margin-top: 14px; }
+
+/* On small screens the sidebar follows the pictures, so the button moves up under the title. */
+@media (max-width: 900px) { .play-box { order: 0; } }
+@media (max-width: 700px) {
+  .player header { padding: 10px 12px; }
+  .player header b { font-size: 21px; }
+  .player header .button { font-size: 16px; padding: 5px 13px; }
+  .player aside { left: 12px; right: 12px; top: 66px; width: auto; padding: 8px 14px 10px; display: flex; gap: 10px; align-items: center; }
+  .player aside h3, .player aside li.done { display: none; }
+  .player aside ol { flex: 1; margin: 0; }
+  .player aside .button { flex: none; font-size: 16px; padding: 5px 13px; }
+  .play-note { top: 130px; max-width: calc(100vw - 24px); width: max-content; }
+  .play-panel { bottom: 12px; width: calc(100vw - 24px); padding: 14px 18px 18px; }
+  .play-use kbd { display: none; }
+  .play-card { padding: 20px; }
+  .play-cover { place-items: start center; }
+}

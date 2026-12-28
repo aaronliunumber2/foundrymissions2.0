@@ -1,5 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
+import Play from '../../components/Play.astro';
+import playable from '../../data/playable.json';
 import { cardHtml, FACTIONS, LENGTHS, playIcon, emblem } from '../../lib/card';
 import { authors, authorUrl, cleanDescription, collectionsOf, creditsOf, excerpt, imagesOf, imageUrl, missions, missionUrl, otherVersion, relatedSeriesOf, seriesOf, toCard, type Mission } from '../../lib/data';
 
@@ -64,6 +66,12 @@ const groups = inSeries && (inSeries.series.groups ?? [{ name: '', count: inSeri
         </section>
       </div>
       <aside class="mission-side">
+        {String(m.id) in playable && (
+          <div class="play-box">
+            <button type="button" class="button" id="play" data-link={m.link}><Fragment set:html={playIcon} />Play in browser</button>
+            <p>Beta: a top-down remake of this mission</p>
+          </div>
+        )}
         <dl class="facts">
           <div><dt>Faction</dt><dd><img class="faction-icon" src={`/icons/${FACTIONS[m.faction].toLowerCase()}.png`} alt="" width="20" height="20" />{FACTIONS[m.faction]}</dd></div>
           <div><dt>Minimum level</dt><dd>{m.minLevel <= 1 ? 'Any level' : m.minLevel}</dd></div>
@@ -90,5 +98,6 @@ const groups = inSeries && (inSeries.series.groups ?? [{ name: '', count: inSeri
     </div>
     {more.length > 0 && <section class="more-by"><h2>More by <a href={authorUrl(m.author)}>{m.author}</a></h2><div class="grid four" set:html={more.map((x) => cardHtml(toCard(x), false)).join('')} /></section>}
   </article>
+  {String(m.id) in playable && <Play name={m.name} />}
   <script src="../../scripts/gallery.ts"></script>
 </Base>

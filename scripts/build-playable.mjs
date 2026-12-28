@@ -1,0 +1,156 @@
+// Turns Foundry exports into the data the browser game reads: public/play/<link>.json.
+// Run with: npm run playable. Missions and their settings are listed in src/data/playable.json.
+// The export format is described in ../MissionExports/FORMAT.md.
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { inflateRawSync } from 'node:zlib';
+
+const root = new URL('../', import.meta.url);
+const settings = JSON.parse(readFileSync(new URL('src/data/playable.json', root), 'utf8'));
+const missions = JSON.parse(readFileSync(new URL('src/data/missions.json', root), 'utf8'));
+
+function unzip(buffer) {
+  let entry = buffer.readUInt32LE(buffer.lastIndexOf(Buffer.from('PK\x05\x06', 'latin1')) + 16);
+  while (buffer.readUInt32LE(entry) === 0x02014b50) {
+    const [method, size, nameLength, extra, comment, start] = [buffer.readUInt16LE(entry + 10), buffer.readUInt32LE(entry + 20), buffer.readUInt16LE(entry + 28), buffer.readUInt16LE(entry + 30), buffer.readUInt16LE(entry + 32), buffer.readUInt32LE(entry + 42)];
+    if (buffer.toString('utf8', entry + 46, entry + 46 + nameLength) === 'export.txt') {
+      const from = start + 30 + buffer.readUInt16LE(start + 26) + buffer.readUInt16LE(start + 28);
+      const data = buffer.subarray(from, from + size);
+      return (method === 8 ? inflateRawSync(data) : data).toString('utf8');
+    }
+    entry += 46 + nameLength + extra + comment;
+  }
+  throw new Error('export.txt not found in the zip');
+}
+
+// --- Parsing ---
+const END_BLOCKS = new Set(['SkyGroup', 'ExternVar', 'SpecificValue']);
+function parse(text) {
+  const lines = text.split('\r\n').map((l) => l.replace(/^\t+/, '')).filter((l) => l !== '');
+  let i = 1;
+  const body = (close) => {
+    const nodes = [];
+    while (lines[i] !== close) {
+      if (i >= lines.length) throw new Error('The export ends in the middle of a block');
+      const [, key, value] = /^(\S+)(?: (.*))?$/.exec(lines[i++]);
+      const node = { key, value: value ?? null, children: [] };
+      if (END_BLOCKS.has(key)) node.children = body('End');
+      else if (lines[i] === '{') { i++; node.children = body('}'); }
+      nodes.push(node);
+    }
+    i++;
+    return nodes;
+  };
+  return { children: body('}') };
+}
+const child = (n, key) => n?.children.find((c) => c.key === key);
+const all = (n, key) => n.children.filter((c) => c.key === key);
+const raw = (n, key) => child(n, key)?.value?.trim();
+const string = (value) => {
+  if (value == null) return '';
+  if (value.startsWith('<&')) return value.slice(2, -2).replace(/\\(.)/g, (_, c) => (c === 'n' ? '\n' : c));
+  return (value.startsWith('"') ? value.slice(1, -1) : value).replace(/\\n/g, '\n');
+};
+const text = (n, key) => string(raw(n, key));
+const ids = (value) => (value ?? '').split(',').map((s) => s.trim()).filter(Boolean).map(Number);
+const localName = (value) => value.split(':')[1];
+
+// --- Converting ---
+function convert(id, tree, options) {
+  const mission = missions.find((m) => m.id === id);
+  const story = child(tree, 'Mission');
+  const components = new Map(all(child(tree, 'Components'), 'Component').map((c) => [parseInt(c.value), c]));
+  const costumes = new Map(all(tree, 'Costume').map((c) => [raw(c, 'Name'), text(c, 'DisplayName')]));
+
+  const condition = (node, self, objective) => {
+    if (!node) return undefined;
+    const type = node.value ?? 'OBJECTIVE_IN_PROGRESS';
+    let list = ids(raw(node, 'ObjectiveID') ?? raw(node, 'ComponentID'));
+    if (objective !== undefined) list = list.map((n) => (n === -1 ? objective : n));
+    const result = [type, list];
+    // Triggers can carry leftover prompts that don't belong to them; only this type uses them.
+    if (type === 'DIALOG_PROMPT_REACHED') result.push(all(node, 'DialogPrompt').map((p) => `${raw(p, 'DialogID') ?? self}:${raw(p, 'PromptID') ?? 'root'}`));
+    return result;
+  };
+  const when = (node, self) => { const c = condition(node, self); return !c || c[0] === 'MAP_START' ? undefined : c; };
+  const hide = (node, self) => { const c = condition(node, self); return !c || c[0] === 'MANUAL' ? undefined : c; };
+  const speaker = (n, actor) => {
+    if (text(n, 'PromptTitle')) return text(n, 'PromptTitle');
+    if (actor) return text(components.get(actor), 'VisibleName');
+    const costume = raw(n, 'PromptCostume');
+    if (costume && costumes.has(costume)) return costumes.get(costume);
+    const officer = raw(n, 'PromptPetCostume');
+    return officer ? `${officer.split('_')[0]} officer` : '';
+  };
+
+  const dialogs = {};
+  for (const [cid, c] of components) {
+    if (raw(c, 'Type') !== 'DIALOG_TREE') continue;
+    const actor = raw(c, 'ActorID') && Number(raw(c, 'ActorID'));
+    const objective = raw(c, 'ObjectiveID') && Number(raw(c, 'ObjectiveID'));
+    const prompt = (n) => ({
+      speaker: speaker(n, actor), body: text(n, 'PromptBody'),
+      actions: all(n, 'Action').map((a) => ({
+        text: string(a.value), next: raw(a, 'NextPromptID') === '-1' ? 'root' : raw(a, 'NextPromptID'),
+        when: when(child(a, 'ShowWhen'), cid), hide: hide(child(a, 'HideWhen'), cid),
+      })),
+    });
+    dialogs[cid] = {
+      map: raw(child(c, 'Placement'), 'MapName'), actor: actor || undefined, objective: objective || undefined, isDefault: raw(c, 'IsDefault') === '1' || undefined,
+      when: condition(child(c, 'When'), cid, objective || undefined),
+      prompts: Object.fromEntries([['root', prompt(c)], ...all(c, 'Prompt').map((p) => [p.value, prompt(p)])]),
+    };
+  }
+
+  const kinds = { OBJECT: 'use', BUILDING: 'use', ROOM_MARKER: 'reach', KILL: 'fight', DIALOG_TREE: 'talk', WHOLE_MAP: 'arrive' };
+  const objective = (o) => {
+    const target = Number(raw(o, 'ComponentID'));
+    return { id: Number(o.value), text: text(o, 'UIString'), kind: kinds[raw(components.get(target), 'Type')], targets: [target, ...ids(raw(o, 'ExtraComponentID'))], use: text(o, 'InteractText') || undefined, note: text(o, 'SuccessFloaterText') || undefined };
+  };
+  const firstMap = (o) => raw(o, 'ComponentMapName') ?? all(o, 'Children').map(firstMap).find(Boolean);
+  // Transitions are stored out of order, so the play order comes from the objectives.
+  const links = all(story, 'MapLink');
+  const acts = [];
+  for (const o of all(story, 'Objective')) {
+    const map = firstMap(o) ?? acts.at(-1)?.map;
+    if (acts.at(-1)?.map !== map) {
+      const i = links.findIndex((l) => raw(l, 'SpawnInternalMapName') === map);
+      const block = i >= 0 ? child(links.splice(i, 1)[0], 'DialogBlock') : { children: [] };
+      acts.push({ map, entry: { speaker: speaker(block), body: text(block, 'PromptBody'), button: text(block, 'Action') || 'Continue' }, steps: [] });
+    }
+    acts.at(-1).steps.push(raw(o, 'Type') === 'ALL_OF' ? { branches: all(o, 'Children').map((b) => all(b, 'Children').map(objective)) } : objective(o));
+  }
+
+  const maps = {};
+  for (const m of all(tree, 'Map')) {
+    const mapId = localName(raw(m, 'Name'));
+    if (!acts.some((a) => a.map === mapId)) continue;
+    const stock = raw(child(m, 'Prefab'), 'MapName') ?? '';
+    const style = options.mapStyles?.[mapId] ?? (child(m, 'Space') || /space|system|sector/i.test(stock) ? 'space' : /cave/i.test(stock) ? 'cave' : 'rooms');
+    const items = [];
+    for (const [cid, c] of components) {
+      const place = child(c, 'Placement');
+      const type = raw(c, 'Type') ?? 'SPAWN';
+      if (raw(place, 'MapName') !== mapId || !raw(place, 'Position') || ['ACTOR', 'DIALOG_TREE', 'RESPAWN', 'PATROL_POINT', 'WHOLE_MAP'].includes(type)) continue;
+      const [x, y, z] = raw(place, 'Position').split(',').map((n) => Math.round(Number(n) * 10) / 10);
+      const members = ids(raw(c, 'ChildIDs')).map((n) => raw(child(components.get(n), 'Placement'), 'Position')).filter(Boolean).map((p) => p.split(',').map((n) => Math.round(Number(n) * 10) / 10)).map((p) => [p[0], p[2]]);
+      items.push({
+        id: cid, type, name: text(c, 'VisibleName').replace(/ #\d+$/, '').replace(type === 'KILL' ? /(?: enemy)? (squad(?:ron)?)\b.*/i : /$^/, ' $1'), x, z, y, rot: Math.round(Number(raw(place, 'Rotation') ?? 0)),
+        when: when(child(c, 'When'), cid), hide: hide(child(c, 'HideWhen'), cid),
+        radius: raw(c, 'VolumeRadius') ? Math.round(Number(raw(c, 'VolumeRadius'))) : undefined,
+        use: child(c, 'InteractTriggerGroup') && type !== 'ROOM_MARKER' ? text(child(c, 'InteractTriggerGroup'), 'InteractText') || 'Interact' : undefined,
+        friendly: options.friendly?.includes(cid) || undefined, members: members.length ? members : undefined,
+      });
+    }
+    maps[mapId] = { name: text(m, 'DisplayName'), style, items };
+  }
+  return { id, link: mission.link, name: mission.name, version: options.version, intro: text(child(story, 'GrantBlock'), 'PromptBody'), acts, maps, dialogs };
+}
+
+mkdirSync(new URL('public/play/', root), { recursive: true });
+for (const [id, options] of Object.entries(settings)) {
+  const zip = readFileSync(new URL(`../MissionExports/${id}/exports/export.zip`, root));
+  const data = convert(Number(id), parse(unzip(zip)), options);
+  const json = JSON.stringify(data);
+  writeFileSync(new URL(`public/play/${data.link}.json`, root), json);
+  console.log(`${data.name}: ${data.acts.length} maps, ${Object.keys(data.dialogs).length} conversations, ${Math.round(json.length / 1024)} KB`);
+}

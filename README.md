@@ -42,6 +42,16 @@ Everything comes from files in `src/data`, so the old database isn't needed.
 3. Run `npm run check-data`, then commit and push.
 
 `scripts/create-mission-form.gs` creates the Google Form authors can use. Its address goes in `MISSION_FORM_URL` in `src/lib/data.ts`.
+## Playable missions
+
+Some missions can be played in the browser from their page. `src/data/playable.json` lists them by id, with settings the export can't tell us, such as which squads are friendly.
+
+```
+npm run playable   # rebuild public/play/*.json from ../MissionExports
+npm run test:play  # play each one from start to finish and report where it gets stuck
+```
+
+Raise a mission's `version` when its data changes, so that old saved games are not loaded. The game itself is in `src/play`, and the export format is described in `../MissionExports/FORMAT.md`.
 
 ## Adding images to a mission
 

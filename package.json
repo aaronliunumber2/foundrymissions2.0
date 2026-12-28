@@ -8,7 +8,9 @@
     "check-data": "node scripts/check-data.mjs",
     "preview": "astro preview",
     "images": "node scripts/build-images.mjs",
-    "check": "astro check"
+    "check": "astro check",
+    "playable": "node scripts/build-playable.mjs",
+    "test:play": "node scripts/test-playable.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.8",
