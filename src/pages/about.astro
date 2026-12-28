@@ -1,0 +1,28 @@
+---
+import Base from '../layouts/Base.astro';
+import { authors, imageCount, missions, videoCount } from '../lib/data';
+const stats = [[missions.length, 'missions'], [authors.length, 'authors'], [imageCount, 'screenshots and banners'], [videoCount, 'videos']];
+---
+<Base title="About" section="About" description="What the Star Trek Online Foundry was, and what this archive keeps.">
+  <h1>About the archive</h1>
+  <div class="about">
+    <div class="about-text">
+      <h2>What was the Foundry?</h2>
+      <p>The Foundry was a set of tools inside Star Trek Online that let players build their own missions. Authors wrote the stories and dialogue, designed the maps, and published the results for everyone else to play.</p>
+      <p>The Foundry was shut down in April 2019, and the missions went with it.</p>
+      <h2>What is this site?</h2>
+      <p>This archive began as FoundryMissions.com, a catalog where authors listed their missions and players searched for something new to play. It has been rebuilt as a permanent record of those missions and the people who made them.</p>
+      <h2>Can I still play these missions?</h2>
+      <p>No. They can’t be played in the game any more. What remains here are the descriptions, screenshots and videos their authors shared.</p>
+      <h2>Is every Foundry mission here?</h2>
+      <p>No. Only missions that were added to FoundryMissions.com are included. Many more were published in the game.</p>
+      <h2>How can I get in touch?</h2>
+      <p>If you want to contact me, find me on Discord. My username is <b>Zorbane</b>.</p>
+      <p>If an image here is yours and you’d like it credited differently or removed, contact me.</p>
+      <h2>Credits</h2>
+      <p>Each mission belongs to its author, who is credited on its page. Icons and logos are by Tomasi “Toa” Akimeta.</p>
+      <p>This is an unofficial fan site. Star Trek Online and related names and images are trademarks of their respective owners.</p>
+    </div>
+    <dl class="stats">{stats.map(([n, label]) => <div><dd>{n}</dd><dt>{label}</dt></div>)}</dl>
+  </div>
+</Base>

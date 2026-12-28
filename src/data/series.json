@@ -1,0 +1,331 @@
+{
+ "series": [
+  {
+   "slug": "purity",
+   "name": "Purity",
+   "parts": [
+    "purity-i-of-denial",
+    "purity-ii-of-thought",
+    "purity-iii-of-honor",
+    "purity-iv-of-vision",
+    "purity-v-of-leadership",
+    "purity-vi-of-sacrifice"
+   ],
+   "related": [
+    "purity-revisited-of-peace"
+   ]
+  },
+  {
+   "slug": "photonomy",
+   "name": "Photonomy",
+   "parts": [
+    "photonomy-i-fiat-lux",
+    "photonomy-2-dawns-angry-light",
+    "photonomy-3-lux-bellatores",
+    "photonomy-4-pride--luminance",
+    "photonomy-5-hidden-in-shadows",
+    "photonomy-6-dying-of-the-light"
+   ]
+  },
+  {
+   "slug": "ghosts-of-war",
+   "name": "Ghosts of War",
+   "parts": [
+    "ghosts-of-war-part-i",
+    "ghosts-of-war-part-ii",
+    "ghosts-of-war-part-iii",
+    "ghosts-of-war-part-iv",
+    "ghosts-of-war-part-v",
+    "ghosts-of-war-part-vi"
+   ]
+  },
+  {
+   "slug": "valley-of-the-shadow",
+   "name": "Valley of the Shadow",
+   "parts": [
+    "rom-valley-of-the-shadow-i",
+    "rom-valley-of-the-shadow-ii",
+    "rom-valley-of-the-shadow-iii"
+   ]
+  },
+  {
+   "slug": "ghosts-gambit-trilogy",
+   "name": "Ghost's Gambit trilogy",
+   "parts": [
+    "ico-ghosts-gambit",
+    "ico-trouble-in-paradise",
+    "mirrorball"
+   ]
+  },
+  {
+   "slug": "jadok",
+   "name": "Ja'Dok",
+   "parts": [
+    "return-of-jadok-16",
+    "return-of-jadok-26",
+    "return-of-jadok-36",
+    "return-of-jadok-46",
+    "return-of-jadok-56",
+    "return-of-jadok-66",
+    "enemy-of-the-exile-14",
+    "enemy-of-the-exile-24",
+    "enemy-of-the-exile-34",
+    "enemy-of-the-exile-44",
+    "task-force-jadok-13",
+    "task-force-jadok-23",
+    "task-force-jadok-33",
+    "ghosts-of-jadok"
+   ],
+   "groups": [
+    {
+     "name": "Return of Ja'Dok",
+     "count": 6
+    },
+    {
+     "name": "Enemy of the Exile",
+     "count": 4
+    },
+    {
+     "name": "Task Force Ja'Dok",
+     "count": 3
+    },
+    {
+     "name": "Ghosts of Ja'Dok",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "slug": "starfleet-security-files",
+   "name": "Starfleet Security Files",
+   "parts": [
+    "gemini-ssf1",
+    "polarity-ssf2",
+    "entropy-ssf3",
+    "continuity-ssf4",
+    "echoes-ssf21",
+    "paradise-sands-ssf22",
+    "entanglement-ssf23",
+    "refraction-ssf24",
+    "faded-horizon-ssf31"
+   ]
+  },
+  {
+   "slug": "sfi",
+   "name": "SFI",
+   "parts": [
+    "sfi-pilot-s1e1",
+    "sfi-pilot-pt-2-s1e2",
+    "sfi-retrieval",
+    "sfi-orb-of-times1e3",
+    "sfithe-phoenixs1e4",
+    "sfi-ar-risalahs135",
+    "sfi-first-contacts1e6",
+    "sfi-atrianss2e1"
+   ]
+  },
+  {
+   "slug": "trident",
+   "name": "Trident",
+   "parts": [
+    "trident-part-1-aei",
+    "trident-part-2-aei"
+   ]
+  },
+  {
+   "slug": "the-omega-directive",
+   "name": "The Omega Directive",
+   "parts": [
+    "the-omega-directive",
+    "the-omega-fallout"
+   ]
+  },
+  {
+   "slug": "class-dismissed",
+   "name": "Class Dismissed",
+   "parts": [
+    "class-dismissed--part-1",
+    "class-dismissed--part-ii",
+    "class-dismissed--part-iii"
+   ]
+  },
+  {
+   "slug": "for-every-action",
+   "name": "For Every Action",
+   "parts": [
+    "for-every-action-part-1",
+    "for-every-action-part-2",
+    "for-every-action-part-3"
+   ]
+  },
+  {
+   "slug": "orders",
+   "name": "Orders",
+   "parts": [
+    "orders--part-i",
+    "orders--part-ii",
+    "orders--part-iii"
+   ]
+  },
+  {
+   "slug": "good-intentions",
+   "name": "Good Intentions",
+   "parts": [
+    "good-intentions--part-i",
+    "good-intentions--part-ii",
+    "the-search-for-niemy"
+   ]
+  },
+  {
+   "slug": "honor-of",
+   "name": "Honor of",
+   "parts": [
+    "honor-of-ferasa",
+    "honor-of-orions",
+    "honor-of-the-empire"
+   ]
+  },
+  {
+   "slug": "orshans-eleven",
+   "name": "Orshan's Eleven",
+   "parts": [
+    "shore-leave-under-siege",
+    "orshans-eleven-part-1-of-2",
+    "orshans-eleven-part-2-of-2"
+   ]
+  },
+  {
+   "slug": "trill-death-do-us-part",
+   "name": "Trill Death Do Us Part",
+   "parts": [
+    "trill-death-do-us-part--part-i",
+    "trill-death-do-us-part--part-ii"
+   ]
+  },
+  {
+   "slug": "unbeknownst",
+   "name": "Unbeknownst",
+   "parts": [
+    "unbeknownst-part-i",
+    "unbeknownst-part-2"
+   ]
+  },
+  {
+   "slug": "the-phoenix-of-bavar",
+   "name": "The Phoenix of Bavar",
+   "parts": [
+    "the-phoenix-of-bavar--part-i",
+    "the-phoenix-of-bavar--part-ii"
+   ]
+  },
+  {
+   "slug": "remains-of-the-daimon",
+   "name": "Remains of the DaiMon",
+   "parts": [
+    "remains-of-the-daimon",
+    "jolan-truth"
+   ]
+  },
+  {
+   "slug": "in-the-shadow-of-midas",
+   "name": "In the Shadow of MIDAS",
+   "parts": [
+    "in-the-shadow-of-midas-part-1",
+    "in-the-shadow-of-midas-part-2"
+   ]
+  },
+  {
+   "slug": "viper",
+   "name": "Viper",
+   "parts": [
+    "struck-by-a-viper",
+    "hunt-for-a-viper"
+   ]
+  },
+  {
+   "slug": "the-three-star-tale",
+   "name": "The Three Star Tale",
+   "parts": [
+    "aei-the-three-star-tale-part-1",
+    "aei-the-three-star-tale-part-2"
+   ]
+  },
+  {
+   "slug": "shrouded-by-misfortune",
+   "name": "Shrouded By Misfortune",
+   "parts": [
+    "shrouded-by-misfortune",
+    "revisiting-disorder"
+   ]
+  },
+  {
+   "slug": "stormfront",
+   "name": "Stormfront",
+   "parts": [
+    "the-ship",
+    "return-to-paladais"
+   ]
+  },
+  {
+   "slug": "one-small-step",
+   "name": "One Small Step",
+   "parts": [
+    "one-small-step--calamity",
+    "one-small-step-ii--solutions"
+   ]
+  }
+ ],
+ "collections": [
+  {
+   "slug": "alliance-exploration-initiative",
+   "name": "Alliance Exploration Initiative",
+   "parts": [
+    "eons-aei",
+    "trident-part-1-aei",
+    "trident-part-2-aei",
+    "apex-aei",
+    "epoch-part-1-aei",
+    "aei-defense-mechanisms",
+    "aei-the-three-star-tale-part-1",
+    "aei-the-three-star-tale-part-2",
+    "aei-lightning-in-a-bottle"
+   ]
+  },
+  {
+   "slug": "tales-from-the-frontlines-an-iconian-war-anthology",
+   "name": "Tales from the Frontlines: An Iconian War Anthology",
+   "parts": [
+    "ico-the-alternative",
+    "ico-ghosts-gambit",
+    "ico-trouble-in-paradise",
+    "ico-under-grey-skies"
+   ]
+  }
+ ],
+ "factionVersions": [
+  [
+   "rom-valley-of-the-shadow-i",
+   "rom-vots1-into-the-valley"
+  ],
+  [
+   "rom-valley-of-the-shadow-ii",
+   "rom-vots2-the-shadow-of-death"
+  ],
+  [
+   "rom-valley-of-the-shadow-iii",
+   "rom-vots3-fear-no-evil"
+  ],
+  [
+   "thieves-in-the-night-romf",
+   "thieves-in-the-night-romk"
+  ],
+  [
+   "the-hundredth",
+   "wavatlhdich-the-hundredth"
+  ],
+  [
+   "a-smugglers-life-for-me",
+   "a-smugglers-life-for-me-klingon"
+  ]
+ ]
+}

@@ -1,0 +1,60 @@
+---
+import Base from '../../layouts/Base.astro';
+import { cardHtml, FACTIONS, LENGTHS } from '../../lib/card';
+import { authors, cleanDescription, imagesOf, missions, slugify, tags, toCard } from '../../lib/data';
+
+const count = (test: (m: (typeof missions)[number]) => boolean) => missions.filter(test).length;
+const levels = [...new Set(missions.map((m) => m.minLevel))].sort((a, b) => a - b).filter((l) => l > 1);
+const SHOWN_TAGS = 12;
+---
+<Base title="Missions" section="Missions" description={`Browse and search all ${missions.length} missions in the archive.`}>
+  <div class="browse">
+    <form class="filters" id="filters" action="/missions/">
+      <h2 class="filters-title">Filters</h2>
+      <fieldset><legend>Faction</legend>
+        {FACTIONS.map((name, f) => <label class="option"><input type="checkbox" name="faction" value={name.toLowerCase()} /><img class="faction-icon" src={`/icons/${name.toLowerCase()}.png`} alt="" width="20" height="20" />{name}<em>{count((m) => m.faction === f)}</em></label>)}
+      </fieldset>
+      <fieldset><legend>Length</legend>
+        {LENGTHS.map((name, l) => count((m) => m.length === l) > 0 && <label class="option"><input type="checkbox" name="length" value={l} />{name}<em>{count((m) => m.length === l)}</em></label>)}
+      </fieldset>
+      <fieldset><legend><label for="level">Your level</label></legend>
+        <select name="level" id="level"><option value="">Any level</option>{levels.map((l) => <option value={l}>Level {l}</option>)}</select>
+      </fieldset>
+      <fieldset><legend>Tags</legend>
+        <div class="chips" id="tag-chips">
+          {tags.map((t, i) => <label class:list={['chip', { extra: i >= SHOWN_TAGS }]}><input type="checkbox" name="tag" value={t.name} />{t.name} {t.count}</label>)}
+          <button type="button" class="chip" id="more-tags">+{tags.length - SHOWN_TAGS} more</button>
+        </div>
+      </fieldset>
+      <fieldset><legend><label for="author">Author</label></legend>
+        <select name="author" id="author"><option value="">All {authors.length} authors</option>{authors.map((a) => <option value={a.slug}>{a.name}</option>)}</select>
+      </fieldset>
+      <fieldset><legend>Includes</legend>
+        <label class="option"><input type="checkbox" name="has" value="images" />Screenshots<em>{count((m) => imagesOf(m).length > 0)}</em></label>
+        <label class="option"><input type="checkbox" name="has" value="video" />Video<em>{count((m) => m.videos.length > 0)}</em></label>
+      </fieldset>
+      <div class="filter-actions"><button type="reset" class="button quiet" id="clear">Clear filters</button><button type="button" class="button" id="apply">Show missions</button></div>
+    </form>
+    <div class="results">
+      <div class="title-row">
+        <div><h1>Missions</h1><p class="lead" id="count" role="status">{missions.length} missions by {authors.length} authors</p></div>
+        <div class="tools">
+          <input type="search" name="q" id="q" form="filters" placeholder="Search missions" aria-label="Search missions" />
+          <button type="button" class="button" id="open-filters" aria-expanded="false" aria-controls="filters">Filters</button>
+          <select name="sort" id="sort" form="filters" aria-label="Sort by"><option value="">Newest first</option><option value="name">Name, A to Z</option><option value="short">Shortest first</option></select>
+        </div>
+      </div>
+      <div class="grid" id="missions">
+        {missions.map((m) => (
+          <div class="cell" data-name={m.name} data-faction={FACTIONS[m.faction].toLowerCase()} data-length={m.length} data-level={m.minLevel}
+            data-author={slugify(m.author)} data-tags={m.tags.join('|')} data-has={[imagesOf(m).length && 'images', m.videos.length && 'video'].filter(Boolean).join('|')}
+            data-text={`${m.name} ${m.author} ST-${m.crypticId} ${m.tags.join(' ')} ${cleanDescription(m.description)}`.replace(/\s+/g, ' ').replace(/[’‘]/g, "'").toLowerCase()}
+            set:html={cardHtml(toCard(m))} />
+        ))}
+      </div>
+      <p class="empty" id="empty" hidden>No missions match. Try removing a filter or searching for something else.</p>
+      <div class="more"><button type="button" class="button" id="more" hidden>Show more missions</button></div>
+    </div>
+  </div>
+  <script src="../../scripts/browse.ts"></script>
+</Base>

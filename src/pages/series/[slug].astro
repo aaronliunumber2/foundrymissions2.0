@@ -1,0 +1,31 @@
+---
+import Base from '../../layouts/Base.astro';
+import PartRow from '../../components/PartRow.astro';
+import { authorsLabel, collections, getMission, series, type Series } from '../../lib/data';
+
+export const getStaticPaths = () => [
+  ...series.map((entry) => ({ params: { slug: entry.slug }, props: { entry, ordered: true } })),
+  ...collections.map((entry) => ({ params: { slug: entry.slug }, props: { entry, ordered: false } })),
+];
+const { entry, ordered } = Astro.props as { entry: Series; ordered: boolean };
+const parts = entry.parts.map(getMission);
+const related = (entry.related ?? []).map(getMission);
+let offset = 0;
+const groups = (entry.groups ?? [{ name: '', count: parts.length }]).map((g) => {
+  const items = parts.slice(offset, offset + g.count).map((mission, i) => ({ mission, number: offset + i + 1 }));
+  offset += g.count;
+  return { name: g.name, items };
+});
+const label = `${parts.length} ${ordered ? 'parts' : 'missions'} ${authorsLabel(parts)}`;
+---
+<Base title={entry.name} section="Series" description={`${entry.name}: ${label}. A Star Trek Online Foundry ${ordered ? 'series' : 'collection'}.`}>
+  <p class="crumbs"><a href="/series/">Series</a> / {entry.name}</p>
+  <div class="title-row"><div><h1>{entry.name}</h1><p class="lead">{label}{!ordered && ', in any order'}</p></div></div>
+  {groups.map((g) => (
+    <>
+      {g.name && <h2 class="group-title">{g.name}</h2>}
+      <div class="part-rows">{g.items.map(({ mission, number }) => <PartRow mission={mission} number={ordered ? number : undefined} />)}</div>
+    </>
+  ))}
+  {related.length > 0 && <><h2 class="group-title">Related mission{related.length > 1 && 's'}</h2><div class="part-rows">{related.map((m) => <PartRow mission={m} />)}</div></>}
+</Base>

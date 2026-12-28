@@ -1,0 +1,17 @@
+---
+import { metaHtml, pictureHtml } from '../lib/card';
+import { excerpt, mainPicture, missionUrl, type Mission } from '../lib/data';
+interface Props { mission: Mission; number?: number }
+const { mission: m, number } = Astro.props;
+const picture = mainPicture(m);
+---
+<a class:list={['part-row', `f${m.faction}`, { numbered: number, 'no-picture': !picture }]} href={missionUrl(m.link)}>
+  {number && <b class="number">{number}</b>}
+  <div class="pic" set:html={pictureHtml(picture, m.faction)} />
+  <div class="part-text">
+    <h3>{m.name}</h3>
+    <p class="author">{m.author}</p>
+    <p>{excerpt(m, 230)}</p>
+    <Fragment set:html={metaHtml({ ...m, video: m.videos.length > 0 })} />
+  </div>
+</a>

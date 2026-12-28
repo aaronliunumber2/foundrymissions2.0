@@ -1,0 +1,24 @@
+{
+  "38": {
+    "mission": "Starfleet Experimentation",
+    "source": "https://sto.fandom.com/wiki/Foundry:Starfleet_Experimentation_(ST-HGBP31CQ4)",
+    "uploader": "Tucana3384",
+    "license": "none stated",
+    "files": [
+      "starfleet-experimentation-1.webp",
+      "starfleet-experimentation-2.webp",
+      "starfleet-experimentation-3.webp"
+    ],
+    "uploaderPage": "https://sto.fandom.com/wiki/User:Tucana3384%40legacy41728112"
+  },
+  "1097": {
+    "mission": "Bait and Switch",
+    "source": "https://sto.fandom.com/wiki/Foundry:Bait_and_Switch_(ST-HMVK8ZDAT)",
+    "uploader": "StarSwordC",
+    "uploadedByAuthor": true,
+    "license": null,
+    "files": [
+      "bait-and-switch.webp"
+    ]
+  }
+}

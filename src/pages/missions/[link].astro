@@ -1,0 +1,91 @@
+---
+import Base from '../../layouts/Base.astro';
+import { cardHtml, FACTIONS, LENGTHS, playIcon, emblem } from '../../lib/card';
+import { authors, authorUrl, cleanDescription, collectionsOf, creditOf, excerpt, imagesOf, imageUrl, missions, missionUrl, otherVersion, relatedSeriesOf, seriesOf, toCard, type Mission } from '../../lib/data';
+
+export const getStaticPaths = () => missions.map((mission) => ({ params: { link: mission.link }, props: { mission } }));
+const { mission: m } = Astro.props as { mission: Mission };
+
+const images = imagesOf(m);
+const main = images[0];
+const inSeries = seriesOf(m);
+const relatedSeries = relatedSeriesOf(m);
+const twin = otherVersion(m);
+const credit = creditOf(m);
+const more = authors.find((a) => a.name === m.author)!.missions.filter((x) => x.link !== m.link)
+  .sort((a, b) => Number(imagesOf(b).length > 0) - Number(imagesOf(a).length > 0)).slice(0, 4);
+const paragraphs = cleanDescription(m.description).split(/\n\s*\n/).filter((p) => p.trim());
+const updated = new Date(`${m.updated}T12:00:00Z`).toLocaleDateString('en-US', { dateStyle: 'long', timeZone: 'UTC' });
+
+// Split long series into their named stories.
+let offset = 0;
+const groups = inSeries && (inSeries.series.groups ?? [{ name: '', count: inSeries.parts.length }]).map((g) => {
+  const parts = inSeries.parts.slice(offset, offset + g.count).map((part, i) => ({ part, number: offset + i + 1 }));
+  offset += g.count;
+  return { name: g.name, parts, current: parts.some((p) => p.part.link === m.link) };
+});
+---
+<Base title={m.name} section="Missions" description={excerpt(m, 155)} image={main && imageUrl(m, main)}>
+  <article class="mission">
+    <p class="crumbs"><a href="/missions/">Missions</a> / {m.name}</p>
+    <h1>{m.name}</h1>
+    <p class="byline">by <a href={authorUrl(m.author)}>{m.author}</a></p>
+    <div class="mission-columns">
+      <div class="mission-main">
+        {(main || m.videos.length > 0) && (
+          <div class="gallery" id="gallery">
+            <div class={`stage f${m.faction}`} id="stage">
+              {main ? (
+                <><img class="blur" id="stage-blur" src={imageUrl(m, main, true)} alt="" /><a id="stage-link" href={imageUrl(m, main)}><img id="stage-image" src={imageUrl(m, main)} width={main.w} height={main.h} alt={`Image 1 of ${images.length} from ${m.name}`} style={`max-width:${Math.round(main.w * 1.4)}px`} /></a></>
+              ) : (
+                <button type="button" class="poster" data-video={m.videos[0]}><Fragment set:html={emblem(m.faction)} /><span><Fragment set:html={playIcon} />Play video</span></button>
+              )}
+            </div>
+            {images.length + m.videos.length > 1 && (
+              <div class="thumbs">
+                {m.videos.map((id, i) => <a class="thumb video" href={`https://www.youtube.com/watch?v=${id}`} data-video={id}><Fragment set:html={playIcon} />{m.videos.length > 1 ? `Video ${i + 1}` : 'Video'}</a>)}
+                {images.map((image, i) => (
+                  <a class:list={['thumb', { on: i === 0 }]} href={imageUrl(m, image)} data-small={imageUrl(m, image, true)} data-w={image.w} data-h={image.h} aria-label={`Image ${i + 1} of ${images.length}`}>
+                    <img src={imageUrl(m, image, true)} alt="" loading="lazy" />
+                  </a>
+                ))}
+              </div>
+            )}
+            {credit && !credit.uploadedByAuthor && <p class="credit">Images from the <a href={credit.source}>Star Trek Online Wiki</a>, uploaded by {credit.uploaderPage ? <a href={credit.uploaderPage}>{credit.uploader}</a> : credit.uploader}</p>}
+            {credit?.uploadedByAuthor && <p class="credit">Image from the <a href={credit.source}>Star Trek Online Wiki</a>, uploaded by the author</p>}
+          </div>
+        )}
+        <section class="description">
+          <h2>Mission description</h2>
+          {paragraphs.map((p) => <p>{p.trim()}</p>)}
+        </section>
+      </div>
+      <aside class="mission-side">
+        <dl class="facts">
+          <div><dt>Faction</dt><dd><img class="faction-icon" src={`/icons/${FACTIONS[m.faction].toLowerCase()}.png`} alt="" width="20" height="20" />{FACTIONS[m.faction]}</dd></div>
+          <div><dt>Minimum level</dt><dd>{m.minLevel <= 1 ? 'Any level' : m.minLevel}</dd></div>
+          <div><dt>Length</dt><dd>{LENGTHS[m.length]}</dd></div>
+          <div><dt>Mission ID</dt><dd>ST-{m.crypticId}</dd></div>
+          <div><dt>Last updated</dt><dd>{updated}</dd></div>
+          {twin && <div><dt>{FACTIONS[twin.faction]} version</dt><dd><a href={missionUrl(twin.link)}>{twin.name}</a></dd></div>}
+        </dl>
+        {inSeries && groups && (
+          <section class="series-box">
+            <h2><a href={`/series/${inSeries.series.slug}/`}>{/ (trilogy|series)$/i.test(inSeries.series.name) ? inSeries.series.name : `${inSeries.series.name} series`}</a></h2>
+            {groups.map((g) => {
+              const items = g.parts.map(({ part, number }) => (
+                <li><a href={missionUrl(part.link)} class:list={{ on: part.link === m.link }} aria-current={part.link === m.link ? 'page' : undefined}><span class="n">{number}</span><span>{part.name}<small>{part.author}</small></span></a></li>
+              ));
+              return g.name ? <details open={g.current}><summary>{g.name}</summary><ol>{items}</ol></details> : <ol>{items}</ol>;
+            })}
+          </section>
+        )}
+        {relatedSeries && <section class="series-box"><h2>Related series</h2><p><a class="link" href={`/series/${relatedSeries.slug}/`}>{relatedSeries.name}</a></p></section>}
+        {collectionsOf(m).map((c) => <section class="series-box"><h2>Part of a collection</h2><p><a class="link" href={`/series/${c.slug}/`}>{c.name}</a></p></section>)}
+        {m.tags.length > 0 && <section class="tags-box"><h2>Tags</h2><div class="chips">{m.tags.map((t) => <a class="chip" href={`/missions/?tag=${encodeURIComponent(t)}`}>{t}</a>)}</div></section>}
+      </aside>
+    </div>
+    {more.length > 0 && <section class="more-by"><h2>More by <a href={authorUrl(m.author)}>{m.author}</a></h2><div class="grid four" set:html={more.map((x) => cardHtml(toCard(x), false)).join('')} /></section>}
+  </article>
+  <script src="../../scripts/gallery.ts"></script>
+</Base>

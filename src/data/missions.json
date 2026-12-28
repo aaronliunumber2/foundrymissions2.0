@@ -1,0 +1,5343 @@
+[
+ {
+  "id": 1,
+  "link": "the-great-escape",
+  "name": "The Great Escape",
+  "author": "Zorbane",
+  "crypticId": "HN57YTB7C",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 1,
+  "updated": "2020-05-18",
+  "description": "You have been contacted by Starfleet Intelligence for a high priority mission.  They have set a meeting with their contact just outside Deep Space K-7.\n\nThe mission is Section G14 classified and not until you meet their contact will you receive any more details.  All that is known is that it will be behind enemy lines.\n\nHowever not all missions go according to plan...\n\nThis mission starts at Deep Space K-7 in the Beta Quadrant, Aldebaran Sector.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Klingons"
+  ],
+  "videos": [
+   "RIn3VhFcC3E"
+  ],
+  "images": [
+   "TheGreatEscape.jpg",
+   "N'VaghSonOfKuul.jpg"
+  ]
+ },
+ {
+  "id": 2,
+  "link": "the-improbable-bulk",
+  "name": "The Improbable Bulk",
+  "author": "Zorbane",
+  "crypticId": "HKFZXUY5N",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 31,
+  "updated": "2019-04-04",
+  "description": "Jeremy Jammer is one of the foremost researchers of Bioengineering in the Federation and has been working on ways to improve the physical abilities of Starfleet’s finest.  A recent breakthrough has impressed his overseer enough that Starfleet itself has been invited to get a first hand look at the results.\n\nUnfortunately for Jammer not everything works out as he’d like which causes some ...big...problems.  It’ll take an intrepid crew and a trip to the Badlands before his bulky adventure is over.\n\nThis mission starts at the Orias System in the Alpha Quadrant, Orias Sector.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "True Way"
+  ],
+  "videos": [],
+  "images": [
+   "3 - 3TDv1.jpg",
+   "6 - Wxlv5.jpg"
+  ]
+ },
+ {
+  "id": 3,
+  "link": "duritanium-man",
+  "name": "Duritanium Man",
+  "author": "Zorbane",
+  "crypticId": "HB74FVQF5",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 41,
+  "updated": "2019-04-04",
+  "description": "A genius scientist.  An ambitious business partner. \n\nSometimes it's a match made in heaven, but when you add a group of desperate Remans, you’ve got a recipe for trouble.  Throw in an invention that could change the fate of the galaxy?  \n\nThat spells disaster.\n\nThis mission starts at the Rhi System in the Beta Quadrant, Sierra Sector.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Borg",
+   "Remans"
+  ],
+  "videos": [],
+  "images": [
+   "Final.jpg"
+  ]
+ },
+ {
+  "id": 4,
+  "link": "purity-i-of-denial",
+  "name": "Purity I Of Denial",
+  "author": "Zorbane",
+  "crypticId": "HDYEF3BGI",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 31,
+  "updated": "2016-09-13",
+  "description": "PURITY\nA StarbaseUGC Featured Episode Series\n\nPart 1/6\n\nThe Federation has been in the throes of war on multiple fronts for multiple years and Starfleet has directed its priorities from exploration and science to efforts to sustain its military machine in all sectors of the quadrant.\n\nExploratory missions are delegated to underqualified personnel with little or no oversight by Starfleet Command.  Their missions have also begun to include the acquisition of resources to aid in the war effort at any cost.\n\nNow rumors have surfaced of a low ranking Admiral who may be taking advantage of the situation and Admiral Kardena of the Starfleet Exploratory Division has finally gotten the authorization to launch an investigation.\n\nNow what he needs is a ship, with an able crew.\n\nThis mission begins at the Malon System in the Beta Ursae Sector Block.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Diplomacy",
+   "Custom Aliens"
+  ],
+  "videos": [
+   "EVNlQkQGi08"
+  ],
+  "images": [
+   "2013-09-29_00004.jpg",
+   "2013-09-29_00005.jpg",
+   "2013-09-29_00007.jpg",
+   "Teaser-5.jpg",
+   "Teaser-6.jpg",
+   "Ep1 1280x720.jpg"
+  ]
+ },
+ {
+  "id": 5,
+  "link": "return-to-oblivion",
+  "name": "Return to Oblivion",
+  "author": "Zorbane",
+  "crypticId": "HJSLVNYG8",
+  "faction": 0,
+  "length": 1,
+  "minLevel": 1,
+  "updated": "2019-04-04",
+  "description": "The Federation is reaching its limits.  Every day dozens of ships are destroyed and thousands of brave men and women are killed in the line of duty.  Ships can be easily replaced but not Starfleet’s finest.  Somehow Starfleet has been able to keep up the influx of personnel and shortages are rarely reported.  \n\nNo one has found a need to question Starfleet’s surprising efficiency, but for one Starfleet officer, a malfunction at a medical starbase could provide the unwanted answer.\n\nThis mission starts at the Briar Patch in the Risa Sector, Beta Quadrant.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Klingons"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 6,
+  "link": "the-galaxys-fair",
+  "name": "The Galaxy's Fair",
+  "author": "Zorbane",
+  "crypticId": "HIL8TIJ29",
+  "faction": 0,
+  "length": 1,
+  "minLevel": 1,
+  "updated": "2019-04-04",
+  "description": "The Galaxy’s Fair is being hosted by the Federation Diplomatic Corps on behalf of Grand Nagus Rom.  Factions from all parts of the known galaxy have joined in a cultural exchange and to get a glimpse of state of the art technology that will be available right around the corner.\n\nAuthor’s Notes:  \n\nThis mission follows Duritanium Man.  It isn’t necessary to play it but there are elements in this mission that reference dialogue or events.  The humour also follows the style of Duritanium Man.\n\nThis mission is a non-combat mission and is atypical of the ones you will find in Star Trek Online.  Instead of a main storyline there are several mini-quests to complete as you explore the convention.\n\nThis mission starts at the Rhi System in the Sierra Sector, Beta Quadrant.",
+  "tags": [
+   "Story",
+   "No Combat",
+   "Ground",
+   "Exploration"
+  ],
+  "videos": [],
+  "images": [
+   "07b1u[1].jpg",
+   "50FB6he[1].jpg",
+   "galaxysfair_starfarertheta.jpg"
+  ]
+ },
+ {
+  "id": 7,
+  "link": "chronotons-and-klingons",
+  "name": "Chronotons and Klingons",
+  "author": "Capt.PFDennis",
+  "crypticId": "HQFXXK5EY",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 16,
+  "updated": "2019-04-04",
+  "description": "You are sent on a Recon Mission to the Bajoran Wormhole, but you discover much more than the Prophets or the Gamma Quadrant. Take a trip back in time and witness familiar events, and possibly save them.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Time Travel",
+   "Klingons",
+   "Romulans"
+  ],
+  "videos": [
+   "fERzcPIg5vw"
+  ],
+  "images": []
+ },
+ {
+  "id": 8,
+  "link": "clean-sweep",
+  "name": "Clean Sweep",
+  "author": "RogueEnterprise",
+  "crypticId": "HMHPVPQP5",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 1,
+  "updated": "2016-09-13",
+  "description": "Behrens Station, one of the largest starship maintenance facilities servicing Starfleet vessels heading to and from the Klingon front, requires your aid providing cover for a task force that will soon be receiving passes by the station's Baryon sweep arrays.\n\nReport to the station and ensure that all ships complete their Baryon particle purging without any interference from the Klingons or other hostile forces.\n\nTrailer link: https://www.youtube.com/watch?v=aZgzFL8q3Hw",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Klingons"
+  ],
+  "videos": [
+   "aZgzFL8q3Hw"
+  ],
+  "images": [
+   "screenshot_2016-08-10-22-41-41.jpg",
+   "screenshot_2016-08-10-22-51-30.jpg",
+   "screenshot_2016-08-10-22-54-05.jpg",
+   "screenshot_2016-08-10-22-58-19.jpg",
+   "screenshot_2016-08-10-22-59-26.jpg",
+   "screenshot_2016-08-10-23-09-57.jpg"
+  ]
+ },
+ {
+  "id": 9,
+  "link": "first-cause-then-effect",
+  "name": "First Cause, Then Effect",
+  "author": "RogueEnterprise",
+  "crypticId": "HC4GKQBYR",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 1,
+  "updated": "2016-07-28",
+  "description": "A member of the Federation Council on board her personal transport has failed to report in after a morale boosting visit to the front lines in the Neutral Zone, along with her Starfleet escorts.\n\nWhile the ship was lost in a rather strange area of space that is rife with unusual spatial anomalies, killing a Federation dignitary would make an excellent trophy for any Klingon warrior...",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Klingons"
+  ],
+  "videos": [],
+  "images": [
+   "screenshot_2016-07-28-20-46-20.jpg",
+   "screenshot_2016-07-28-20-48-45.jpg",
+   "screenshot_2016-07-28-20-52-50.jpg",
+   "screenshot_2016-07-28-21-00-20.jpg",
+   "screenshot_2016-07-28-21-01-26.jpg",
+   "screenshot_2016-07-28-21-07-51.jpg"
+  ]
+ },
+ {
+  "id": 10,
+  "link": "remains-of-the-daimon",
+  "name": "Remains of the DaiMon",
+  "author": "Capt.PFDennis",
+  "crypticId": "HMRY7FJZD",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 31,
+  "updated": "2019-04-04",
+  "description": "You must assist the Ferengi in an urgent matter of State. Important treasures of Ferenginar were stolen. It's up to you and your Ferengi counterpart to retrieve them and apprehend the perpetrator(s).\n\nStory heavy solo mission - Dialogue contains mission info. Must read. All objectives clearly marked. If running through a mission is your preference, this may not be for you. The dialog is integral to this mission. Thanks for playing.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Custom Aliens",
+   "Romulans"
+  ],
+  "videos": [
+   "GAYHQMbF3po"
+  ],
+  "images": []
+ },
+ {
+  "id": 11,
+  "link": "flashpoint-q",
+  "name": "Flashpoint Q",
+  "author": "RogueEnterprise",
+  "crypticId": "HNQZK3KDJ",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 1,
+  "updated": "2016-07-22",
+  "description": "Starfleet has recently retaken a small planet from Klingon forces and are proceeding to build a small base to protect it from counterattack. \n\nYour ship has been ordered to help in the build process, but it appears that a certain omnipotent being has also taken interest in the new outpost, and the Klingons may have more invested in the planet than was previously realized...",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Puzzles",
+   "Klingons",
+   "Q"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 13,
+  "link": "purity-iii-of-honor",
+  "name": "Purity III: Of Honor",
+  "author": "Capt.PFDennis",
+  "crypticId": "HSBBM7P7B",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 31,
+  "updated": "2016-07-13",
+  "description": "Purity \nA StarbaseUGC Featured Episode Series   \n\nPart 3/6\n\nHaving experienced a phenomenon you cannot explain, you regain consciousness in a reality very different from the events you have just witnessed. Admiral Fautor continues her activities, and, for the moment, you are helpless to stop her. You wake to the priority of just surviving and discover just how much damage has been done by the whims of a corrupt Admiral and her lust for power.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Custom Aliens"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 14,
+  "link": "good-intentions--part-i",
+  "name": "Good Intentions - Part I",
+  "author": "RogueEnterprise",
+  "crypticId": "HBR3KGTXD",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 1,
+  "updated": "2016-07-13",
+  "description": "An outpost in the Klingon Neutral Zone needs reinforcing, and your ship has been requested to help defend against the latest assault in the Ker'rat System.\n\nIn the midst of battle, however, a new alien race makes itself known, and the first contact won't exactly be standard procedure.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Diplomacy",
+   "Custom Aliens"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 15,
+  "link": "good-intentions--part-ii",
+  "name": "Good Intentions - Part II",
+  "author": "RogueEnterprise",
+  "crypticId": "HNGW6SNID",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 1,
+  "updated": "2016-07-13",
+  "description": "Try \"Good Intentions - Part I\" before this exciting conclusion!\n\nWhile your attempted first contact with the new alien race didn't go as planned, the Ker'rat outpost under command of Admiral Nalri was hit hard by the Klingons.\n\nYou are ordered to the outpost to assist in the repairs. No sign of the new alien race has been detected since your narrow escape, but that could change at any time...",
+  "tags": [
+   "Story",
+   "Combat",
+   "Ground",
+   "Klingons",
+   "Custom Aliens"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 16,
+  "link": "hero-of-the-empire",
+  "name": "Hero of the Empire",
+  "author": "RogueEnterprise",
+  "crypticId": "HHXIYXNMU",
+  "faction": 1,
+  "length": 2,
+  "minLevel": 1,
+  "updated": "2016-07-29",
+  "description": "Every once in a while, a soldier of the Klingon Defense Force truly distinguishes themselves on the field of battle, making their honor and bravery known across the Empire, their deeds worthy of song.\n\nYou are being summoned to a less than ideal assignment by the Chancellor himself. Are you up to the task of becoming a true Hero of the Empire?",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Federation"
+  ],
+  "videos": [],
+  "images": [
+   "Hero.jpg"
+  ]
+ },
+ {
+  "id": 17,
+  "link": "gemini-ssf1",
+  "name": "Gemini [SSF-1]",
+  "author": "Gorgonops",
+  "crypticId": "HGI6V8SDU",
+  "faction": 0,
+  "length": 3,
+  "minLevel": 1,
+  "updated": "2017-08-23",
+  "description": "A deadly foe strikes at the heart of an alien world as you try to uncover the depths of a conspiracy that threatens to destroy everything that someone holds dear.  The Undine seek to plunge the sector back into war, but are they the true threat?  Team up with Starfleet Security in their first episode to protect the peace that has cost so much to achieve and a people that may yet pay the price for it.\n\nBegins at the Regulus System.\n\nRelated missions:\n-Polarity [SSF-2]\n-Entropy [SSF-3]\n-Continuity [SSF-4]\n-Echoes [SSF2-1]\n-Inversion [SSF2-2]\n-Entanglement [SSF2-3]\n-Refraction [SSF2-4]",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Diplomacy",
+   "Custom Aliens"
+  ],
+  "videos": [
+   "b_CWLW4pxrM"
+  ],
+  "images": [
+   "Port City 2.jpg",
+   "Itrex.jpg",
+   "Ji'Goro 2.jpg",
+   "Captain Ross.jpg",
+   "Gemini - Lab - fin 1.jpg",
+   "Gemini poster.jpg"
+  ]
+ },
+ {
+  "id": 18,
+  "link": "polarity-ssf2",
+  "name": "Polarity [SSF-2]",
+  "author": "Gorgonops",
+  "crypticId": "HH6X26LWZ",
+  "faction": 0,
+  "length": 3,
+  "minLevel": 1,
+  "updated": "2017-08-23",
+  "description": "Control over life, the universe, and everything is fiercely contested in this, the next episode of the Starfleet Security Files and direct sequel to Gemini.  Join Captain Ross again to prevent the Federation from becoming a pawn in a mad game of universal destruction.  An unknown enemy moves in the shadows, skulking in the heart of the Beta Quadrant, though they may not be the only ones who seek doom for us all.\n\nBegins at the Mandel System.\n\nRelated missions:\n-Gemini [SSF-1]\n-Echoes [SSF2-1]\n-Refraction [SSF2-4]",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Custom Aliens"
+  ],
+  "videos": [
+   "H5McqN0riKo"
+  ],
+  "images": [
+   "Andoria 2.jpg",
+   "Andoria 3.jpg",
+   "Ji'Goro.jpg"
+  ]
+ },
+ {
+  "id": 19,
+  "link": "sfi-retrieval",
+  "name": "SFI: Retrieval---S1E3",
+  "author": "logitech007",
+  "crypticId": "HCL33JZ22",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 16,
+  "updated": "2018-06-10",
+  "description": "You and your vessel just finished a three-week layover at Utopia Planitia following the encounter with the My'God species, when you receive some news that one of the Federation's assets is alive. You are tasked to recover this asset. \n\nStarting Location: Bhea system in Vulcan sector in the Beta Quadrant.\n\nSeason 1, Episode 3.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Custom Aliens"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 20,
+  "link": "entropy-ssf3",
+  "name": "Entropy [SSF-3]",
+  "author": "Gorgonops",
+  "crypticId": "HITLSMDRZ",
+  "faction": 0,
+  "length": 3,
+  "minLevel": 51,
+  "updated": "2017-08-23",
+  "description": "Starfleet has sanctioned orders condemning a KDF General to death.  But, what might the damage to the Alliance be if V'kan lives?  Team up with Starfleet Security once again to unearth a conspiracy set in the aftermath of the Iconian War.  Strange new worlds and dark mysteries await in the third episode of the Starfleet Security Files.\n\nBegins at the Japori System.\n\nRelated missions:\n-Gemini [SSF-1]\n-Continuity [SSF-4]\n-Midnight [Cryptic]",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Klingons",
+   "Iconians",
+   "Custom Aliens"
+  ],
+  "videos": [
+   "yTrHXAU6Nnc"
+  ],
+  "images": [
+   "Styi.jpg",
+   "Uchagra 1.jpg",
+   "Epitaph.jpg",
+   "Ross - Entropic.jpg"
+  ]
+ },
+ {
+  "id": 21,
+  "link": "continuity-ssf4",
+  "name": "Continuity [SSF-4]",
+  "author": "Gorgonops",
+  "crypticId": "HD9U5NXYP",
+  "faction": 0,
+  "length": 3,
+  "minLevel": 31,
+  "updated": "2017-08-23",
+  "description": "Violence and diplomacy go tragically hand in hand in this, the finale of the SSF series.  Trade is but a prelude to darker dealings that threaten the core of a society and all that one knows and loves.  However all may not be lost if some have the courage to act.  Join General V'kan, defend a strange new world, and save a people from themselves.\n\nBegins at the Boreth System.\n\nRelated missions:\n-Gemini [SSF-1]\n-Entropy [SSF-3]\n-Echoes [SSF2-1]\n-Refraction [SSF2-4]",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Custom Aliens"
+  ],
+  "videos": [
+   "-Q7VKq-Xs4Q"
+  ],
+  "images": [
+   "Iffar - space.jpg",
+   "Y'ret 1.jpg",
+   "Iffar - complex.jpg",
+   "Boreth 1.jpg",
+   "Resort 5.jpg",
+   "Unam.jpg"
+  ]
+ },
+ {
+  "id": 22,
+  "link": "sfi-orb-of-times1e3",
+  "name": "SFI: Orb Of Time---S1E3",
+  "author": "logitech007",
+  "crypticId": "HDW3KMQQI",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 1,
+  "updated": "2016-07-13",
+  "description": "Lt. Vadik Winn has called you to ask you for a personal favor, with all the help she has given you in the past, you have agreed to help her. You have been informed that the Orb of Time has been stolen but by whom and for what reason.\n\nStarting location: Andoria System in the Vulcan sector in the Beta quadrant.\n\nSeason 1, Episode 3",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Custom Aliens"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 23,
+  "link": "echoes-ssf21",
+  "name": "Echoes [SSF2-1]",
+  "author": "Gorgonops",
+  "crypticId": "HHI382ZH3",
+  "faction": 0,
+  "length": 3,
+  "minLevel": 1,
+  "updated": "2017-08-23",
+  "description": "A world in rebirth is threatened with destruction when a hostile alien power seizes the colony.  You must reach the world of Donia and discover what brings this Conclave to the brink of war with the Federation.  There will be darkness and there will be light in this, the beginning of the second season of the Starfleet Security Files.\n\nBegins at the Donia System.\n\nRelated missions:\n-Gemini [SSF-1]\n-Polarity [SSF-2]\n-Continuity [SSF-4]\n-Inversion [SSF2-2]\n-Refraction [SSF2-4]",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Custom Aliens",
+   "Federation"
+  ],
+  "videos": [
+   "xH7V0wNW6Rw"
+  ],
+  "images": [
+   "Donia - 7.jpg",
+   "Dona - 6.jpg",
+   "Donia - 4.jpg",
+   "Donia - Space 1.jpg",
+   "Lab.jpg",
+   "Ross s2.jpg",
+   "Conclave s2.jpg"
+  ]
+ },
+ {
+  "id": 24,
+  "link": "orders--part-i",
+  "name": "Orders - Part I",
+  "author": "RogueEnterprise",
+  "crypticId": "HAFE8VMEH",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 1,
+  "updated": "2016-09-13",
+  "description": "A remote, hard to reach planet in Eta Eridani has been found to have great quantities of Boromite, which could be used to synthesize dangerous Omega molecules.\n\nKlingon Empire, Romulan Republic and Federation governments have all agreed to quarantine the planet, which sustains an intelligent post-warp civilization. The only problem is, a Federation scientist has defied that agreement -- and if it is discovered, it could mean war.\n\nYour orders are to report to K7 in the Beta quadrant under the guise of completing crew rotations and receive more information on how to curb the situation before it gets any worse.",
+  "tags": [
+   "Story",
+   "No Combat",
+   "Space",
+   "Ground",
+   "Puzzles",
+   "Custom Aliens"
+  ],
+  "videos": [
+   "MQDNtaUgL1o"
+  ],
+  "images": [
+   "OrdersBanner_zpse092d5e0.jpg"
+  ]
+ },
+ {
+  "id": 25,
+  "link": "eons-aei",
+  "name": "Eons [AEI]",
+  "author": "Gorgonops",
+  "crypticId": "HQG8BO5PU",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 16,
+  "updated": "2017-02-05",
+  "description": "The galaxy in 4,500,000 years time: life is scattered, there is no order, and dangerous relics litter space.  A thread from this time connects to 2410, pulling you far beyond the horizons of everything we know and into the middle of this chaotic reality.  How far will you go in this immensity of time when on the other side of inaction waits home?\n\nBegins at the Archer System.\n\nRelated missions:\n-Apex [AEI]\n-Epoch, Part 1 [AEI]\n-Inversion [SSF2-2]",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Exploration",
+   "Time Travel",
+   "Custom Aliens"
+  ],
+  "videos": [],
+  "images": [
+   "Incogneta 2.jpg",
+   "Icogneta 3.jpg",
+   "Station 2.jpg",
+   "Med bay.jpg",
+   "Synthet.jpg",
+   "Eith.jpg",
+   "Vurgat.jpg"
+  ]
+ },
+ {
+  "id": 26,
+  "link": "trident-part-1-aei",
+  "name": "Trident, Part 1 [AEI]",
+  "author": "Gorgonops",
+  "crypticId": "HIR5M47XZ",
+  "faction": 0,
+  "length": 3,
+  "minLevel": 51,
+  "updated": "2017-08-23",
+  "description": "Explore vast worlds hidden in the depths of subspace in this, the first part of a new series.  The Voth offer a joint venture with the Alliance to investigate an unknown signal.  But new hopes are dashed by the perils of the Trident System.  Can an unlikely group discover the secrets of this realm, or will the fire of eternity claim all except those who bow before it?\n\nBegins at the Archer System.\n\nRelated missions:\n-Trident, Part 2 [AEI]\n-Apex [AEI]\n-Echoes [SSF2-1]\n-Inversion [SSF2-2]",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Exploration",
+   "Custom Aliens"
+  ],
+  "videos": [
+   "BD36Cm390hk"
+  ],
+  "images": [
+   "Trident.jpg",
+   "Alpha 5.jpg",
+   "Trident - release 2.jpg",
+   "Burke 3.jpg",
+   "Pim.jpg"
+  ]
+ },
+ {
+  "id": 27,
+  "link": "orders--part-ii",
+  "name": "Orders - Part II",
+  "author": "RogueEnterprise",
+  "crypticId": "HEMIZT89Y",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 1,
+  "updated": "2016-09-29",
+  "description": "Series teaser trailer: http://youtu.be/MQDNtaUgL1o\n\nA team of MACOs snuck aboard your ship and used you to get close to the Federation scientist on the planet of Terlara, a forbidden world. That scientist was an expert on Boromite, a substance which saturates Terlara and could be used to synthesize dangerous Omega particles. After murdering the scientist in cold blood, the soldiers disappeared into the indigenous population, eluding your capture..\n\nA message describing your situation has been dispatched to Starfleet. In the meantime, it is up to your crew to determine how to handle the situation before Major Thrace and his team are able to do any more damage on the planet surface.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Ground",
+   "Puzzles",
+   "Custom Aliens"
+  ],
+  "videos": [
+   "MQDNtaUgL1o"
+  ],
+  "images": [
+   "Orders2Banner.jpg",
+   "orders2shot.jpg"
+  ]
+ },
+ {
+  "id": 28,
+  "link": "trident-part-2-aei",
+  "name": "Trident, Part 2 [AEI]",
+  "author": "Gorgonops",
+  "crypticId": "HAYO957DD",
+  "faction": 0,
+  "length": 3,
+  "minLevel": 51,
+  "updated": "2017-08-23",
+  "description": "The Trident System is failing, the Voth are massing, and the Alliance has just begun to contemplate a return expedition.  But Dr. Burke has a plan of his own, one which may bring total destruction as well as salvation.  Join him (and company) for the conclusion of Trident.\n\nBegins at the Archer System.\n\nRelated missions:\n-Trident, Part 1 [AEI]\n-Apex [AEI]\n-Echoes [SSF2-1]\n-Inversion [SSF2-2]",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Exploration",
+   "Borg",
+   "Custom Aliens"
+  ],
+  "videos": [
+   "qorXdKlYyqo"
+  ],
+  "images": [
+   "Alpha landing 2.jpg",
+   "Friend....jpg",
+   "Grumpy Heights.jpg"
+  ]
+ },
+ {
+  "id": 29,
+  "link": "orders--part-iii",
+  "name": "Orders - Part III",
+  "author": "RogueEnterprise",
+  "crypticId": "HTD7429TK",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 31,
+  "updated": "2016-09-29",
+  "description": "Series teaser trailer: http://youtu.be/MQDNtaUgL1o\n\nYour ship and crew remain in orbit of Terlara after witnessing first hand the use of the Omega bioweapon against unarmed civilians. You hope to right the wrongs wrought by Major Thrace and his squad of MACOs before things get even more out of control than they already are.\n\nThe Prime Directive is broken, lives have been lost. All that matters now is the matter of bringing justice to those that have brought tragedy and death to this forbidden world.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Puzzles",
+   "Custom Aliens"
+  ],
+  "videos": [
+   "MQDNtaUgL1o"
+  ],
+  "images": [
+   "Orders3Teaser.jpg"
+  ]
+ },
+ {
+  "id": 30,
+  "link": "apex-aei",
+  "name": "Apex [AEI]",
+  "author": "Gorgonops",
+  "crypticId": "HNW8WQOYK",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 31,
+  "updated": "2017-08-23",
+  "description": "An ancient vessel has been discovered in outer reaches of the Archer System.  Dark and adrift, it hides its secrets well.  However the Alliance already suspects the ship's creators, an ancient race now feared across the galaxy.\n\nHas an Iconian relic truly been found on the doorstep of Starbase Magellan, or this another's harbinger?  There is only one way to find out, though the path into the unknown may lead far beyond all expectations. \n\nBegins at the Archer System.\n\nRelated missions:\n-Eons [AEI]\n-Trident, Part 1 [AEI]\n-Trident, Part 2 [AEI]\n-Epoch, Part 1 [AEI]",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Puzzles",
+   "Exploration",
+   "Time Travel",
+   "Custom Aliens"
+  ],
+  "videos": [
+   "0a60Q6gV5cw"
+  ],
+  "images": [
+   "Sanctuary 5.jpg",
+   "Sanctuary 4.jpg",
+   "Sanctuary 1.jpg",
+   "No moon.jpg",
+   "Lilly.jpg"
+  ]
+ },
+ {
+  "id": 31,
+  "link": "sfithe-phoenixs1e4",
+  "name": "SFI:The Phoenix---S1E4",
+  "author": "logitech007",
+  "crypticId": "HEPJZMLGW",
+  "faction": 0,
+  "length": 0,
+  "minLevel": 1,
+  "updated": "2016-07-13",
+  "description": "You and your team have caught up with the stolen Orb of Time. It was stolen by an old friend who is intent on changing the past. Will this person successful in changing the past. The clues from the past will help you and your crew put an end to a future threat. We will see how these characters all started their journey to where they are now.\n\nStarting Location: P'Jem, in the Vulcan sector in the Beta quadrant.\n\nSeason 1, Episode 4",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Custom Aliens"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 32,
+  "link": "own-worst-enemy",
+  "name": "Own Worst Enemy",
+  "author": "RogueEnterprise",
+  "crypticId": "HJ7N65ZCI",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 41,
+  "updated": "2016-07-13",
+  "description": "Starfleet has a plan to take the fight to the Borg. Your ship has been ordered to Tazi Station in order to get properly outfitted for the mission.\n\nThings get complicated as a new opponent arrives to make things go awry, and your crew quickly discovers that the main obstacle to completing the mission is none other than themselves.\n\nNote: Try this mission only if you are flying older T5 ships, doesn't work well with newer ships.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Puzzles",
+   "Mirror Federation",
+   "Borg"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 33,
+  "link": "the-search-for-niemy",
+  "name": "The Search for Niemy",
+  "author": "RogueEnterprise",
+  "crypticId": "HN2V3LFZQ",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 16,
+  "updated": "2016-07-13",
+  "description": "This mission is a follow up from \"Good Intentions - Parts I and II\",\n\nA Starfleet captain you owe your life to was reported killed in action during one of your previous missions, but rumors are surfacing that she may be still alive. \n\nHow far will you go to rescue her from forces threatening both Starfleet and Klingon operations in the Neutral Zone?",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Orions"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 34,
+  "link": "sfi-ar-risalahs135",
+  "name": "SFI: Ar Risalah---S1E5",
+  "author": "logitech007",
+  "crypticId": "HHLDUIV24",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 31,
+  "updated": "2016-07-13",
+  "description": "After several deadly attacks by Ar Rislah, the Federation receives Intelligence on where the operation base is located. Starfleet sends vessels to end this threat once and for all. The leader of the Ar Risalah is finally located.\n\nStarting Location: Vulcan system in the Vulcan sector in the Beta quadrant.\n\nSeason 1, Episode 5.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Custom Aliens"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 35,
+  "link": "two-cloaks-one-dagger",
+  "name": "Two Cloaks, One Dagger",
+  "author": "RogueEnterprise",
+  "crypticId": "HDPI3P5O9",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 46,
+  "updated": "2016-07-22",
+  "description": "There is an incoming message from a Starfleet ship in the Imaga system. Fleet Admiral B'helat is requesting your presence in this system to discuss new intelligence that can't be discussed over an open subspace channel.\n\nWhile this information seems critical, the Admiral's signal has been lost, and rumor has it that Section 31 itself is interested in what the Admiral has uncovered...",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Klingons",
+   "Undine"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 36,
+  "link": "sfi-first-contacts1e6",
+  "name": "SFI: First Contact---S1E6",
+  "author": "logitech007",
+  "crypticId": "HPUI3OB5W",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 1,
+  "updated": "2016-07-13",
+  "description": "Starfleet Intelligence needs you and your crew to locate a  missing Federation vessel. You soon come across the vessel with no life signs in low orbit of an inhabited planet which leads to a first contact with a species that was believed to be long extinct.\n\nStarting Location: Pico system in the Vulcan sector in the Beta Quadrant.\n\nSeason 1, Episode 6.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Custom Aliens"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 37,
+  "link": "war-and-q",
+  "name": "War and Q",
+  "author": "RogueEnterprise",
+  "crypticId": "HUYCLBZV9",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 41,
+  "updated": "2016-07-22",
+  "description": "Starfleet has asked you to join with the task force and speak to the Remans, who wish to open negotiations regarding their colony's continued persecution by the Romulans.\n\nBut one of the omnipotent Q beings has taken note of your involvement. Is the Q just out to cause havoc, or does she have something to tell you about the Remans' intentions?",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Diplomacy",
+   "Time Travel",
+   "Romulans",
+   "Remans",
+   "Q"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 38,
+  "link": "starfleet-experimentation",
+  "name": "Starfleet Experimentation",
+  "author": "Bazag",
+  "crypticId": "HBGP3ICQ4",
+  "faction": 0,
+  "length": 1,
+  "minLevel": 1,
+  "updated": "2019-04-06",
+  "description": "A simple request to transport an unknown substance from a fellow Federation starship at JFS-47 in the Pi-Canis sector block gets complicated.\n\nNow, as the captain, you have to struggle to save your ship and the lives of everyone aboard.",
+  "tags": [
+   "Story",
+   "No Combat",
+   "Space",
+   "Ground",
+   "Puzzles"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 39,
+  "link": "enemies-of-the-empire",
+  "name": "Enemies of the Empire",
+  "author": "Bazag",
+  "crypticId": "HFY7GLDMV",
+  "faction": 1,
+  "length": 2,
+  "minLevel": 16,
+  "updated": "2019-04-06",
+  "description": "A brazen assault of a Klingon Colony world has struck at the heart of Klingon honour. You have been given the task of hunting down and dealing with the source of these attacks. Wherever they might come from.\n\nAn investigative journey to restore honour to the Klingon Empire with lots of fighting.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 40,
+  "link": "ghosts-of-the-polmar-ree",
+  "name": "Ghosts of the Polmar Ree",
+  "author": "Bazag",
+  "crypticId": "HABHPTFCU",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 1,
+  "updated": "2019-04-06",
+  "description": "You are called to participate in a secret weapons test in the Eta Eridani Sector Block. Things however don't quite go to plan. It's up to you to determine what happened and how the Polmar Ree fit into all of this.\n\nA Non-Combat investigative mission designed for Solo-play.",
+  "tags": [
+   "Story",
+   "No Combat",
+   "Space",
+   "Ground",
+   "Puzzles",
+   "Diplomacy",
+   "Exploration"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 41,
+  "link": "hidden-intelligence",
+  "name": "Hidden Intelligence",
+  "author": "Bazag",
+  "crypticId": "HU6ZYFPS9",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 1,
+  "updated": "2019-04-06",
+  "description": "Scientists at Memory Alpha have examined an unknown substance and have discovered ut ti gave at least some degree of intelligence. The question is... how much?\n\nA Non-combat tale of exploration, discovery, SCIENCE! and fun.",
+  "tags": [
+   "Story",
+   "No Combat",
+   "Space",
+   "Ground",
+   "Puzzles",
+   "Exploration"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 42,
+  "link": "kai-hard",
+  "name": "Kai Hard",
+  "author": "Bazag",
+  "crypticId": "HQ6ZY7JSD",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 31,
+  "updated": "2019-04-06",
+  "description": "A garbled ancient Bajoran SOS message from inside the Gamma Quadrant draws you through the wormhole. You discover an inhabited by desolate world and a long lost Bajoran religious figure.\n\nFerengi have taken some of the world's inhabitants as prisoners and it's up to you to rescue the prisoners and uncover the secrets of this workd. Whatever happens, it is time to KAI HARD.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Exploration",
+   "Custom Aliens"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 43,
+  "link": "mind-games",
+  "name": "Mind Games",
+  "author": "Bazag",
+  "crypticId": "HN94PPK5S",
+  "faction": 1,
+  "length": 2,
+  "minLevel": 50,
+  "updated": "2019-04-06",
+  "description": "Klingon Intelligence has evidence that Vice Admiral Talar Bazran has been acting strange. A starfleet officer who was a respected warrior and diplomat now resorts to dishonourable assaults on Klingon territory.\n\nThe only possible answer is that this Bajoran is a foul Undine. You have been given the task to take him out.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Exploration",
+   "Custom Aliens"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 44,
+  "link": "more-than-just-missing",
+  "name": "More Than Just Missing",
+  "author": "Bazag",
+  "crypticId": "HN7BCF8XQ",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 31,
+  "updated": "2019-04-06",
+  "description": "The U.S.S. Bazalope-D and Vice Admiral Talar Bazran have gone missing. Their latest report had indicated they had stumbled accross an abandoned Jem'Hadar Attach Ship from the Dominion War. It's up to you to track them down, save the crew and prevent the Jem'Hadar ship from falling into enemy hands.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Exploration",
+   "Custom Aliens"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 45,
+  "link": "photonomy-5-hidden-in-shadows",
+  "name": "Photonomy 5: Hidden in Shadows",
+  "author": "Bazag",
+  "crypticId": "HFRFBIJUO",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 31,
+  "updated": "2019-04-06",
+  "description": "StarbaseUGC Featured Episode Series \n5 of 6\n\nThe fight for holographic rights gets heated as an act of sabotage turns the passageways of your own ship into a battleground. However, that is not the only fight as Darvia mysteriously goes missing leaving you to wonder what is she up to.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Custom Aliens"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 46,
+  "link": "purity-ii-of-thought",
+  "name": "Purity II: Of Thought",
+  "author": "Bazag",
+  "crypticId": "HIDWRM423",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 31,
+  "updated": "2019-04-11",
+  "description": "A StarbaseUGC Featured Episode Series\n\nOf Thought, Part 2 of 6\n\nFleeing for your life in an escaping shuttle you are forced to land on Bilo, Megara III's moon. Soon you discover that there is more to the moon than initially meets the eye and things take a turn for the weird. The The Obani have dominated the Sajan forcing them to work as slaves but something has changed. Uncover the secrets of the past in an attempt to discover the truth about the present.",
+  "tags": [
+   "Combat",
+   "Ground",
+   "Diplomacy",
+   "Exploration",
+   "Custom Aliens"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 47,
+  "link": "the-honour-of-profit",
+  "name": "The Honour of Profit",
+  "author": "Bazag",
+  "crypticId": "HQXLYVX5D",
+  "faction": 1,
+  "length": 2,
+  "minLevel": 16,
+  "updated": "2019-04-11",
+  "description": "Just how much honour is there in seeking profit? Is profit it's own reward In this mission explore the seedy side of the Empire with Ferengi Merchants, shady orions and the well known one of a kind Varon-T disruptor.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Exploration",
+   "Custom Aliens"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 48,
+  "link": "the-mysteries-of-pon-farr",
+  "name": "The Mysteries of Pon Farr",
+  "author": "Bazag",
+  "crypticId": "HGYYMXEB3",
+  "faction": 0,
+  "length": 0,
+  "minLevel": 16,
+  "updated": "2019-04-06",
+  "description": "Something is going on in the Pon Farr Bridge and Elder Sardek needs your help in uncovering the truth. People who enter are never heard of again and all attempts to determine what has happened from the outside have failed. Can you reveal an insidious plot and uncover the mysteries of the Pon Farr Bridge.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Ground",
+   "Exploration",
+   "Romulans"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 49,
+  "link": "wibbly-wobbly-timey-wimey",
+  "name": "Wibbly Wobbly Timey Wimey",
+  "author": "Bazag",
+  "crypticId": "HJUSQESHQ",
+  "faction": 1,
+  "length": 2,
+  "minLevel": 1,
+  "updated": "2019-04-06",
+  "description": "Klingon Intelligence has intercepted Starfleet Comm tradic which contains the mention of a secret research base in the Hromi Cluster and an apparent Starfleet Scientist known as Bob.\n\nYour mission is to head to the Xarantine System and follow this \"Bob\" and his Starfleet Escort to their secret base. Find out what Starfleet is doing there and STOP THEM.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Time Travel",
+   "Custom Aliens"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 50,
+  "link": "memory-lane",
+  "name": "Memory Lane",
+  "author": "Bazag",
+  "crypticId": "HETTHJ7NH",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 31,
+  "updated": "2019-04-06",
+  "description": "While transporting a Bajoran orb and it's Bajoran Vice Admiral escort from Deep Space 9 to Vulcan. Some strange things start to happen in the Holodeck. It's up to you to rescue the Vice Admiral, but who will rescue you as memories from his past become deadly in the present.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Exploration",
+   "Time Travel",
+   "True Way",
+   "Cardassians"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 51,
+  "link": "purity-iv-of-vision",
+  "name": "Purity IV: Of Vision",
+  "author": "castmodean",
+  "crypticId": "HAC5ZH3DG",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 31,
+  "updated": "2016-07-14",
+  "description": "The survivors of the Resnik crash have been rescued from the Megaran moon, Bilo. However surviving the horrors of Bilo is just the first step in unravelling the web of deceit and conspiracy eating its way into the heart of the Federation.\n\nThe mission begins in the Elwing System of the Beta Ursae Sector Block.\n\n((To play this Foundry mission, log onto a level 31+ Federation or Fed Aligned Romulan character, open your Mission Journal (J), click on 'Foundry' tab at the top, and then the 'Spotlight Missions' tab on the left. You'll be able to accept the mission from this tab.))",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Puzzles",
+   "Custom Aliens"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 52,
+  "link": "shore-leave-under-siege",
+  "name": "Shore Leave Under Siege",
+  "author": "johnnysnowball",
+  "crypticId": "HKSLWRBIF",
+  "faction": 0,
+  "length": 3,
+  "minLevel": 1,
+  "updated": "2019-04-07",
+  "description": "Diplomatic/non-combat/romance\n\nYou finally took that vacation to Betazed. Peace, quiet & the great outdoors. What could spoil it? Certainly not the 4 bridge officers who tagged along.\nWhen Admiral Beya enlists your help bringing a potential ally into the Klingon war effort, your holiday takes an eventful turn.\n\nA new alien race. A girl with remarkable skills. A city under siege.\nFaced with a choice that could win or lose the war, can you do the right thing?\n\nINCLUDES:\n* HEAVY dialogue/optionals. Or SKIP\n* Set in 2409 pre-New Accord\n* Built for roleplay immersion\n* Player NOT forced to be attracted to female character.\n*Ground only/Custom maps.\n* Single Fed player/ANY LEVEL\n*1hr+\n\nADVICE:\n*Take a SCI, TAC & Engineer for dialogues\n*Feel free to dress casual (BOFFs too if you wish)\n*1st mission, very experimental\n\nTo begin, go to Betazed in the Betazed Sector of the Alpha Quadrant\n\nFirst published: March 1st, 2014",
+  "tags": [
+   "Story",
+   "No Combat",
+   "Ground",
+   "Puzzles",
+   "Diplomacy",
+   "Custom Aliens"
+  ],
+  "videos": [
+   "KSw-vcP3ZhI"
+  ],
+  "images": [
+   "SHORE LEAVE - final banner.jpg",
+   "Shore Leave POSTER 1D.jpg"
+  ]
+ },
+ {
+  "id": 53,
+  "link": "blast-to-the-past-saving-gideon",
+  "name": "BLAST to the PAST: Saving Gideon",
+  "author": "johnnysnowball",
+  "crypticId": "HHFABJLDV",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 16,
+  "updated": "2016-07-29",
+  "description": "This is a time of struggle and sadness, Captains.\nIf only the news were better.\nMemusnahkan forces have taken much of Sirius and yesterday Risa was lost to us. By today's end their invasion forces will have control of Reytan, Lackey and Bhea. Tomorrow... \nIt will be only a matter of hours before Vulcan falls.\n\nCaptains, this is a critical time. The last stand is upon us. \nWhat can you do for your Federation? How far will you go to protect everything we had?\n\n\nA TOS era time travel adventure.\n\nThe Memusnahkans are taking more territory daily. The Federation grows weaker and weaker. You are fighting a losing war.\nBut is this the way it was meant to be?\n\nTravel back to Kirk's Enterprise and put right what went so very wrong...\n\nINCLUDES:\n* Ground mostly.\n* Light combat.\n* Single Fed player/LEVEL 16+\n* 1hr approx\n\nADVICE:\n* Take a SCI, TAC & Engineer for dialogues.\n* You may want to have a yellow-shirt TOS uniform at the ready.\nFor full effect with Boffs: SCI & TAC= blue shirt, ENG & 4th Boff= red.\n*Please do take any TOS era weapons you managed to pick up from Cryptic mission ‘Night of the Comet’.\n* 2nd mission, little bit experimental.\n\nTo begin, travel to the Zenik System in Celes Sector of the Beta Quadrant\n\nFirst published: May 30th, 2014",
+  "tags": [
+   "Story",
+   "Ground",
+   "Time Travel",
+   "Custom Aliens"
+  ],
+  "videos": [],
+  "images": [
+   "Saving Gideon BANNER.jpg",
+   "War poster 1.jpg"
+  ]
+ },
+ {
+  "id": 54,
+  "link": "delta-volanis-starchaser",
+  "name": "DELTA VOLANIS: Starchaser",
+  "author": "johnnysnowball",
+  "crypticId": "HLWJULHVM",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 1,
+  "updated": "2016-07-29",
+  "description": "A Delta Volanis Exploration Mission\n\nBoldly go to the Delta Volanis Cluster to seek out new life & new civilizations.\n\nINCLUDES:\n*Non-combat roleplay. \n*Single Fed player/ANY LEVEL\n*20-30mins\n* Sorry if the interior does not match your ship. (Hey, It doesn’t match mine either)\n\n\nOPTIONAL:\n* Have Environment suits ready for you and your away team. (EVA suits are not required to play the mission)\n\n\nTo begin, travel to the Delta Volanis Cluster in the Vulcan Sector of the Beta Quadrant\n\nFirst published: October 6th, 2014",
+  "tags": [
+   "Story",
+   "No Combat",
+   "Diplomacy",
+   "Exploration",
+   "Custom Aliens"
+  ],
+  "videos": [],
+  "images": [
+   "STARCHASER banner FINAL.jpg"
+  ]
+ },
+ {
+  "id": 55,
+  "link": "divide-et-impera-redux",
+  "name": "Divide et Impera –Redux-",
+  "author": "johnnysnowball",
+  "crypticId": "HN5DIS8PB",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 16,
+  "updated": "2017-04-02",
+  "description": "Your orders are to take a Starfleet agent deep into Romulan space on a covert mission. But who is your friend … and who is your enemy?\n\n*Single Fed player/LEVEL 16+\n*45mins+\n*You will need a science and tactical officer on away teams\n\n*Based on the removed Cryptic mission that was part of the Romulan Mystery series.\n*Contains some material copied directly from the original version written by Christine ‘Cryptic Kestral’ Thompson.\n*Originally preceded by: ‘Minefield’\n*Originally followed by: ‘Saturday's Child’\n\n\nTo begin, travel to the Tephrei System in the Vendor Sector of the Beta Quadrant\n\n\nFirst published: February 1st, 2015",
+  "tags": [
+   "Story",
+   "Space",
+   "Ground",
+   "Romulans"
+  ],
+  "videos": [
+   "ktA48PScuOA"
+  ],
+  "images": [
+   "DIVIDE  banner FINAL.jpg"
+  ]
+ },
+ {
+  "id": 56,
+  "link": "struck-by-a-viper",
+  "name": "Struck by a Viper",
+  "author": "johnnysnowball",
+  "crypticId": "HMJTS54N3",
+  "faction": 0,
+  "length": 3,
+  "minLevel": 51,
+  "updated": "2016-07-29",
+  "description": "Viper Series Part 1\n\nWhen death strikes on New Venus, it's up to you to launch a murder mystery investigation. To heal, to decipher, or to fight to uncover the truth.\n\nINCLUDES:\n*Single Fed player/ Level 51+\n*1hr+\n*Story & dialogue-driven with optional objectives & dialogue SKIP\n*Has Ground Combat, some of which is optional\n*Optional puzzles/minigames\n*Ground only, NO space\n*Please take a tactical, engineering, and science officer\n\nTo begin, travel to the 13 Ceti System in the Mizar Sector of the Alpha Quadrant (between Tellar and Trill)\n\nFirst published: May 31st, 2015",
+  "tags": [
+   "Story",
+   "Ground",
+   "Puzzles"
+  ],
+  "videos": [],
+  "images": [
+   "Viper BANNER.jpg"
+  ]
+ },
+ {
+  "id": 57,
+  "link": "ico-the-alternative",
+  "name": "[Ico] The Alternative",
+  "author": "johnnysnowball",
+  "crypticId": "HBHFBPCWM",
+  "faction": 1,
+  "length": 2,
+  "minLevel": 57,
+  "updated": "2016-07-29",
+  "description": "Tales from the Frontlines\nAN ICONIAN WAR ANTHOLOGY\n- A Foundry Community Project -\n\nA Klingon KDF mission\n\nWhile the Krenim toy around with the timeline there are true warriors willing to meet their end in search of a weapon worthy of song!\nJoin a real battle! Go to the Kahless Expanse in the Gorath Sector of the Beta Quadrant and test a weapon that will help us to ATTACK the Iconian taHqeq veQ!\n\n\nINCLUDES:\n*Single KDF player/ Level 57+\n* Takes place during The Iconian War series, immediately after episode ‘Butterfly’\n*Designed primarily for Klingon RP\n*Ground and space\n*Story-driven with optional dialogue and combat\n*45 mins+\n\n*ENVIRONMENTAL SUIT REQUIRED\n\n\nFirst published: August 29th, 2015",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Klingons"
+  ],
+  "videos": [],
+  "images": [
+   "ALTERNATE.jpg"
+  ]
+ },
+ {
+  "id": 58,
+  "link": "photonomy-3-lux-bellatores",
+  "name": "Photonomy 3: Lux Bellatores",
+  "author": "johnnysnowball",
+  "crypticId": "HQI6BBA2F",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 16,
+  "updated": "2016-07-29",
+  "description": "Starbase UGC Featured Episode Series\n\nPart 3/6\n\nThe discovery of another deadly probe in Earth orbit leads to a possible clue as to their origin until a hostage crisis draws you away to Tellar Prime. The Holograms are fighting back and the safety of an entire city is in your hands.\n\nINCLUDES:\n*Single Fed player/ Level 16+\n*30mins+\n*Story & dialogue-driven with optional objectives\n*Has optional ground combat\n*Player must be able to follow dialogue instructions in order to complete optional path.\n\nTo begin, travel to the Wolf 359  System in the Vulcan  Sector of the Beta  Quadrant\n\n\nFirst published: October  20th, 2015",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Diplomacy"
+  ],
+  "videos": [],
+  "images": [
+   "PHOTONOMY 0 title banner.jpg",
+   "PHOTONOMY 3.jpg"
+  ]
+ },
+ {
+  "id": 59,
+  "link": "photonomy-4-pride--luminance",
+  "name": "Photonomy 4: Pride & Luminance",
+  "author": "johnnysnowball",
+  "crypticId": "HFC5ANGOW",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 31,
+  "updated": "2016-07-29",
+  "description": "Starbase UGC Featured Episode Series\n\nPart 4/6\n\nYou must meet up with the freighter Borcallan to learn who is involved in the scheme to attack Earth with deadly probes. Ralen Meese stirs up more trouble with the Photonics, forcing you to attempt a rescue mission on the moon.\n\n\nINCLUDES:\n*Single Fed player/ Level 31+\n*30mins+\n*Story & dialogue-driven\n\nTo begin, travel to the Wolf 359  System in the Vulcan  Sector of the  Beta  Quadrant\n\n\nFirst published: October  20th, 2015",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Orions"
+  ],
+  "videos": [],
+  "images": [
+   "PHOTONOMY 0 title banner.jpg",
+   "PHOTONOMY 4.jpg"
+  ]
+ },
+ {
+  "id": 60,
+  "link": "hunt-for-a-viper",
+  "name": "Hunt for a Viper",
+  "author": "johnnysnowball",
+  "crypticId": "HBORYFZDV",
+  "faction": 0,
+  "length": 3,
+  "minLevel": 35,
+  "updated": "2016-07-29",
+  "description": "Viper Series Part 2\n\nThe hunt begins. \n\nIn ‘Struck by a Viper’, you saw first-hand what it means to be targeted by the assassin known by many names, but to Starfleet he is ‘The Viper’. In this mission, you have the chance to hunt down this killer and bring him to justice.\n\nFirst, you have to catch him.\n\n\nINCLUDES\n*Single Fed player/ Level 35+\n*1hr+\n*Story & dialogue-driven with optional paths.\n*Ground and Space combat\n*Much less puzzly than Part 1\n*Please take a tactical, engineering, and science officer\n\nTo begin, travel to the Arucanis Arm Cluster in the Celes Sector of the Beta Quadrant\n\n\nFirst published: April 29th, 2016",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Orions",
+   "Custom Aliens"
+  ],
+  "videos": [],
+  "images": [
+   "Viper 2 BANNER.jpg"
+  ]
+ },
+ {
+  "id": 61,
+  "link": "chasing-chalaskie",
+  "name": "Chasing Chalaskie",
+  "author": "Capt.PFDennis",
+  "crypticId": "HKCX44FXY",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 51,
+  "updated": "2016-07-14",
+  "description": "Sequel to Kirkfat's \"Dance of the Dead\". An epic adventure through custom ground and space environments. You are sent to find a Starfleet captain after his whereabouts and intentions have come into question. It becomes a matter of life and death and life. \n\nNOTE: This mission is not entirely serious. A FLOATER IS REQUIRED ON ONE OF THE MAPS TO COMPLETE. PLEASE HAVE ONE HANDY. THERE IS NO WAY FOR AN AUTHOR TO SUPPLY ONE. THEY CAN BE OBTAINED AT THE RESORT ON RISA. Play time is about an hour.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Custom Aliens"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 62,
+  "link": "class-dismissed--part-1",
+  "name": "Class Dismissed - Part I",
+  "author": "Capt.PFDennis",
+  "crypticId": "HSZA4B4IB",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 16,
+  "updated": "2019-04-04",
+  "description": "On a routine exploration mission, boredom suddenly becomes danger and trust becomes a commodity.\nNOTE: Part 1 of a 3 part mission, complete with cliffhanger. Mission is very story oriented. Player must read all dialogue and use mini map. ALL LOCATIONS ARE MARKED, THIS MISSION HAS GONE THRU AN OVERHAUL TO BRING UP TO DATE. TAKE YOUR TIME. FOLLOW DIRECTIONS. 6/23/13.",
+  "tags": [
+   "Story",
+   "Space",
+   "Ground",
+   "Custom Aliens"
+  ],
+  "videos": [
+   "wYAFEYudu5M"
+  ],
+  "images": []
+ },
+ {
+  "id": 63,
+  "link": "class-dismissed--part-ii",
+  "name": "Class Dismissed - Part II",
+  "author": "Capt.PFDennis",
+  "crypticId": "HUMA8LBGG",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 31,
+  "updated": "2019-04-04",
+  "description": "The continuation of Class Dismissed - Part I. We pick up after discovering a vital clue and in a precarious situation for you and your crew.\n\nNOTE: This is a story heavy mission. Every objective is clearly described. Waypoints are challenging, not all at 0 altitude.TAKE YOUR TIME AND FOLLOW DIRECTIONS.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Custom Aliens"
+  ],
+  "videos": [
+   "wYAFEYudu5M"
+  ],
+  "images": []
+ },
+ {
+  "id": 64,
+  "link": "class-dismissed--part-iii",
+  "name": "Class Dismissed - Part III",
+  "author": "Capt.PFDennis",
+  "crypticId": "HBSZ66V5C",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 31,
+  "updated": "2019-04-04",
+  "description": "The conclusion of the Class Dismissed series. We pick up just as your ship and crew are leaving the Targol System en route to Deep Space Three. Captain Tolson and her Diplomatic Team were back on the moon base of Lubinus in discussions with Clybin Frange.\n\n This is the final chapter of the trilogy.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Custom Aliens"
+  ],
+  "videos": [
+   "wYAFEYudu5M"
+  ],
+  "images": []
+ },
+ {
+  "id": 65,
+  "link": "cold-metal-by-moonlight",
+  "name": "Cold Metal By Moonlight",
+  "author": "Capt.PFDennis",
+  "crypticId": "HAN6P845M",
+  "faction": 0,
+  "length": 3,
+  "minLevel": 41,
+  "updated": "2017-04-01",
+  "description": "Progress becomes vendetta as the Federation's newest advancement is coveted by enemies. It is villainy from every direction in this epic feature length mission. Single player only. Having an EV suit is preferred, though completable without one, immersion will suffer. \nThis is a lengthy extended mission. There really is no superfluous information. I hope you enjoy it. Thank you for playing.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Custom Aliens"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 66,
+  "link": "for-every-action-part-1",
+  "name": "For Every Action Part 1",
+  "author": "Capt.PFDennis",
+  "crypticId": "HTZBMWIRJ",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 1,
+  "updated": "2016-09-13",
+  "description": "Tasked with a rescue mission to recover a lost Tellarite freighter, you discover what could be the end of a civilization and a dark secret best not uncovered. This is part 1 of a 3 part story. Enjoy Parts 2&3, as well. Playtime is less than 30 minutes.\nNote: Best if player has access to an EVA suit, though it isn't necessary to play or complete the mission. It will help with story immersion.",
+  "tags": [
+   "Story",
+   "Space",
+   "Ground",
+   "Diplomacy",
+   "Custom Aliens"
+  ],
+  "videos": [
+   "4Ji6PuT3t2c"
+  ],
+  "images": []
+ },
+ {
+  "id": 67,
+  "link": "for-every-action-part-2",
+  "name": "For Every Action Part 2",
+  "author": "Capt.PFDennis",
+  "crypticId": "HEMYTR26H",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 31,
+  "updated": "2016-09-13",
+  "description": "This is part 2 of For Every Action. It takes up where Part 1 left off, in your Ready Room, in orbit of Tellar Prime. This is the middle portion of the story and as your investigation heats up, so does the action.\n\nRating note: Authors cannot control loading of maps or ability to scan for objectives or Foundry bugs like falling through floors. They do happen from time to time.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Diplomacy",
+   "Custom Aliens"
+  ],
+  "videos": [
+   "4Ji6PuT3t2c"
+  ],
+  "images": []
+ },
+ {
+  "id": 68,
+  "link": "for-every-action-part-3",
+  "name": "For Every Action Part 3",
+  "author": "Capt.PFDennis",
+  "crypticId": "HFMCMXFAP",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 31,
+  "updated": "2016-09-13",
+  "description": "The conclusion to the \"For Every Action\" Trilogy. Again, the story picks up where the last left off. The start point remains in the Icari System of the Alpha Centauri Sector for ease of play.\nAs you scramble to save the home world of one of the Federation's founding races, it becomes clear that everything that made you put on a Starfleet uniform may be dying along with the victims of a genetically engineered virus.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Diplomacy",
+   "Custom Aliens"
+  ],
+  "videos": [
+   "4Ji6PuT3t2c"
+  ],
+  "images": []
+ },
+ {
+  "id": 69,
+  "link": "general-rebellion",
+  "name": "General Rebellion",
+  "author": "Capt.PFDennis",
+  "crypticId": "HL29LN7JT",
+  "faction": 1,
+  "length": 2,
+  "minLevel": 16,
+  "updated": "2016-07-14",
+  "description": "KDF SPOTLIGHT MISSION\n\nYou are called to the Great Hall and given a covert mission to stop a rebellion against the Klingon Empire, and to apprehend the rebel leader. This is a solo RP mission containing both Space and Ground Combat. Time to complete approx. 45 minutes.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Puzzles",
+   "Klingons"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 70,
+  "link": "happiness-is-a-warm-gorn",
+  "name": "Happiness is a Warm Gorn",
+  "author": "Capt.PFDennis",
+  "crypticId": "HQ5T9WF8D",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 1,
+  "updated": "2016-07-14",
+  "description": "You have been assigned to Starfleet Intelligence to unravel a mystery that could shift the balance of power in the Alpha Quadrant. It begins in the Maro System of the Regulus Sector Block. Story oriented mission. If you don't enjoy reading, do not play. There is both space and ground combat. Author not responsible for lags, falling through floors, other Foundry bugs, or player not reading. If an objective can't be found, it isn't for lack of direction.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Orions"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 71,
+  "link": "jolan-truth",
+  "name": "Jolan Truth",
+  "author": "Capt.PFDennis",
+  "crypticId": "HHFFLFFJD",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 31,
+  "updated": "2016-07-14",
+  "description": "Sequel to \"Remains of the Daimon\". Story heavy solo mission. I would strongly suggest playing the first mission in this series before attempting this one. Though it isn't impossible to figure out, I think it would be more fun, and make more sense. All information to complete this mission with ease is included in visuals and dialogue. Dialog is integral. Rushing through is not recommended.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Custom Aliens",
+   "Romulans"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 72,
+  "link": "king-for-a-day",
+  "name": "King For A Day",
+  "author": "Capt.PFDennis",
+  "crypticId": "HM7IFIEI5",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 41,
+  "updated": "2016-09-13",
+  "description": "You are given orders to report for duty at a new forward HQ, Starbase 261 adjacent to both the Klingon and Romulan borders. Upon your arrival, you are put directly to work, taking back the station from intruders. That is just the beginning in this solo RP mission. Can you solve the mystery?",
+  "tags": [
+   "Story",
+   "Space",
+   "Ground",
+   "Klingons",
+   "Custom Aliens",
+   "Romulans"
+  ],
+  "videos": [
+   "xKVUN-lAzIM"
+  ],
+  "images": []
+ },
+ {
+  "id": 73,
+  "link": "photonomy-2-dawns-angry-light",
+  "name": "Photonomy 2: Dawn's Angry Light",
+  "author": "Capt.PFDennis",
+  "crypticId": "HUAIJZSK8",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 31,
+  "updated": "2019-04-04",
+  "description": "PHOTONOMY\nA StarbaseUGC Featured Episode Series\n\nPart 2/6\n\nStill in the Sol system, several starships patrol Earth's wide security perimeter, stopping only to inspect and retask orbiting satellites in the defense grid. Several ships have experienced false alarms as various anomalies have triggered flags in the verteron scans. \n\nParanoia is beginning to spread as more reports of protests pour in from several Federation allied planets.\n\nINCLUDES\n*Single Fed player/Level 31+\n*30mins+\n*Story & dialogue-driven\n*Has Space & Ground combat\n\nTo begin, travel to the Wolf 359 System in the Vulcan Sector of the Beta Quadrant.\n\nSee the StarbaseUGC homepage for access to additional media content for each episode. We hope you enjoy it.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Diplomacy",
+   "Orions",
+   "Custom Aliens",
+   "Romulans"
+  ],
+  "videos": [
+   "KebR1jm9VPY",
+   "wLd05k48L4M"
+  ],
+  "images": []
+ },
+ {
+  "id": 74,
+  "link": "purity-revisited-of-peace",
+  "name": "Purity Revisited: Of Peace",
+  "author": "Capt.PFDennis",
+  "crypticId": "HQT2VXZQ6",
+  "faction": 0,
+  "length": 3,
+  "minLevel": 1,
+  "updated": "2016-08-01",
+  "description": "From the author of the Purity storyline, this is an add-on. The people of Megara remain damaged by Federation interference. You must return on a diplomatic mission and attempt to bring peace to a shattered culture. Labelled start point for updated ESD.\n\nThis mission is very dialog oriented. There is much reading. It is a diplomatic mission, though there is some combat. If you do not want to read, I suggest you not accept this mission. I am stating this up front because I do not wish to get low rated because it is story heavy. Mission also runs about 70 minutes. Thank you. I hope you enjoy it.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Diplomacy",
+   "Klingons",
+   "Custom Aliens",
+   "Romulans"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 75,
+  "link": "respect-for-your-elders",
+  "name": "Respect for Your Elders",
+  "author": "Capt.PFDennis",
+  "crypticId": "HB7T73XL4",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 31,
+  "updated": "2016-07-14",
+  "description": "A famous Starfleet Admiral's favorite granddaughter has gone missing from the Academy. It's your job to track her down before the Admiral finds out. The girl is trouble and she's not the only one, as you run into obstacles along the way. Be careful as your luck runs hot and cold over one long day. Best for Solo RP. Dialogue heavy in sections. Mission is approximately an hour long, reading every line.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Custom Aliens"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 76,
+  "link": "the-mouths-of-beasts-and-babes",
+  "name": "The Mouths of Beasts and Babes",
+  "author": "Capt.PFDennis",
+  "crypticId": "HAHMT346E",
+  "faction": 0,
+  "length": 3,
+  "minLevel": 31,
+  "updated": "2016-07-14",
+  "description": "You are sidetracked on the way to delivering a much needed vaccine to a plague ridden world. Can you manage to save 750,000 souls from a fatal disease and possibly redeem a few more?\nAccept this mission and find out.\n\nThe mission begins in the Daise System of the Psi Velorum Sector. Solo RP. Heavily story oriented and playtime is roughly 90 minutes.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Diplomacy",
+   "Exploration",
+   "Custom Aliens"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 77,
+  "link": "to-free-or-not-to-free",
+  "name": "To Free or Not to Free",
+  "author": "Capt.PFDennis",
+  "crypticId": "HUE24HEMP",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 41,
+  "updated": "2016-07-14",
+  "description": "Starfleet would like you to oversee delivery of a new \"Peacemaker\" weapon to the Sol System. If approved by the War Department's Board of Regents, it could put an end to war in the quadrant.\n\nNOTE: A word of caution up front. If you do not like to read all the directions and dialogue, you may find yourself stuck. Use your Mini-Map as well. All reach markers are visible. Everything is here to guide you on the mission. It is very story oriented.",
+  "tags": [
+   "Story",
+   "Space",
+   "Ground",
+   "Borg",
+   "Custom Aliens"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 78,
+  "link": "trill-death-do-us-part--part-i",
+  "name": "Trill Death Do Us Part - Part I",
+  "author": "Capt.PFDennis",
+  "crypticId": "HAKULAC6Y",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 35,
+  "updated": "2019-04-04",
+  "description": "A Starfleet Officer is discovered in a forgotten Cardassian POW camp. You are sent to the Arawath System (Zeta Andromedae) to retrieve him and return him to Starfleet Headquarters to a hero's welcome. Somewhere between the Arawath POW camp and Earth, the officer's heroism becomes increasingly questionable. Just who are you bringing back home?\n\nDETAILS: Solo play only. Story heavy mission with plenty of combat. Please be advised, there is no optional dialog. Thanks in advance for playing. Have fun.",
+  "tags": [
+   "Story",
+   "Space",
+   "Ground",
+   "Cardassians",
+   "Custom Aliens"
+  ],
+  "videos": [
+   "CmjgRKgNQTE"
+  ],
+  "images": []
+ },
+ {
+  "id": 79,
+  "link": "trill-death-do-us-part--part-ii",
+  "name": "Trill Death Do Us Part - Part II",
+  "author": "Capt.PFDennis",
+  "crypticId": "HHRKWSIO5",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 31,
+  "updated": "2019-04-04",
+  "description": "The conclusion of the story from Part I. You and your team have been trapped inside the mind of a dangerous Cardassian operative, while investigating attacks on your ship and the past of a Starfleet hero.\n\nDialog heavy mission with space and ground combat. Solo play recommended. Running time: approx. 30 minutes.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Cardassians",
+   "Custom Aliens"
+  ],
+  "videos": [
+   "CmjgRKgNQTE"
+  ],
+  "images": []
+ },
+ {
+  "id": 80,
+  "link": "unbeknownst-part-2",
+  "name": "Unbeknownst Part 2",
+  "author": "Capt.PFDennis",
+  "crypticId": "HGRWIBU4E",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 31,
+  "updated": "2016-07-14",
+  "description": "This is the continuation of Unbeknownst-Part I. You pick up the story as you left it, on the Maintenance Deck of your ship. Proceed to the Europani System in the Regulus Sector Block.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Custom Aliens"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 81,
+  "link": "unbeknownst-part-i",
+  "name": "Unbeknownst Part I",
+  "author": "Capt.PFDennis",
+  "crypticId": "HQYAWDNEU",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 31,
+  "updated": "2016-07-14",
+  "description": "You are urgently needed to ferry a prisoner to Bolarus to stand trial in the assassination of the Bolian Minister. The Bolians have won thier extradition ruling and will, most likely execute a member of Starfleet. It is a situation that requires your diplomatic and objective frame of mind. Checked for errors 8/7/14. I didn't find any issues. Follow objectives to yellow circles. All are functioning. They may not be on the paths, but they are on the maps.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Cardassians",
+   "Custom Aliens"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 82,
+  "link": "the-phoenix-of-bavar--part-i",
+  "name": "The Phoenix of Bavar - Part I",
+  "author": "Capt.PFDennis",
+  "crypticId": "HCQMCNDSI",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 31,
+  "updated": "2016-09-13",
+  "description": "Published under @PFDennis\n\nA small Klingon craft with a single warrior aboard is discovered deep within Federation Space. Everyone, it seems, needs to know why but you are the one they send. The more you learn, the less you know. Every question raises two more. It's seems like a fire that is spreading out of control. It's up to you to extinguish it.",
+  "tags": [
+   "Story",
+   "Space",
+   "Klingons",
+   "Cardassians",
+   "Custom Aliens"
+  ],
+  "videos": [
+   "iAgMlGXeH2A"
+  ],
+  "images": []
+ },
+ {
+  "id": 83,
+  "link": "the-phoenix-of-bavar--part-ii",
+  "name": "The Phoenix of Bavar - Part II",
+  "author": "Capt.PFDennis",
+  "crypticId": "HSU2HITY4",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 31,
+  "updated": "2016-09-13",
+  "description": "Published under @PFDennis\n\nThis is Part II, and the conclusion to The Phoenix of Bavar-Part I. This mission picks up where the first left off. You enter at the Vorta Cloning Facility in the Bavar System. Edited and republished on 2/26/14.\n\nNOTE: There is a lighting effect in a few areas that has a loud sound effect along with it. If it becomes annoying, just adjust your effects volume in 'Options', as the effect is quite neccessary.",
+  "tags": [
+   "Story",
+   "Space",
+   "Ground",
+   "Klingons",
+   "Cardassians",
+   "Custom Aliens"
+  ],
+  "videos": [
+   "iAgMlGXeH2A"
+  ],
+  "images": []
+ },
+ {
+  "id": 1050,
+  "link": "healing-old-wounds-episode-i",
+  "name": "Healing Old Wounds (Episode I)",
+  "author": "aleniskendra",
+  "crypticId": "HDIEHX68K",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 1,
+  "updated": "2016-07-15",
+  "description": "Report to the conference room in the Spacedock Operations Center immediately! A priority one transmission has been routed there and is awaiting your attention. \n\nA state of emergency has been declared in the Bajoran city of Hathon. Laakar, a scientist from the planetary Center for Disease Control and Prevention, is requesting that you leave to rendezvous with him on Bajor immediately. This mission will call for scientific, diplomatic and tactical skills, both in space and on the ground. \n\n“Of Bajor & Cardassia” is an ongoing series which revolves around the occupants of these two worlds and explores the rich cultural heritage of both peoples, as well as their uncertain futures.  Fans of DS9 will especially appreciate the topics and characters, but a background in Deep Space Nine is not required.",
+  "tags": [
+   "Story",
+   "Ground",
+   "Puzzles",
+   "Diplomacy",
+   "True Way",
+   "Cardassians"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 1051,
+  "link": "the-terrible-teens-episode-1",
+  "name": "The Terrible Teens: Episode 1",
+  "author": "aleniskendra",
+  "crypticId": "HH7H82W62",
+  "faction": 0,
+  "length": 1,
+  "minLevel": 1,
+  "updated": "2016-08-15",
+  "description": "The Terrible Teens: Episode 1\n(A Fast Foundry Frolic)\n\nTeenagers can be tempermental, right? So, what happens when you have an extremely brilliant teenager... who is also half-Vulcan, half-Bajoran and has some serious emotional issues? Oh, and whose parents are high profile Starfleet consultants?\n\nAdmiral Marconi is asking for your help to get this young woman to her father on Vulcan... before she causes an interplanetary diplomatic catastrophe of unknown proportions!\n\nTo begin this mission, you'll need to pick up counselor Maroia Antax from the sub-level office space of Earth Space Dock. Take the turbo lift below  the infirmary to Deck 83 - Red. (Be sure it is RED, not Blue.) Her office door is on the left.\n\nAll combat in this mission is OPTIONAL!\n\nA few special button symbols to look for:\n[Tac.] = This option includes combat\n[>>] = This option is faster and eliminates some of the dialogue or optional objectives.\n[Dip.] = This option avoids combat and probably involves more reading.",
+  "tags": [
+   "Story",
+   "Space",
+   "Ground",
+   "Puzzles",
+   "Diplomacy",
+   "Orions",
+   "Klingons",
+   "Cardassians"
+  ],
+  "videos": [],
+  "images": [
+   "TerribleTeensScreenie.jpg",
+   "TerribleTeensScreenie2.jpg",
+   "tpashapad.jpg"
+  ]
+ },
+ {
+  "id": 1052,
+  "link": "ghosts-of-war-part-i",
+  "name": "Ghosts of War, Part I",
+  "author": "NCC-89471",
+  "crypticId": "HBPDJHGFE",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 16,
+  "updated": "2019-04-10",
+  "description": "aka \"Murdered World\"\nStarting location: Sierra Outpost II (Beta Quadrant, Sierra sector)\n\nThe unthinkable has happened: A thalaron weapon has been used on a planetary scale, sparking a new crisis for the Federation. Who is behind the attack, and can they be stopped before striking again?",
+  "tags": [
+   "Story",
+   "Puzzles"
+  ],
+  "videos": [],
+  "images": [
+   "GoW1 (1).jpg",
+   "GoW1 (2).jpg",
+   "GoW1 (3).jpg",
+   "GoW1 (4).jpg",
+   "GoW1 (5).jpg",
+   "GoW1 (6).jpg"
+  ]
+ },
+ {
+  "id": 1053,
+  "link": "ghosts-of-war-part-ii",
+  "name": "Ghosts of War, Part II",
+  "author": "NCC-89471",
+  "crypticId": "HI6PMJ2Y8",
+  "faction": 0,
+  "length": 3,
+  "minLevel": 16,
+  "updated": "2019-04-10",
+  "description": "aka \"Extraordinary Rendition\"\nStarting point: Chiron system (Beta Quadrant, Sierra sector)\n\nTo prevent a thalaron attack against the Federation, you must find and capture a rogue Romulan senator - by any means necessary. But the weapon may not be the only secret he holds...",
+  "tags": [
+   "Story",
+   "Puzzles",
+   "Romulans"
+  ],
+  "videos": [],
+  "images": [
+   "GoW2 (1).jpg",
+   "GoW2 (2).jpg",
+   "GoW2 (3).jpg",
+   "GoW2 (4).jpg",
+   "GoW2 (5).jpg",
+   "GoW2 (6).jpg",
+   "GoW2 (7).jpg",
+   "GoW2 (8).jpg"
+  ]
+ },
+ {
+  "id": 1054,
+  "link": "ghosts-of-war-part-iii",
+  "name": "Ghosts of War, Part III",
+  "author": "NCC-89471",
+  "crypticId": "HLAJXIZUN",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 35,
+  "updated": "2019-04-10",
+  "description": "aka \"Chasing Ghosts\"\nStarting location: Minos Korva system (Alpha Quadrant, Minos Korva sector)\n\nAboard a hijacked Starfleet escort, an unknown adversary blazes a trail of mayhem across Beta and Alpha Quadrants - leading to a revelation that could drastically shift the balance of power.",
+  "tags": [
+   "Story",
+   "Klingons",
+   "True Way",
+   "Cardassians"
+  ],
+  "videos": [],
+  "images": [
+   "GoW3 (1).jpg",
+   "GoW3 (2).jpg",
+   "GoW3 (3).jpg",
+   "GoW3 (4).jpg",
+   "GoW3 (5).jpg",
+   "GoW3 (6).jpg",
+   "GoW3 (7).jpg"
+  ]
+ },
+ {
+  "id": 1055,
+  "link": "ghosts-of-war-part-iv",
+  "name": "Ghosts of War, Part IV",
+  "author": "NCC-89471",
+  "crypticId": "HFDLKG5XV",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 35,
+  "updated": "2019-04-10",
+  "description": "aka \"The Portal\"\nStarting location: DS9 Promenade (Alpha Quadrant, Bajor sector)\n\nFrom the cold ashes of the Dominion War, a dark, unholy alliance has risen. To uncover their intentions, you must learn the secret of a mysterious gateway deep behind enemy lines...",
+  "tags": [
+   "Story",
+   "True Way",
+   "Cardassians"
+  ],
+  "videos": [],
+  "images": [
+   "GoW4 (1).jpg",
+   "GoW4 (2).jpg",
+   "GoW4 (3).jpg",
+   "GoW4 (4).jpg",
+   "GoW4 (5).jpg",
+   "GoW4 (6).jpg",
+   "GoW4 (7).jpg",
+   "GoW4 (8).jpg"
+  ]
+ },
+ {
+  "id": 1056,
+  "link": "ghosts-of-war-part-v",
+  "name": "Ghosts of War, Part V",
+  "author": "NCC-89471",
+  "crypticId": "HDISRTVDK",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 35,
+  "updated": "2019-04-10",
+  "description": "aka \"Operation Wolverine\"\nStarting location: Wolf 359 system (Beta Quadrant, Vulcan sector)\n\nYou must lead the defense of Earth against an audacious decapitation strike by the enemy alliance. Will the Federation's darkest hour since the Dominion War be its finest - or its last?",
+  "tags": [
+   "Story",
+   "Combat",
+   "True Way",
+   "Cardassians"
+  ],
+  "videos": [],
+  "images": [
+   "GoW5 (1).jpg",
+   "GoW5 (2).jpg",
+   "GoW5 (3).jpg",
+   "GoW5 (4).jpg",
+   "GoW5 (5).jpg",
+   "GoW5 (6).jpg",
+   "GoW5 (7).jpg"
+  ]
+ },
+ {
+  "id": 1057,
+  "link": "ghosts-of-war-part-vi",
+  "name": "Ghosts of War, Part VI",
+  "author": "NCC-89471",
+  "crypticId": "HB3UDU2GK",
+  "faction": 0,
+  "length": 0,
+  "minLevel": 35,
+  "updated": "2019-04-10",
+  "description": "aka \"Time's Hammer\"\nStarting location: Servin system (Beta Quadrant, Kassae sector)\n\nTo remove the enemy threat once and for all, you must pursue them across space... and time. The \"Ghosts of War\" saga comes to an unforgettable conclusion - thousands of years before it began.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Ground",
+   "Time Travel",
+   "True Way",
+   "Cardassians",
+   "Iconians"
+  ],
+  "videos": [],
+  "images": [
+   "GoW6 (1).jpg",
+   "GoW6 (2).jpg",
+   "GoW6 (3).jpg",
+   "GoW6 (4).jpg",
+   "GoW6 (5).jpg",
+   "GoW6 (6).jpg"
+  ]
+ },
+ {
+  "id": 1058,
+  "link": "rom-valley-of-the-shadow-i",
+  "name": "Valley of the Shadow 1 [Rom][F]",
+  "author": "NCC-89471",
+  "crypticId": "HBHYV0LP6",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 31,
+  "updated": "2019-04-10",
+  "description": "aka \"Into the Valley\"\nStarting location: Japori System (Beta Quadrant, Japori Sector)\nFOR STARFLEET-ALLIED ROMULAN REPUBLIC CHARACTERS ONLY\n\nA conquered people, fighting for freedom from the Star Empire, reach out to the Republic for help... unaware of a devastating new Tal Shiar weapon that may spell doom for both your peoples.",
+  "tags": [
+   "Story",
+   "Ground",
+   "Puzzles",
+   "Diplomacy",
+   "Custom Aliens",
+   "Romulans"
+  ],
+  "videos": [],
+  "images": [
+   "VotS1.jpg",
+   "VotS1 (1).jpg",
+   "VotS1 (2).jpg",
+   "VotS1 (3).jpg",
+   "VotS1 (4).jpg",
+   "VotS1 (5).jpg",
+   "VotS1 (6).jpg",
+   "VotS1 (7).jpg",
+   "VotS1 (8).jpg"
+  ]
+ },
+ {
+  "id": 1059,
+  "link": "rom-vots1-into-the-valley",
+  "name": "Valley of the Shadow 1 [Rom][K]",
+  "author": "NCC-89471",
+  "crypticId": "HDRLV9L5R",
+  "faction": 1,
+  "length": 2,
+  "minLevel": 31,
+  "updated": "2019-04-10",
+  "description": "KDF port of \"Valley of the Shadow I\"\nStarting location: Japori System (Beta Quadrant, Japori Sector)\nFOR KDF-ALLIED ROMULAN REPUBLIC CHARACTERS ONLY\n\nA conquered people, fighting for freedom from the Star Empire, reach out to the Republic for help... unaware of a devastating new Tal Shiar weapon that may spell doom for both your peoples.",
+  "tags": [
+   "Story",
+   "Ground",
+   "Puzzles",
+   "Diplomacy",
+   "Custom Aliens",
+   "Romulans"
+  ],
+  "videos": [],
+  "images": [
+   "VotS1.jpg",
+   "VotS1 (1).jpg",
+   "VotS1 (2).jpg",
+   "VotS1 (3).jpg",
+   "VotS1 (4).jpg",
+   "VotS1 (5).jpg",
+   "VotS1 (6).jpg",
+   "VotS1 (7).jpg",
+   "VotS1 (8).jpg"
+  ]
+ },
+ {
+  "id": 1060,
+  "link": "rom-valley-of-the-shadow-ii",
+  "name": "Valley of the Shadow 2 [Rom][F]",
+  "author": "NCC-89471",
+  "crypticId": "HLAM39YR6",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 31,
+  "updated": "2019-04-10",
+  "description": "aka \"The Shadow of Death\"\nStarting location: Drozana System (Beta Quadrant, Donatu Sector)\nFOR STARFLEET-ALLIED ROMULAN REPUBLIC CHARACTERS ONLY\n\nHaving found evidence of a devastating new Tal Shiar terror weapon, can you uncover the truth behind it before entire worlds - and even New Romulus itself - fall into its shadow?",
+  "tags": [
+   "Story",
+   "Puzzles",
+   "Custom Aliens",
+   "Romulans"
+  ],
+  "videos": [],
+  "images": [
+   "VotS2 (1).jpg",
+   "VotS2 (2).jpg",
+   "VotS2 (3).jpg",
+   "VotS2 (4).jpg",
+   "VotS2.jpg",
+   "VotS2 (6).jpg",
+   "VotS2 (7).jpg"
+  ]
+ },
+ {
+  "id": 1061,
+  "link": "rom-vots2-the-shadow-of-death",
+  "name": "Valley of the Shadow 2 [Rom][K]",
+  "author": "NCC-89471",
+  "crypticId": "HQ3N0I9QX",
+  "faction": 1,
+  "length": 2,
+  "minLevel": 31,
+  "updated": "2017-12-22",
+  "description": "KDF port of \"Valley of the Shadow II\"\nStarting location: Drozana System (Beta Quadrant, Donatu Sector)\nFOR KDF-ALLIED ROMULAN REPUBLIC CHARACTERS ONLY\n\nHaving found evidence of a devastating new Tal Shiar terror weapon, can you uncover the truth behind it before entire worlds - and even New Romulus itself - fall into its shadow?",
+  "tags": [
+   "Story",
+   "Puzzles",
+   "Custom Aliens",
+   "Romulans"
+  ],
+  "videos": [],
+  "images": [
+   "VotS2 (1).jpg",
+   "VotS2 (2).jpg",
+   "VotS2 (3).jpg",
+   "VotS2 (4).jpg",
+   "VotS2.jpg",
+   "VotS2 (6).jpg",
+   "VotS2 (7).jpg"
+  ]
+ },
+ {
+  "id": 1062,
+  "link": "rom-valley-of-the-shadow-iii",
+  "name": "Valley of the Shadow 3 [Rom][F]",
+  "author": "NCC-89471",
+  "crypticId": "HNDYF3PDR",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 31,
+  "updated": "2019-04-10",
+  "description": "aka \"Fear No Evil\"\nStarting location: New Romulus system (Beta Quadrant, Azure sector)\nFOR STARFLEET-ALLIED ROMULAN REPUBLIC CHARACTERS ONLY\n\nCitizens of the Republic, the time has come to stand and fight! For your lives, for your freedom... for the legacy of Romulus.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Custom Aliens",
+   "Romulans"
+  ],
+  "videos": [],
+  "images": [
+   "VotS3 (1).jpg",
+   "VotS3 (2).jpg",
+   "VotS3 (3).jpg",
+   "VotS3 (4).jpg",
+   "VotS3 (5).jpg",
+   "VotS3.jpg",
+   "VotS3 (7).jpg"
+  ]
+ },
+ {
+  "id": 1063,
+  "link": "rom-vots3-fear-no-evil",
+  "name": "Valley of the Shadow 3 [Rom][K]",
+  "author": "NCC-89471",
+  "crypticId": "HLWRE7ZW4",
+  "faction": 1,
+  "length": 2,
+  "minLevel": 31,
+  "updated": "2017-12-22",
+  "description": "KDF port of \"Valley of the Shadow III\"\nStarting location: New Romulus system (Beta Quadrant, Azure sector)\nFOR KDF-ALLIED ROMULAN REPUBLIC CHARACTERS ONLY\n\nCitizens of the Republic, the time has come to stand and fight! For your lives, for your freedom... for the legacy of Romulus.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Custom Aliens",
+   "Romulans"
+  ],
+  "videos": [],
+  "images": [
+   "VotS3 (1).jpg",
+   "VotS3 (2).jpg",
+   "VotS3 (3).jpg",
+   "VotS3 (4).jpg",
+   "VotS3 (5).jpg",
+   "VotS3.jpg",
+   "VotS3 (7).jpg"
+  ]
+ },
+ {
+  "id": 1064,
+  "link": "ico-ghosts-gambit",
+  "name": "Ghost's Gambit [Ico]",
+  "author": "NCC-89471",
+  "crypticId": "HJ6XD8SJH",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 57,
+  "updated": "2019-04-10",
+  "description": "Part of \"Tales from the Frontlines: An Iconian War Anthology\"\nFirst mission of a loose trilogy (followed by \"Trouble In Paradise\" and \"Mirrorball\")\nStarting location: Wolf 359 system (Beta Quadrant, Vulcan sector)\n\nThey've already struck the homeworlds of the Romulan Republic and the Klingon Empire.\nNow, the Heralds have targeted the heart of the Federation.\nOr... have they?",
+  "tags": [
+   "Story",
+   "Combat",
+   "Puzzles",
+   "Iconians"
+  ],
+  "videos": [
+   "m9LsuHhdxyM"
+  ],
+  "images": [
+   "Ghosts_Gambit.jpg",
+   "m9fqLON.jpg",
+   "Ghost's Gambit (1).jpg",
+   "Ghost's Gambit (2).jpg",
+   "Ghost's Gambit (3).jpg",
+   "Ghost's Gambit (4).jpg"
+  ]
+ },
+ {
+  "id": 1065,
+  "link": "ico-trouble-in-paradise",
+  "name": "Trouble In Paradise [Ico]",
+  "author": "NCC-89471",
+  "crypticId": "HA4QUWNST",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 57,
+  "updated": "2019-04-10",
+  "description": "Part of \"Tales from the Frontlines: An Iconian War Anthology\"\nSecond mission of a loose trilogy (between \"Ghost's Gambit\" and \"Mirrorball\")\nWinner of ZEFilms Foundry/RP Challenge (Summer 2015)\nStarting location: Risa system (Beta Quadrant, Risa sector)\n\nEven Risa, the Federation’s most famous pleasure planet, holds its share of secrets.\nOne of these secrets could be the key to ending the Iconian War.\nBut can it be trusted in the hands of Franklin Drake?",
+  "tags": [
+   "Story",
+   "Ground",
+   "Iconians"
+  ],
+  "videos": [
+   "sdI6C2eAMfo"
+  ],
+  "images": [
+   "ParadiseBanner.jpg",
+   "Trouble In Paradise (1).jpg",
+   "Trouble In Paradise (2).jpg",
+   "Trouble In Paradise (3).jpg",
+   "Trouble In Paradise (4).jpg",
+   "Trouble In Paradise (5).jpg"
+  ]
+ },
+ {
+  "id": 1066,
+  "link": "mirrorball",
+  "name": "Mirrorball",
+  "author": "NCC-89471",
+  "crypticId": "HGCDCUSWM",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 31,
+  "updated": "2019-04-10",
+  "description": "Third mission of a loose trilogy (follows \"Ghost's Gambit\" and \"Trouble In Paradise\")\nStarting location: Honod system (Beta Quadrant, Xarantine sector)\n\nA secret weapon developed by Section 31 during the Iconian War has fallen into the hands of the Terrans of the Mirror Universe - and only one captain can stop them from using it against ours: [LastName]. [FirstName] [LastName].",
+  "tags": [
+   "Story",
+   "Mirror Federation"
+  ],
+  "videos": [],
+  "images": [
+   "Mirrorball.jpg",
+   "Mirrorball (1).jpg",
+   "Mirrorball (2).jpg",
+   "Mirrorball (3).jpg",
+   "Mirrorball (4).jpg",
+   "Mirrorball (5).jpg",
+   "Mirrorball (6).jpg",
+   "Mirrorball (7).jpg"
+  ]
+ },
+ {
+  "id": 1067,
+  "link": "aei-defense-mechanisms",
+  "name": "Defense Mechanisms [AEI]",
+  "author": "NCC-89471",
+  "crypticId": "HKWPIA9PW",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 1,
+  "updated": "2019-04-10",
+  "description": "Part of the Alliance Exploration Initiative anthology\nStarting location: Archer system (Beta Quadrant, Narendra sector)\nAlso suitable for Federation-allied Romulan Republic characters\n\nStarbase Magellan requests the [ShipFullName] for an unorthodox first-contact mission - which turns out to be more than either [Rank] [LastName] or the planet's people bargained for...",
+  "tags": [
+   "Story",
+   "Diplomacy",
+   "Exploration",
+   "Custom Aliens"
+  ],
+  "videos": [],
+  "images": [
+   "Defense Mechanisms.jpg"
+  ]
+ },
+ {
+  "id": 1068,
+  "link": "sfi-atrianss2e1",
+  "name": "SFI: Atrians--S2E1",
+  "author": "logitech007",
+  "crypticId": "HGT7CAF43",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 1,
+  "updated": "2016-07-16",
+  "description": "We pick up a few weeks later. On your way back to Starfleet Command from a horrible disastrous first contact with a once believed extinct alien species. This hostile alien species took over your ship and transported to an alien world. You receive some unlikely help to get rescued by Admiral Jeff White. Both you guys must answer some tough questions about the first contact and the events that followed.\n\nStarting Location: Eirhess system in the Teneebia Sector in the Beta Quadrant.\n\nSeason 2, Episode 1.",
+  "tags": [
+   "Story",
+   "Combat",
+   "No Combat",
+   "Space",
+   "Ground",
+   "Puzzles",
+   "Diplomacy",
+   "Exploration",
+   "Custom Aliens"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 1069,
+  "link": "paradise-sands-ssf22",
+  "name": "Inversion [SSF2-2]",
+  "author": "Gorgonops",
+  "crypticId": "HSOJ8JN2L",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 16,
+  "updated": "2017-08-23",
+  "description": "On the cold wastes of Nimbus III, a tyrant has emerged.  Four people are dead and more will to follow unless Starfleet Security can convince the so-called Prophet Uchaxan to surrender.  That will not be easy, for Uchaxan's hunger cannot be satisfied by one small world at the edge of known space.  Mysteries await beyond the frontier.\n\nBegins at the Nimbus System, Hobus Sector.\n\nRelated missions:\n-Gemini [SSF-1]\n-Polarity [SSF-2]\n-Echoes [SSF2-1]\n-Eons [AEI]\n-Epoch, Part 1 [AEI]",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Exploration",
+   "Time Travel",
+   "Custom Aliens"
+  ],
+  "videos": [
+   "C6fGy69e6OU"
+  ],
+  "images": [
+   "screenshot_2017-03-15-22-11-53.jpg",
+   "Nimbus WIP 11.jpg",
+   "screenshot_2017-03-26-13-13-49.jpg",
+   "screenshot_2017-03-26-14-06-08.jpg",
+   "Ji'Goro 3.jpg",
+   "Iliam 1.jpg"
+  ]
+ },
+ {
+  "id": 1070,
+  "link": "treasure-of-the-pirate-picard",
+  "name": "Treasure of the Pirate Picard",
+  "author": "hauriant",
+  "crypticId": "HK6VAC9PO",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 31,
+  "updated": "2016-07-22",
+  "description": "Take control of the Mirror Universe equivalent of your character, as, amidst backstabbing and politician maneuvering, they're sent on a mission to search a derelict ship that once belonged to the Mirror Universe's most fames and feared pirate: Jean-Luc Picard.\n\n—Story-heavy mission with moderate combat.\n—Dialogue-heavy, including many optional conversations; many include \"dialogue fast paths.\"\n—Space & ground fights.\n—Choices can affect difficulty of some combat.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Orions",
+   "Mirror Federation",
+   "Cardassians",
+   "Custom Aliens"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 1071,
+  "link": "hidden-reflections",
+  "name": "Hidden Reflections",
+  "author": "cyconianlord",
+  "crypticId": "HSTZM6ER4",
+  "faction": 0,
+  "length": 1,
+  "minLevel": 31,
+  "updated": "2016-07-22",
+  "description": "Starfleet Intelligence requests your assistance in retrieving an operative.",
+  "tags": [
+   "Story",
+   "Space",
+   "Ground",
+   "Klingons",
+   "Mirror Federation"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 1072,
+  "link": "recurring-mirrors-act-1",
+  "name": "Recurring Mirrors Act 1",
+  "author": "cyconianlord",
+  "crypticId": "HM9HTRIK3",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 31,
+  "updated": "2016-07-22",
+  "description": "Repelling a Terran raid on a medical research facility.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Mirror Federation"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 1074,
+  "link": "shrouded-by-misfortune",
+  "name": "Shrouded By Misfortune",
+  "author": "cyconianlord",
+  "crypticId": "HSTQKFDD3",
+  "faction": 0,
+  "length": 1,
+  "minLevel": 1,
+  "updated": "2016-07-22",
+  "description": "--This is a Part 1, for Part 2, look for Revisiting Disorder--\nIn the wake of calamity in the Dace System, hidden dangers go unseen. Will you discover them in time to terminate plans, already set in motion?",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Tholians"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 1075,
+  "link": "revisiting-disorder",
+  "name": "Revisiting Disorder",
+  "author": "cyconianlord",
+  "crypticId": "HKB077W4X",
+  "faction": 0,
+  "length": 1,
+  "minLevel": 1,
+  "updated": "2016-07-22",
+  "description": "--This is a Part 2, for Part 1 look for Shrouded By Misfortune. Currently, the series ends here, but more is planned--\n\nAfter carrying the fallen back to Starfleet, you are requested back in the Dace System.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Tholians"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 1076,
+  "link": "return-of-jadok-16",
+  "name": "Return of Ja'Dok 1/6",
+  "author": "Ooiue",
+  "crypticId": "HIFG7V6G4",
+  "faction": 0,
+  "length": 1,
+  "minLevel": 16,
+  "updated": "2016-07-29",
+  "description": "Series Order:-\n1. \"Return of Ja'Dok\" - Fed Series\n2. \"Enemy of the Exile\" - KDF Series\n3. \"Task Force Ja'Dok\" - Fed Series\n4. \"Ghosts of Ja'Dok\" - Fed Mission\n\nMultiple sources direct you to the crossroads between three great factions and a possible trap set by the deadliest criminal in the Quadrant. Is this a coincidence or a conspiracy?\n\nStarts in Regulus System of the Beta Quadrant.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Klingons",
+   "Custom Aliens",
+   "Romulans",
+   "Federation"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 1077,
+  "link": "return-of-jadok-26",
+  "name": "Return of Ja'Dok 2/6",
+  "author": "Ooiue",
+  "crypticId": "HBCDA5X84",
+  "faction": 0,
+  "length": 1,
+  "minLevel": 16,
+  "updated": "2016-07-29",
+  "description": "Series Order:-\n1. \"Return of Ja'Dok\" - Fed Series\n2. \"Enemy of the Exile\" - KDF Series\n3. \"Task Force Ja'Dok\" - Fed Series\n4. \"Ghosts of Ja'Dok\" - Fed Mission\n\nStranded on Jantos IV and having lost contact with your ship, you must find a way off the planet.\n\nStarts in the Celes System in the Beta Quadrant.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Exploration",
+   "Klingons",
+   "Custom Aliens",
+   "Federation"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 1078,
+  "link": "return-of-jadok-36",
+  "name": "Return of Ja'Dok 3/6",
+  "author": "Ooiue",
+  "crypticId": "HCHI5LDTU",
+  "faction": 0,
+  "length": 1,
+  "minLevel": 16,
+  "updated": "2016-07-29",
+  "description": "Series Order:-\n1. \"Return of Ja'Dok\" - Fed Series\n2. \"Enemy of the Exile\" - KDF Series\n3. \"Task Force Ja'Dok\" - Fed Series\n4. \"Ghosts of Ja'Dok\" - Fed Mission\n\nJa'Dok has a network of bases, few discovered and/or destroyed, many operational. You are tasked by a new Admiral assigned to you to one of them and gain insight into his plans.\n\nStarts in the Briar Patch in the Beta Quadrant.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Klingons",
+   "Custom Aliens",
+   "Federation"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 1079,
+  "link": "return-of-jadok-46",
+  "name": "Return of Ja'Dok 4/6",
+  "author": "Ooiue",
+  "crypticId": "HNTT49ATI",
+  "faction": 0,
+  "length": 1,
+  "minLevel": 16,
+  "updated": "2016-07-29",
+  "description": "Series Order:-\n1. \"Return of Ja'Dok\" - Fed Series\n2. \"Enemy of the Exile\" - KDF Series\n3. \"Task Force Ja'Dok\" - Fed Series\n4. \"Ghosts of Ja'Dok\" - Fed Mission\n\nJa'Dok's plans come to light as you follow him back to Jantos IV where he hides an Iconian Gateway.\n\nStarts in the Celes System in the Beta Quadrant.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Ground",
+   "Time Travel",
+   "Custom Aliens",
+   "Romulans",
+   "Federation"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 1080,
+  "link": "return-of-jadok-56",
+  "name": "Return of Ja'Dok 5/6",
+  "author": "Ooiue",
+  "crypticId": "HPHLZK7H7",
+  "faction": 0,
+  "length": 1,
+  "minLevel": 16,
+  "updated": "2016-07-29",
+  "description": "Series Order:-\n1. \"Return of Ja'Dok\" - Fed Series\n2. \"Enemy of the Exile\" - KDF Series\n3. \"Task Force Ja'Dok\" - Fed Series\n4. \"Ghosts of Ja'Dok\" - Fed Mission\n\nBack in 2367, Ja'Dok was arrested and sent to Rura Penthe for no apparent reason. Now, you find out why.\n\nStarts in the Celes System in the Beta Quadrant.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Time Travel",
+   "Klingons",
+   "Custom Aliens",
+   "Federation"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 1081,
+  "link": "return-of-jadok-66",
+  "name": "Return of Ja'Dok 6/6",
+  "author": "Ooiue",
+  "crypticId": "HQWAXI7VO",
+  "faction": 0,
+  "length": 1,
+  "minLevel": 16,
+  "updated": "2016-07-29",
+  "description": "Series Order:-\n1. \"Return of Ja'Dok\" - Fed Series\n2. \"Enemy of the Exile\" - KDF Series\n3. \"Task Force Ja'Dok\" - Fed Series\n4. \"Ghosts of Ja'Dok\" - Fed Mission\n\nThe trial of Admiral Harbinger leads to a revelation and an unlikely alliance between multiple factions and the Federation.\n\nStarts in the Celes System in the Beta Quadrant.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Klingons",
+   "Custom Aliens",
+   "Romulans",
+   "Federation",
+   "Undine"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 1082,
+  "link": "enemy-of-the-exile-14",
+  "name": "Enemy of the Exile 1/4",
+  "author": "Ooiue",
+  "crypticId": "HQCS36TKV",
+  "faction": 1,
+  "length": 1,
+  "minLevel": 16,
+  "updated": "2016-07-29",
+  "description": "Series Order:-\n1. \"Return of Ja'Dok\" - Fed Series\n2. \"Enemy of the Exile\" - KDF Series\n3. \"Task Force Ja'Dok\" - Fed Series\n4. \"Ghosts of Ja'Dok\" - Fed Mission\n\nA distress call from a vital front line Starbase leads to an apparent change of heart for one of the KDF's greatest General's.\n\nStarts in the Vor System in the Beta Quadrant.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Klingons",
+   "Custom Aliens",
+   "Romulans"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 1083,
+  "link": "enemy-of-the-exile-24",
+  "name": "Enemy of the Exile 2/4",
+  "author": "Ooiue",
+  "crypticId": "HMSXEU6XV",
+  "faction": 1,
+  "length": 1,
+  "minLevel": 16,
+  "updated": "2016-07-29",
+  "description": "Series Order:-\n1. \"Return of Ja'Dok\" - Fed Series\n2. \"Enemy of the Exile\" - KDF Series\n3. \"Task Force Ja'Dok\" - Fed Series\n4. \"Ghosts of Ja'Dok\" - Fed Mission\n\nWith Melchob out of the picture, a newly promoted K'Penow must assist you in holding off a large Romulan attack that could destroy the Beta Farlen Station.\n\nStarts in the Vor System in the Beta Quadrant.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Klingons",
+   "Custom Aliens",
+   "Romulans",
+   "Federation"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 1084,
+  "link": "enemy-of-the-exile-34",
+  "name": "Enemy of the Exile 3/4",
+  "author": "Ooiue",
+  "crypticId": "HB6XYVAC5",
+  "faction": 1,
+  "length": 1,
+  "minLevel": 16,
+  "updated": "2016-07-29",
+  "description": "Series Order:-\n1. \"Return of Ja'Dok\" - Fed Series\n2. \"Enemy of the Exile\" - KDF Series\n3. \"Task Force Ja'Dok\" - Fed Series\n4. \"Ghosts of Ja'Dok\" - Fed Mission\n\nWith the Vlorn III communications station out of the way, General K'Penow assigns you to destroy a major shipyard installation to clear a path to X-351 in an effort to catch Ja'Dok and Vash'lar.\n\nStarts in the Vor System in the Beta Quadrant.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Klingons",
+   "Custom Aliens",
+   "Romulans"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 1085,
+  "link": "enemy-of-the-exile-44",
+  "name": "Enemy of the Exile 4/4",
+  "author": "Ooiue",
+  "crypticId": "HOWASTXZR",
+  "faction": 1,
+  "length": 1,
+  "minLevel": 16,
+  "updated": "2016-07-29",
+  "description": "Series Order:-\n1. \"Return of Ja'Dok\" - Fed Series\n2. \"Enemy of the Exile\" - KDF Series\n3. \"Task Force Ja'Dok\" - Fed Series\n4. \"Ghosts of Ja'Dok\" - Fed Mission\n\nWith the QaD'om'baq captured by hostile forces, you step through the Gateway and into an arena of revelations.\n\nStarts in the Vor System in the Beta Quadrant.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Ground",
+   "Klingons",
+   "Custom Aliens",
+   "Romulans"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 1086,
+  "link": "task-force-jadok-13",
+  "name": "Task Force Ja'Dok 1/3",
+  "author": "Ooiue",
+  "crypticId": "HOEMIUHIH",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 31,
+  "updated": "2016-07-29",
+  "description": "Series Order:-\n1. \"Return of Ja'Dok\" - Fed Series\n2. \"Enemy of the Exile\" - KDF Series\n3. \"Task Force Ja'Dok\" - Fed Series\n4. \"Ghosts of Ja'Dok\" - Fed Mission\n\nTask Force Ja'Dok assembles at a base beyond the wormhole, where it becomes apparent that Deep Space 11 is now in the firing line.\n\nStarts in the Celes System in the Beta Quadrant.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Mirror Federation",
+   "Custom Aliens",
+   "Romulans",
+   "Federation"
+  ],
+  "videos": [],
+  "images": [
+   "Task Force Ja'Dok.jpg"
+  ]
+ },
+ {
+  "id": 1087,
+  "link": "task-force-jadok-23",
+  "name": "Task Force Ja'Dok 2/3",
+  "author": "Ooiue",
+  "crypticId": "HQMP4653L",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 31,
+  "updated": "2016-07-29",
+  "description": "Series Order:-\n1. \"Return of Ja'Dok\" - Fed Series\n2. \"Enemy of the Exile\" - KDF Series\n3. \"Task Force Ja'Dok\" - Fed Series\n4. \"Ghosts of Ja'Dok\" - Fed Mission\n\nDeep Space 11 is under siege, and it is up to you to help Task Force Ja'Dok preserve this vital strategic point.\n\nStarts in the Celes System in the Beta Quadrant.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Klingons",
+   "Mirror Federation",
+   "Custom Aliens",
+   "Romulans",
+   "Federation"
+  ],
+  "videos": [],
+  "images": [
+   "Task Force Ja'Dok.jpg"
+  ]
+ },
+ {
+  "id": 1088,
+  "link": "task-force-jadok-33",
+  "name": "Task Force Ja'Dok 3/3",
+  "author": "Ooiue",
+  "crypticId": "HBRZUJ6NB",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 31,
+  "updated": "2016-07-29",
+  "description": "Series Order:-\n1. \"Return of Ja'Dok\" - Fed Series\n2. \"Enemy of the Exile\" - KDF Series\n3. \"Task Force Ja'Dok\" - Fed Series\n4. \"Ghosts of Ja'Dok\" - Fed Mission\n\nWith time running out and little hope left, a space station is all that stands in the way between the Task Force and the confrontation with the renegade.\n\nStarts in the Celes System in the Beta Quadrant.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Time Travel",
+   "Klingons",
+   "Mirror Federation",
+   "Custom Aliens",
+   "Romulans",
+   "Federation",
+   "Undine"
+  ],
+  "videos": [],
+  "images": [
+   "Task Force Ja'Dok.jpg"
+  ]
+ },
+ {
+  "id": 1089,
+  "link": "ghosts-of-jadok",
+  "name": "Ghosts of Ja'Dok",
+  "author": "Ooiue",
+  "crypticId": "HUMCJKM6Y",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 57,
+  "updated": "2016-07-29",
+  "description": "Series Order:-\n1. \"Return of Ja'Dok\" - Fed Series\n2. \"Enemy of the Exile\" - KDF Series\n3. \"Task Force Ja'Dok\" - Fed Series\n4. \"Ghosts of Ja'Dok\" - Fed Mission\n\nThe jigsaw's missing middle piece is finally revealed.\n\nStarts in the Celes System in the Beta Quadrant.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Iconians",
+   "Custom Aliens",
+   "Romulans",
+   "Federation"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 1090,
+  "link": "the-ship",
+  "name": "Stormfront I: The Ship",
+  "author": "althir720",
+  "crypticId": "HBXIE5H53",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 41,
+  "updated": "2017-01-02",
+  "description": "Starfleet tracking stations have reported an unidentified object, classified Gamma-703F, entering and crossing Federation space for the past few months. Considered unremarkable, it has just been upgraded to a Class 1-B threat as several Borg ships have been identified on an identical vector on a pursuit course. Ignoring outlying stations and punching straight through perimeter defences the Borg seem to be intent on catching up with the object.\n\nYour mission is to a) intercept and neutralise the Borg ships and b) investigate the object. You will be assisted by the USS Farsight and a specialist first contact team under Admiral Lockwood and Captain Valanna.\n\nEntry point: Europani System in the Regulus Sector Block\n\nAuthor's note: Story-based mission with heavy dialogue. Optional challenges on Celenth III.\nPart one of the Stormfront trilogy:\nII - Paladais Return\nIII - Valanna's Throne",
+  "tags": [
+   "Story",
+   "Ground",
+   "Exploration",
+   "Federation"
+  ],
+  "videos": [],
+  "images": [
+   "valanna.jpg",
+   "Paladais.jpg",
+   "celenth fc team.jpg",
+   "paladais2.jpg",
+   "europani fleet.jpg",
+   "conference2.jpg",
+   "celenth object.jpg",
+   "object shadow.jpg",
+   "sorres rmera.jpg",
+   "oops.jpg",
+   "conference.jpg",
+   "europani fleet2.jpg"
+  ]
+ },
+ {
+  "id": 1091,
+  "link": "star-trekkin-with-klingons",
+  "name": "Star Trekkin: with Klingons!",
+  "author": "the.grand.nagus",
+  "crypticId": "HEAXALT7R",
+  "faction": 0,
+  "length": 1,
+  "minLevel": 1,
+  "updated": "2016-07-29",
+  "description": "Explore a space sector and planet surface with optional combat, then defend a colony from invaders!\n\nThe \"Star Trekkin\" series of missions are designed to scratch your \"exploration\" itch, while also giving you some things to shoot along the way. Each mission in the series features a different type of enemy, as referenced in the mission title.\n\nEach mission starts at the Eirhess system, in the Teneebia Sector of the Beta Quadrant.",
+  "tags": [
+   "Combat",
+   "Space",
+   "Ground",
+   "Exploration",
+   "Klingons"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 1092,
+  "link": "the-sentinels-of-andor",
+  "name": "The Sentinels of Andor",
+  "author": "thepsycoticvulcan",
+  "crypticId": "HUMZ4D6YH",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 31,
+  "updated": "2016-07-31",
+  "description": "An attack on a Federation starship in the Lonco system sparks a desperate race through time and between dimensions to stop an unexpected enemy that could threaten everything you hold dear.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Diplomacy",
+   "Time Travel",
+   "Mirror Federation",
+   "Remans",
+   "Federation"
+  ],
+  "videos": [],
+  "images": [
+   "Poster.jpg"
+  ]
+ },
+ {
+  "id": 1093,
+  "link": "in-the-shadow-of-midas-part-1",
+  "name": "In the Shadow of MIDAS, Part 1",
+  "author": "greendragoon",
+  "crypticId": "HJ7NMF3PH",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 35,
+  "updated": "2016-09-14",
+  "description": "MIDAS, an experimental array once used to communicate with the U.S.S. Voyager while it was stranded in the Delta Quadrant. These days it's sending more than messages. You are called to discover the fate of two Federation starships that failed to return after venturing through an experimental wormhole to the other side of the galaxy. But in the far reaches of space, a darkness dwells and you may find that two lost ships are the least of your worries. Do you have what it takes to unravel the mystery and return home in one piece?",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Puzzles",
+   "Custom Aliens",
+   "Federation"
+  ],
+  "videos": [
+   "cdtTYjSzf9w"
+  ],
+  "images": []
+ },
+ {
+  "id": 1094,
+  "link": "in-the-shadow-of-midas-part-2",
+  "name": "In the Shadow of MIDAS, Part 2",
+  "author": "greendragoon",
+  "crypticId": "HR9RDXRGN",
+  "faction": 0,
+  "length": 3,
+  "minLevel": 35,
+  "updated": "2017-03-10",
+  "description": "MIDAS, an experimental array once used to communicate with the U.S.S. Voyager while it was stranded in the Delta Quadrant. These days it's sending more than messages.\n\nYour ship has been sent to ascertain the fate of two starships, however they have fallen prey to the same dark forced that overwhelmed the Persephone and Agamemnon. The crew now finds themselves in a fight for their very minds. Will you be able to prevent the ship from falling? What are the true plans of these mysterious Eidolon?",
+  "tags": [
+   "Story",
+   "Combat",
+   "Ground",
+   "Puzzles",
+   "Custom Aliens",
+   "Federation"
+  ],
+  "videos": [
+   "bRRAeqBHBeM"
+  ],
+  "images": []
+ },
+ {
+  "id": 1095,
+  "link": "eve-of-resolution",
+  "name": "Eve of Resolution",
+  "author": "greendragoon",
+  "crypticId": "HICSCWTA2",
+  "faction": 0,
+  "length": 1,
+  "minLevel": 41,
+  "updated": "2016-07-30",
+  "description": "2409 has been a long year for the Federation. With the Klingon War, invasion by the Borg, and now the threat from the Undine, Starfleet is stretched thin. With the recent rediscovery of the Jenolan Dyson Sphere, tensions have frayed between the Quadrant's three major powers. In response, Admiral Tuvok has called for a conference to discuss the situation and the need for unity.\n\nThis is New Year's Eve, 2409. You have been invited to a New Year's Eve gala at Starfleet Headquarters. But with the Quadrant at a turning point, this is more than a social gathering.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Ground",
+   "Diplomacy",
+   "Federation",
+   "Undine"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 1096,
+  "link": "borrowed-time",
+  "name": "Borrowed Time",
+  "author": "Middaymoon2",
+  "crypticId": "HON346UZO",
+  "faction": 1,
+  "length": 2,
+  "minLevel": 57,
+  "updated": "2016-07-31",
+  "description": "House Kriton has need of an agent to tackle the a delicate mission in the Iconian War and has tapped you as its agent.  But the Iconians will hardly let this effort go unopposed and the desperate efforts of the Alliance will produce some interesting results...\n\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n\nPart 1 of 2 in the Iconian Time War Story.  With a prototype option to adjust ground combat levels so everyone from someone leveling to the well equipped can have fun there.  There are some fun details and geek jokes if you explore and with the option to dial the ground combat up the mission can last a good amount of time.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Time Travel",
+   "Klingons",
+   "Iconians"
+  ],
+  "videos": [],
+  "images": [
+   "Time Title 3.jpg",
+   "Temporal Holodeck.jpg"
+  ]
+ },
+ {
+  "id": 1097,
+  "link": "bait-and-switch",
+  "name": "Bait and Switch",
+  "author": "starswordc",
+  "crypticId": "HMVK8ZDAT",
+  "faction": 0,
+  "length": 3,
+  "minLevel": 1,
+  "updated": "2016-08-05",
+  "description": "Deep Space 9 has requested additional patrol vessels to combat a rise in piracy, terrorism, and generalized mayhem. Admiral Nadifa La Forge, Starfleet Command, has ordered you to travel to the Beta Ursae Sector Block and report to Admiral Marconi for assignment to a patrol route. This should be a pretty run-of-the-mill assignment.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Orions"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 1098,
+  "link": "sarita-devastated",
+  "name": "Sarita Devastated",
+  "author": "dragonsbrethren",
+  "crypticId": "HMR3QCG5U",
+  "faction": 0,
+  "length": 0,
+  "minLevel": 16,
+  "updated": "2016-08-09",
+  "description": "A distress call is received from Sarita III: They’re under attack by the Romulan Tal Shiar! Respond and find out why this colony world is being targeted.\n\nThis is a combat heavy mission set some time after the Sarita System patrol. It contains dialogue options which fit both Starfleet and Romulan Republic players.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Romulans"
+  ],
+  "videos": [],
+  "images": [
+   "Cmf2H5YUsAAgaO1.jpg",
+   "Cmf2RqlUsAA9Ko2.jpg"
+  ]
+ },
+ {
+  "id": 1099,
+  "link": "the-battle-of-klach-dkel-brakt",
+  "name": "The Battle of Klach D'kel Brakt",
+  "author": "Azurian",
+  "crypticId": "HBQP3L7PT",
+  "faction": 1,
+  "length": 3,
+  "minLevel": 51,
+  "updated": "2016-08-10",
+  "description": "For one Empire, it brings them shame.\nFor another, it brings humiliation.\nFor the third, it brings embarrassment.\n\nEnter the Holodeck on Drozana station and relive one of the greatest, secret battles of the Alpha Quadrant - The Battle of the Klach D'kel Brakt!",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Puzzles",
+   "Time Travel",
+   "Klingons",
+   "Romulans"
+  ],
+  "videos": [],
+  "images": [
+   "Map-1web.jpg",
+   "Map-3-2web.jpg",
+   "Map-3-3web.jpg",
+   "Map-4web2.jpg",
+   "Map-5web2.jpg",
+   "Map-6web.jpg",
+   "Map-9web.jpg"
+  ]
+ },
+ {
+  "id": 1100,
+  "link": "purity-vi-of-sacrifice",
+  "name": "Purity VI: Of Sacrifice",
+  "author": "drogyn1701",
+  "crypticId": "HCQYQEZGJ",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 31,
+  "updated": "2016-08-09",
+  "description": "Purity: A StarbaseUGC Featured Episode Series\n\nAfter being framed for the attempting to assassinate the President of the Federation, you must find somewhere to lay low while you plan your next move. Travel from the outer reaches of the galaxy to the heart of the Federation as you attempt to clear your name and restore justice in the exciting conclusion of Purity.\n\nThis mission begins in the Draylon System of the Draylon Sector of the Alpha Quadrant.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Federation"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 1101,
+  "link": "photonomy-6-dying-of-the-light",
+  "name": "Photonomy 6: Dying of the Light",
+  "author": "drogyn1701",
+  "crypticId": "HMBL2H2VV",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 31,
+  "updated": "2016-08-09",
+  "description": "Photonomy: A StarbaseUGC Featured Episode Series\n\nPart 6/6\n\nDarvia is missing! Having stolen a shuttle from your ship, she has set off to parts unknown. Pursue her to discover the resolution to the crisis that has been threatening to tear the Federation apart.\n\nThis mission begins at Wolf 359 in the Vulcan Sector of the Beta Quadrant.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Orions",
+   "Federation"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 1102,
+  "link": "over-there",
+  "name": "Over There",
+  "author": "drogyn1701",
+  "crypticId": "HNFFDQEKB",
+  "faction": 0,
+  "length": 3,
+  "minLevel": 31,
+  "updated": "2016-08-09",
+  "description": "When a routine visit to Starfleet Academy is interrupted by a daring theft, you will lead an expedition to the Mirror Universe to recover Starfleet's darkest secret.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Klingons",
+   "Mirror Federation",
+   "Cardassians",
+   "Federation"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 1103,
+  "link": "somewhere-in-time",
+  "name": "Somewhere in Time",
+  "author": "drogyn1701",
+  "crypticId": "HSKGXR2GE",
+  "faction": 0,
+  "length": 1,
+  "minLevel": 31,
+  "updated": "2016-08-09",
+  "description": "A Federation scientist comes on board for an experiment that could help the scientific community understand fundamental principles of galactic rotation. But is everything as it seems?",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Time Travel",
+   "True Way"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 1104,
+  "link": "cold-winds",
+  "name": "Cold Winds",
+  "author": "drogyn1701",
+  "crypticId": "HAE7AXETG",
+  "faction": 0,
+  "length": 3,
+  "minLevel": 51,
+  "updated": "2016-08-09",
+  "description": "A diplomatic mission turns into a quest to contain an ancient evil. Follow in the footsteps of a famous Starfleet captain as you leave the Federation far behind, but beware, you are not alone. The Cold Winds are blowing.\n\nA followup to the Cryptic Featured Episode Series \"Cold War\"\n\nThis mission begins in sector space at the Vulcan System in the Vulcan Sector of the Beta Quadrant.",
+  "tags": [
+   "Combat",
+   "Ground"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 1105,
+  "link": "raktajino-in-a-jar",
+  "name": "Raktajino in a Jar",
+  "author": "drogyn1701",
+  "crypticId": "HB9OPIL3R",
+  "faction": 1,
+  "length": 3,
+  "minLevel": 16,
+  "updated": "2016-08-09",
+  "description": "Taking a Ferengi captain's stash of gold pressed latinum seems like a good idea right? Think again! Accused of murder most foul, you must navigate treacharous females, the Ferengi legal system and a prison full of psychotics to finall get free of the mess you created.\n\nThis mission begins at the Ganalda System in the Archanis Sector of the Beta Quadrant.\n\nBuilt for the Gates of Sto'vo'kor Ferengi Contest.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Orions",
+   "Klingons"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 1106,
+  "link": "romstraight-through-the-mirror",
+  "name": "[ROM]Straight Through the Mirror",
+  "author": "drogyn1701",
+  "crypticId": "HUIAUEPGB",
+  "faction": 1,
+  "length": 2,
+  "minLevel": 41,
+  "updated": "2016-08-09",
+  "description": "For KDF-Romulan Captains.\n\nFor centuries, the Romulans in the Mirror Universe have remained silent. No communication attempt has been answered, and no expedition to their territory has returned. Nothing is known of what goes on in that dark corner of space. Are they watching? Have they been content to sit out the conflicts among other empires, or have they been biding their time?\n\nThe truth is very different.\n\nThe Romulan Ascendancy has been the silent protector of the Alpha and Beta Quadrants, guarding against threats from without, while leaving the other races to govern themselves. It is they who prevented the return of the Iconians, and they who keep the Borg at bay. They see it as their duty to protect the other races, but their code of non-interference in internal affairs strictly prohibits any interaction.\n\nBut all that is about to change.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Klingons",
+   "Mirror Federation",
+   "Romulans"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 1107,
+  "link": "sink-the-bismarck",
+  "name": "Sink the Bismarck!",
+  "author": "drogyn1701",
+  "crypticId": "HH3YAGDNU",
+  "faction": 0,
+  "length": 3,
+  "minLevel": 31,
+  "updated": "2016-08-09",
+  "description": "An admiral at Utopia Planetia calls on you to help test a new computer system that could make space exploration much safer for all Starfleet officers. But when that system goes rogue, murdering hundreds, it's up to you and your crew to find and Sink the Bismarck.\n\nThis mission begins at Wolf 359.\n\nWinner of the PrimetimeUGC Artificial Intelligence Contest",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Federation"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 1108,
+  "link": "land-of-hope-and-glory",
+  "name": "Land of Hope and Glory",
+  "author": "drogyn1701",
+  "crypticId": "HP7XMIU4N",
+  "faction": 0,
+  "length": 0,
+  "minLevel": 31,
+  "updated": "2016-08-09",
+  "description": "When a Starfleet Intelligence operative enlists your aid in a dangerous black market deal, you and your crew must fight your way through hostile species all intent on getting their hands on prize.\n\nWill you be able to get your crew back home?\n\nThis mission begins at the Europani System in the Beta Quadrant.",
+  "tags": [
+   "Combat",
+   "Space",
+   "Ground",
+   "Klingons",
+   "Tholians",
+   "Custom Aliens"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 1109,
+  "link": "ico-under-grey-skies",
+  "name": "[ICO] Under Grey Skies",
+  "author": "drogyn1701",
+  "crypticId": "HKYUCCVUG",
+  "faction": 0,
+  "length": 0,
+  "minLevel": 57,
+  "updated": "2016-08-09",
+  "description": "Undertake a classified mission to deliver equipment to a remote outpost. With the Iconian War spreading across the galaxy, will this quiet sector remain so for long?\n\nPart of the Iconian War Anthology series.\n\nBegins in the Elvren System of the Beta Quadrant.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Ground",
+   "Iconians"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 1110,
+  "link": "keeping-up-with-the-jsens",
+  "name": "Keeping Up With the J'Sens",
+  "author": "castmodean",
+  "crypticId": "HRJGPHDQ7",
+  "faction": 0,
+  "length": 1,
+  "minLevel": 1,
+  "updated": "2016-08-10",
+  "description": "The J'Sens, a non-aligned race, have asked the Deferi for aid in resettling a remote colony away from the front lines of the Federation/ Klingon conflict. The Deferi Ambassador to the Federation has requested assistance in fulfilling this mission.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Puzzles",
+   "Federation"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 1111,
+  "link": "photonomy-i-fiat-lux",
+  "name": "Photonomy I: Fiat Lux",
+  "author": "castmodean",
+  "crypticId": "HK5VJHZZN",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 16,
+  "updated": "2016-08-10",
+  "description": "Starbase UGC Featured Episode Series\n\nPart 1/6\n\nThe culmination of a decade’s long search for justice is the starting point of a well-earned rest for your crew, and the beginning of a new journey through the darkness of fear and into the light of understanding. Witness the start of a 6 part quest to discover the root of unfolding troubles sweeping the Federation.",
+  "tags": [
+   "Combat",
+   "Space",
+   "Ground",
+   "True Way"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 1113,
+  "link": "404-error-admiral-not-found",
+  "name": "404 Error: Admiral Not Found",
+  "author": "dougglendower",
+  "crypticId": "HAOSHU7Q6",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 31,
+  "updated": "2016-08-31",
+  "description": "You are ordered to the Rho Geminorum system to investigate reports of severe atmospheric outgassing from the third planet in the system. While this is a routine survey mission, it does take place near contested territory. If an emergency should arise, your orders may change. - Admiral Marconi. \n\nGo to the Rho Geminorum system via Space Station K-7 in the former Eta Eridani block of the Beta Quadrant",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Diplomacy",
+   "Exploration",
+   "Time Travel",
+   "Tholians",
+   "Federation"
+  ],
+  "videos": [],
+  "images": [
+   "404-Error-1.jpg"
+  ]
+ },
+ {
+  "id": 1114,
+  "link": "falling-star",
+  "name": "Falling Star",
+  "author": "minababe",
+  "crypticId": "HQIH36HAW",
+  "faction": 0,
+  "length": 3,
+  "minLevel": 16,
+  "updated": "2018-01-23",
+  "description": "DESCRIPTION: Rumors are swirling that things have fallen apart on the USS Exodus, a ship that's been stationed in the farthest reaches of the Delta Quadrant for the past two years. Are the rumors true, or is its captain, Chloe Baxton, merely the victim of a smear campaign by colleagues envious of her vast achievements?\n\nTO START: Speak with Commander Tafeng, the severe-looking Vulcan, who is standing across from the Ship Requisition officers in ESD. \n\nTO LEAVE ESD: After you've spoken with Tafeng, go all the way up the main ramp in ESD to the Space Dock Operations wall, then hang a right until you hit a door that says \"Authorized Personnel Only.\" The door is in the area right outside Admiral Quinn's office, near Ensign Rrak, the Caitian officer in Operations.\n\nDISCLAIMER: Please note--the story involves heavy role playing and there is more emphasis on character and story than there is on combat. In it, you will play a graduate of the Academy who was once a classmate of Cadet Chloe Baxton, a star pupil who graduated at the top of her class. You were on friendly terms but you were always a bit envious of her success. \n\nIf your character is already well-defined and doesn't really fit this description, you may want to pass on this mission. However, if you're looking to flesh out a toon you're still trying to develop or you want to play a mission that's more on the character development side, you might get a kick out of this. It's very unlike a typical pew-pew-pew mission. I promise!",
+  "tags": [
+   "Story",
+   "Combat",
+   "Ground",
+   "Federation"
+  ],
+  "videos": [],
+  "images": [
+   "20160828201159_1.jpg",
+   "20180123230103_1.jpg",
+   "20180123230125_1.jpg"
+  ]
+ },
+ {
+  "id": 1115,
+  "link": "bellatrix-ambitions",
+  "name": "Bellatrix Ambitions",
+  "author": "dougglendower",
+  "crypticId": "HIUJOSKUJ",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 1,
+  "updated": "2016-09-01",
+  "description": "A ghost ship has been found, carrying a secret which could threaten the Federation. Find out the connections between past heroes of the Federation as you attempt to stop the Orions from launching a campaign of terror on the Alpha and Beta quadrants.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Puzzles",
+   "Orions",
+   "Federation"
+  ],
+  "videos": [],
+  "images": [
+   "BellatrixAmbitions.jpg"
+  ]
+ },
+ {
+  "id": 1116,
+  "link": "klingon-fried-tribble",
+  "name": "Klingon Fried Tribble",
+  "author": "dougglendower",
+  "crypticId": "HE9LC7JVW",
+  "faction": 0,
+  "length": 1,
+  "minLevel": 1,
+  "updated": "2016-09-03",
+  "description": "In a universe... where nothing is what it seems... one crew...\nmust undergo an epic mission... beyond the farthest stars... to bring\npeace to a galaxy... and snacks to people everywhere.",
+  "tags": [
+   "Combat",
+   "Space",
+   "Ground",
+   "Diplomacy",
+   "Klingons",
+   "Federation"
+  ],
+  "videos": [],
+  "images": [
+   "Klingon-Fried-Tribble-1.jpg"
+  ]
+ },
+ {
+  "id": 1117,
+  "link": "wab-vo-jeb-sound-of-the-storm",
+  "name": "Wab vo' Jeb (Sound of the Storm)",
+  "author": "quentineich",
+  "crypticId": "HFG7ZZNOH",
+  "faction": 1,
+  "length": 2,
+  "minLevel": 1,
+  "updated": "2016-09-03",
+  "description": "The Thought Admirals have devised a plan to ensure any Klingon who is thrown back in time cannot change the future. It comes at a high cost, as several Klingon captains have found out before, caught in the T'ing Chuv.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Diplomacy",
+   "Time Travel",
+   "Klingons",
+   "Federation"
+  ],
+  "videos": [],
+  "images": [
+   "Wab-vo-Jeb.jpg"
+  ]
+ },
+ {
+  "id": 1118,
+  "link": "rise-again",
+  "name": "Rise Again",
+  "author": "pengocorporation",
+  "crypticId": "HHFL5EI8V",
+  "faction": 0,
+  "length": 1,
+  "minLevel": 1,
+  "updated": "2016-09-04",
+  "description": "The U.S.S. Mary Ellen Carter was carrying a load of dilithium under armed guard from Delta Vega to the Utopia Planitia Shipyard 75 years ago when she disappeared in the Ophiuchus sector. With fighting ongoing on multiple fronts, Starfleet is taking the risk to find the lost ship and her cargo.\n\nA bit of story, little space action, and some ground combat.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Exploration",
+   "Orions",
+   "Federation"
+  ],
+  "videos": [],
+  "images": [
+   "riseagain.jpg"
+  ]
+ },
+ {
+  "id": 1119,
+  "link": "star-trek-continues",
+  "name": "Star Trek Continues",
+  "author": "rickysmith1",
+  "crypticId": "HNEU8LOFS",
+  "faction": 0,
+  "length": 1,
+  "minLevel": 1,
+  "updated": "2016-09-06",
+  "description": "This series of stand alone episodes takes you back to the TOS era, live out Captain Kirks final two years of his five year mission with a unique ship and crew.\nMostly story driven with reduced combat, this series begins with 'Ep1 - In a Single Moment' and trys to provide that original atmosphere of 60s story telling and dialogue.",
+  "tags": [
+   "Story",
+   "Ground",
+   "Puzzles",
+   "Exploration",
+   "Federation"
+  ],
+  "videos": [],
+  "images": [
+   "U.S.S. Lexington_In Orbit.jpg"
+  ]
+ },
+ {
+  "id": 2119,
+  "link": "two-birds",
+  "name": "Two Birds",
+  "author": "CuChulainn74",
+  "crypticId": "HNMBVVQ2D",
+  "faction": 0,
+  "length": 1,
+  "minLevel": 31,
+  "updated": "2016-09-30",
+  "description": "Temporal Operations has detected a distress beacon in the JFS-47 system, and your ship is best placed to respond. Could it be a trap? Almost certainly. Are Federation lives worth the risk? Without question.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Time Travel",
+   "Na'Kuhl",
+   "Federation"
+  ],
+  "videos": [],
+  "images": [
+   "Wisconsin.jpg",
+   "sickbayburns.jpg"
+  ]
+ },
+ {
+  "id": 2120,
+  "link": "bold-expeditions-s1e1",
+  "name": "Bold Expeditions S1E1",
+  "author": "Geoff_484",
+  "crypticId": "HDU7IIFIX",
+  "faction": 0,
+  "length": 1,
+  "minLevel": 31,
+  "updated": "2016-09-12",
+  "description": "In the pilot episode of Bold Expeditions, the crew encounters a new species incapable of defending themselves from an imminent and unforeseen danger.\n\nThis is the first of many adventures in Bold Expeditions!",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Diplomacy",
+   "Exploration",
+   "Custom Aliens",
+   "Federation"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 2121,
+  "link": "first-city-batleth-arena-speech",
+  "name": "First City Bat'leth Arena Speech",
+  "author": "trennan",
+  "crypticId": "HSJZAB3UE",
+  "faction": 1,
+  "length": 1,
+  "minLevel": 1,
+  "updated": "2016-09-13",
+  "description": "A speech given by Lakora, of House Dok'Marr, in First City's Challenge Floor.",
+  "tags": [
+   "Story",
+   "No Combat",
+   "Diplomacy",
+   "Klingons"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 2122,
+  "link": "impreclamation-archanis-iv",
+  "name": "(Imp)Reclamation: Archanis IV",
+  "author": "trennan",
+  "crypticId": "HM8I3Y9RK",
+  "faction": 1,
+  "length": 1,
+  "minLevel": 1,
+  "updated": "2016-09-13",
+  "description": "A reclamation mission. Archanis IV has been a point of contention between the Klingon Empire and the Federation. With the alliance, Archanis is deserving of the relief supplies being delivered from the Empire.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Exploration",
+   "Klingons",
+   "Federation"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 2123,
+  "link": "epoch-part-1-aei",
+  "name": "Epoch, Part 1 [AEI]",
+  "author": "Gorgonops",
+  "crypticId": "HOF8D4EIJ",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 35,
+  "updated": "2017-08-23",
+  "description": "We find ourselves at the end of time.  Ahead, there is nothing but a glimmer.  Now begins our fall from the Apex.  Now we will decide our future.\n\nEpoch is the culmination of Eons, Trident, and Apex.  It begins a two part series that will take you 4.6 million years into the future to confront the end of our civilization.  Prevous AEI missions are not required to play, but Apex is encouraged.\n\nBegins at the Archer System, Narendra Sector\n\nRelated missions\n-Trident, Part 1 [AEI]\n-Trident, Part 2 [AEI]\n-Eons [AEI]\n-Apex [AEI]\n-Polarity [SSF2]\n-Echoes [SSF2-1]",
+  "tags": [
+   "Story",
+   "Combat",
+   "Ground",
+   "Exploration",
+   "Time Travel",
+   "Custom Aliens"
+  ],
+  "videos": [
+   "fLjVnhEsW7E"
+  ],
+  "images": [
+   "Relic.jpg",
+   "screenshot_2016-08-30-23-36-23.jpg",
+   "Ekiato.jpg",
+   "Mercer.jpg",
+   "Epoch poster 1.jpg"
+  ]
+ },
+ {
+  "id": 2124,
+  "link": "starfleet-section-x",
+  "name": "Starfleet: Section X",
+  "author": "BorrowedTune",
+  "crypticId": "HDGCZ9P32",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 16,
+  "updated": "2016-09-14",
+  "description": "While attending a conference on a Federation colony, a chance meeting leads your ship and crew to an investigation into the bizarre realm of fringe science. Yet not all questionable scientific study can be so easily dismissed and soon the fate of the entire universe rests solely upon your shoulders as ghosts from the past return to wreak havoc on the present.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Klingons",
+   "Custom Aliens",
+   "Federation"
+  ],
+  "videos": [
+   "MScP5c65D4g"
+  ],
+  "images": [
+   "Foundry-Planck_Science_Station_Exterior.jpg"
+  ]
+ },
+ {
+  "id": 2125,
+  "link": "a-taste-of-collateral-damage",
+  "name": "A Taste Of Collateral Damage",
+  "author": "BorrowedTune",
+  "crypticId": "HPMDJ5JQR",
+  "faction": 0,
+  "length": 3,
+  "minLevel": 41,
+  "updated": "2016-09-14",
+  "description": "Without explanation, Starfleet’s top brass has reassigned your ship to Abraxas, a planetary system located in deep space outside the borders of the Federation. Find out what could be so important to the Federation to draw the attention of 3 Starfleet Admirals so far from home.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Puzzles",
+   "Borg",
+   "Custom Aliens",
+   "Federation"
+  ],
+  "videos": [
+   "Nt1-sr5H4UQ"
+  ],
+  "images": [
+   "Foundry-Planet_Abraxas.jpg"
+  ]
+ },
+ {
+  "id": 2126,
+  "link": "the-omega-directive",
+  "name": "The Omega Directive",
+  "author": "BorrowedTune",
+  "crypticId": "HJWZTY9FP",
+  "faction": 0,
+  "length": 1,
+  "minLevel": 46,
+  "updated": "2016-09-14",
+  "description": "You receive a Priority One message from Starfleet Command with orders to embark on a mission where the fate of the entire quadrant depends on your success. Help Vice Admiral Althea and the crew of the U.S.S. Terrapin save the Federation.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Klingons",
+   "Borg",
+   "Romulans",
+   "Federation",
+   "Undine"
+  ],
+  "videos": [
+   "izynO4usVH4"
+  ],
+  "images": []
+ },
+ {
+  "id": 2127,
+  "link": "the-omega-fallout",
+  "name": "The Omega Fallout",
+  "author": "BorrowedTune",
+  "crypticId": "HO39X8MNZ",
+  "faction": 0,
+  "length": 3,
+  "minLevel": 31,
+  "updated": "2016-09-14",
+  "description": "Treachery is afoot as Vice Admiral Althea of the U.S.S. Terrapin calls for your aid once again. This time the stakes are even higher as you investigate the mystery behind the Omega incident. Who can you trust, especially when there are Romulans involved?",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Custom Aliens",
+   "Romulans",
+   "Federation"
+  ],
+  "videos": [
+   "ADA2UbWswnw"
+  ],
+  "images": []
+ },
+ {
+  "id": 2128,
+  "link": "impexploration-tiqchirgh-i",
+  "name": "(Imp)Exploration: Tiqchirgh I",
+  "author": "trennan",
+  "crypticId": "HJ64WJ5EY",
+  "faction": 1,
+  "length": 1,
+  "minLevel": 1,
+  "updated": "2016-09-15",
+  "description": "This is the exploration of an area of Tiqchirgh I. There is a little bit of story and a little bit of history to be found. What else will you find while there?",
+  "tags": [
+   "Story",
+   "Combat",
+   "Ground",
+   "Exploration",
+   "Tholians"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 2129,
+  "link": "impsot--tiqchirgh",
+  "name": "(Imp)S.O.T. : Tiqchirgh",
+  "author": "trennan",
+  "crypticId": "HJHLTBNYY",
+  "faction": 1,
+  "length": 1,
+  "minLevel": 1,
+  "updated": "2016-09-18",
+  "description": "Sir, some caves were recently discovered on Tiqchirgh I. As of right now there is no information on them. We cannot even get scans of them. The archeological team there is working to get transporter coordinates, and should have them by the time you arrive. \n\nThe Empire needs you to head to Tiqchirgh and see what is those caves.",
+  "tags": [
+   "Combat",
+   "Puzzles",
+   "Exploration",
+   "Tholians"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 2130,
+  "link": "return-to-paladais",
+  "name": "Stormfront II: Paladais Return",
+  "author": "althir720",
+  "crypticId": "HR842VHB5",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 41,
+  "updated": "2017-01-02",
+  "description": "Sequel to 'Stormfront I: The Ship'; to be followed by 'Stormfront III: Valanna's Throne'.\n\nStarfleet has received a distress call from the USS Genesis, the science vessel assigned to monitor the Paladais System after your discoveries there; the Borg were mentioned but details are scarce. Admiral Lockwood wants you to deal with any Borg threat. Link up with the USS Avenger and the USS Neelix in the Europani System and stop the Borg at all costs; if possible, save the USS Genesis, her crew and the data they've gathered on the nanotechnology left on Paladais III. Good hunting Captain.",
+  "tags": [
+   "Combat",
+   "Ground",
+   "Exploration",
+   "Borg"
+  ],
+  "videos": [],
+  "images": [
+   "Bridge.jpg",
+   "Debris.jpg",
+   "Genesis2.jpg",
+   "PALADAIS.jpg",
+   "cube - talican.jpg",
+   "Genesis1.jpg",
+   "AVENGERS.jpg"
+  ]
+ },
+ {
+  "id": 2131,
+  "link": "cold-horizon",
+  "name": "Cold Horizon",
+  "author": "nak3dsnake",
+  "crypticId": "HJJ2AHLEZ",
+  "faction": 0,
+  "length": 1,
+  "minLevel": 1,
+  "updated": "2016-09-25",
+  "description": "The U.S.S. Chiron has gone missing during a reconnaissance mission within Breen space. Starfleet Intelligence has ordered you to locate the vessel and determine its fate.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Tholians"
+  ],
+  "videos": [
+   "PKV89GBhVfA"
+  ],
+  "images": [
+   "chtemp.jpg"
+  ]
+ },
+ {
+  "id": 2132,
+  "link": "entanglement-ssf23",
+  "name": "Entanglement [SSF2-3]",
+  "author": "Gorgonops",
+  "crypticId": "HI28CVE3K",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 16,
+  "updated": "2017-02-05",
+  "description": "All that glitters cannot be bought for a reasonable price down at Quark's.  Really, it can't.  What there is instead is a missing Starfleet Captain.  The response has been muted, Security has fallen silent.  It's up to a few dedicated officers to find out what happened to Cetsa Ji'Goro.\n\nRelated missions\n-Gemini [SSF-1]\n-Polarity [SSF-2]\n-Echoes [SSF2-1]\n-Inversion [SSF2-2]\n-Refraction [SSF2-4]",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Custom Aliens",
+   "Federation"
+  ],
+  "videos": [],
+  "images": [
+   "screenshot_2016-09-18-16-07-26.jpg",
+   "screenshot_2016-09-19-20-11-22.jpg",
+   "screenshot_2016-09-18-20-10-46.jpg",
+   "Zot.jpg",
+   "Ji'Goro - 2.jpg"
+  ]
+ },
+ {
+  "id": 2134,
+  "link": "a-price-for-eurydice",
+  "name": "A Price for Eurydice",
+  "author": "djxprime",
+  "crypticId": "HPW9O2H3Y",
+  "faction": 0,
+  "length": 3,
+  "minLevel": 16,
+  "updated": "2016-10-18",
+  "description": "A Federation starship answers a distress call from a Romulan Republic vessel and a passenger liner near the Sardah System only to discover the work of a slave ring looking to sell companions to some of the governments around the Tau Dewa and Regulus Sector Blocks.  The ship requests assistance in the rescue operations from the player.\n\nThe mission contains a mild amount of dialogue plus periodic space and ground combat.\n\nThis mission is the first in a series of missions involving the crew of the U.S.S. Ikazuchi.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Federation"
+  ],
+  "videos": [],
+  "images": [
+   "STO_Foundry_Banner_Eurydice.jpg"
+  ]
+ },
+ {
+  "id": 2135,
+  "link": "am-i-my-brothers-keeper",
+  "name": "Am I My Brother’s Keeper?",
+  "author": "djxprime",
+  "crypticId": "HPTFTH82W",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 31,
+  "updated": "2016-10-18",
+  "description": "The Elachi have been on the move near the Afehirr Nebula, disrupting the Romulan Republic's colonization efforts.  Starbase 173 requests assistance from any Federation vessel in the vicinity to drive them off.  However, they may learn that the major problem is from an out-of-control starship crew.\n\nThis mission contains a heavy amount of dialogue plus periodic space and ground combat and a guest appearance from the crew of the Ikazuchi.  The story takes place before the events of Season 8.\n\nLevel Requirement:  31+\nAverage Time to Complete: 1.5 hours.\nPlayers: 1 (Recommended)\n\nTo get to the Delta Doradus System, start the mission at the Alth'ndor System, located in the Iconia Sector, Beta Quadrant.\n\nAn order of missions involving the crew of the Ikazuchi.\n\"A Price for Eurydice\"\n\"Am I My Brother's Keeper?\"\n\"Dark Star\"\n\"The Hive: Resurrection\"\n\"The Endless Risian Summer\" (COMING SOON!)\n\"Two Minutes 'Till Midnight\"",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Federation"
+  ],
+  "videos": [],
+  "images": [
+   "STO_Foundry_Banner_Brother.jpg"
+  ]
+ },
+ {
+  "id": 2136,
+  "link": "dark-star",
+  "name": "Dark Star",
+  "author": "djxprime",
+  "crypticId": "HQXX9GJHD",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 31,
+  "updated": "2017-08-20",
+  "description": "You receive a distress call from a freighter that appears to have been attacked by a Federation ship.  However,what you see may not be what it appears to be as you are caught in the middle of an unusual feud involving an experimental ship that can jeopardize the safety of the Federation and Romulan Republic.\n\nNOTE: This mission takes place during the events of the Cardassian Struggle story arc.\n\nA list of missions featuring the crew of the Ikazuchi.\n\"A Price for Eurydice\"\n\"Am I My Brother's Keeper?\"\n\"Dark Star\"\n\"The Hive: Resurrection\"\n\"The Endless Risian Summer\" (Coming Soon!)\n\"Two Minutes 'Til Midnight.\"",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Mirror Federation",
+   "Federation"
+  ],
+  "videos": [],
+  "images": [
+   "STO_Foundry_Banner_DarkStar.jpg"
+  ]
+ },
+ {
+  "id": 2137,
+  "link": "the-hive-resurrection",
+  "name": "The Hive: Resurrection",
+  "author": "djxprime",
+  "crypticId": "HDQ5KG9F9",
+  "faction": 0,
+  "length": 3,
+  "minLevel": 41,
+  "updated": "2016-10-18",
+  "description": "Task Force Omega has learned that The Borg are attempting to create a new Unimatrix in the Beta Quadrant.  Admiral D'Vak is preparing to confront this new Borg menace before it can reach deep into Federation and Klingon space.  You are ordered to Cestus III to assist in protecting that world during the main assault.  However, the fleet around  Cestus III may have more trouble than they realize.\n\nThis mission serves as a side story to The Hive Special Task Force Mission.\n\nLevel Requirement:  41+\nAverage Time to Complete: 1.5 hours.\nPlayers: 1 (Recommended)\nStarting Point:  Cestus System\n\nAn order of missions involving the crew of the Ikazuchi.\n\"A Price for Eurydice\"\n\"Am I My Brother's Keeper?\"\n\"Dark Star\"\n\"The Hive: Resurrection\"\n\"The Endless Risian Summer\" (Coming Soon!)\n\"Two Minutes 'Til Midnight.\"",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Borg",
+   "Federation"
+  ],
+  "videos": [],
+  "images": [
+   "STO_Foundry_Banner_Hive.jpg"
+  ]
+ },
+ {
+  "id": 2138,
+  "link": "honor-of-ferasa",
+  "name": "Honor of Ferasa",
+  "author": "sirboulevard",
+  "crypticId": "HRTWMNNYU",
+  "faction": 1,
+  "length": 2,
+  "minLevel": 50,
+  "updated": "2019-04-10",
+  "description": "On the Klingon-Allied world of Ferasa Prime, the Ferasan typically keep to themselves. But now a rogue, disgraced clan threatens the galaxy with an unexpected menace...\n\nIntended for KDF players only, Romulan Republic players are not supported.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Diplomacy",
+   "Orions",
+   "Klingons"
+  ],
+  "videos": [
+   "RU4eBCeViVU"
+  ],
+  "images": [
+   "HonorOfFerasa.jpg"
+  ]
+ },
+ {
+  "id": 3139,
+  "link": "refraction-ssf24",
+  "name": "Refraction [SSF2-4]",
+  "author": "Gorgonops",
+  "crypticId": "HDGLJTCN2",
+  "faction": 0,
+  "length": 3,
+  "minLevel": 46,
+  "updated": "2017-02-05",
+  "description": "Starfleet Security stands at an impasse.  Biogenic weapons are seeping into the galaxy but little can the team do but wait for events to unfold.  Section 31's conspiracy remains concealed on Iffar.  That is about to change.  Join the Starfleet Security team for what may be the last time in this, the finale to SSF season 2.\n\nBegins at the Xarantine System.\n\nRelated missions:\n-Gemini [SSF-1]\n-Polarity [SSF-2]\n-Echoes [SSF2-1]\n-Inversion [SSF2-2]\n-Entanglement [SSF2-3]",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Custom Aliens",
+   "Gorn",
+   "Federation",
+   "Undine"
+  ],
+  "videos": [],
+  "images": [
+   "screenshot_2016-12-28-12-34-03.jpg",
+   "screenshot_2016-12-18-14-38-02.jpg",
+   "screenshot_2016-12-18-14-40-43.jpg",
+   "screenshot_2016-12-27-17-23-56.jpg",
+   "screenshot_2016-12-27-17-23-07.jpg",
+   "screenshot_2016-12-18-18-57-01.jpg",
+   "General S'Zik.jpg"
+  ]
+ },
+ {
+  "id": 4139,
+  "link": "one-small-step--calamity",
+  "name": "One Small Step - Calamity",
+  "author": "iceeril",
+  "crypticId": "HRYZRZ5Z4",
+  "faction": 0,
+  "length": 0,
+  "minLevel": 1,
+  "updated": "2017-03-01",
+  "description": "After a Klingon attack on an escort mission, the U.S.S. Calamity is stranded and a medical ship is missing. \nThe Calamity, remaining in critical condition, waits for help as it sends a distress signal.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Klingons"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 4140,
+  "link": "one-small-step-ii--solutions",
+  "name": "One Small Step II - Solutions",
+  "author": "iceeril",
+  "crypticId": "HAXA3SQSU",
+  "faction": 0,
+  "length": 0,
+  "minLevel": 1,
+  "updated": "2017-03-01",
+  "description": "A Federation ship has escaped from Klingon territory, but something's not right...\nThe Captain of the U.S.S. Guardian requests someone inspect the ship and determine if there is something wrong after all.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Gorn",
+   "Federation"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 5139,
+  "link": "purity-v-of-leadership",
+  "name": "Purity V: Of Leadership",
+  "author": "Rellimtime82",
+  "crypticId": "HMIGJ3LJM",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 31,
+  "updated": "2017-03-03",
+  "description": "PURITY\n\nA StarbaseUGC Featured Episode Series\nPart 5/6\n\nDarkness and death continue to shroud this conspiracy, but a light finally shines through. After surrendering to you, Captain Shrall now joins you into lifting the veil. Admiral Kardena's aid, Commander Darrigan is the next piece to the puzzle. It's time to set the trap and figure out just how high this conspiracy goes.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Federation"
+  ],
+  "videos": [
+   "KON6L1_dvtU"
+  ],
+  "images": []
+ },
+ {
+  "id": 5140,
+  "link": "time-out-of-mind",
+  "name": "Time Out of Mind",
+  "author": "Capt.PFDennis",
+  "crypticId": "HEWNFDEB7",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 16,
+  "updated": "2019-04-04",
+  "description": "You travel through time and space to stop the Romulans from using an old enemy to alter the future, restoring the Empire.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Time Travel",
+   "Romulans",
+   "Federation"
+  ],
+  "videos": [
+   "DD3AKbgxykA"
+  ],
+  "images": []
+ },
+ {
+  "id": 6140,
+  "link": "the-hundredth",
+  "name": "The Hundredth",
+  "author": "NCC-89471",
+  "crypticId": "HSGEQZ7BS",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 50,
+  "updated": "2019-04-10",
+  "description": "Starting location: Turei system (Delta Quadrant, Markonia sector)\nPlayable by allied Romulan Republic characters\n\nSent to investigate an alarming incident in Delta Quadrant, the [ShipFullName] and her crew are unexpectedly drawn into a desperate search for the last of a legendary cohort.",
+  "tags": [
+   "Story",
+   "Borg",
+   "Romulans",
+   "Federation",
+   "Voth"
+  ],
+  "videos": [],
+  "images": [
+   "Hundredth (1).jpg",
+   "Hundredth (2).jpg",
+   "Hundredth (3).jpg",
+   "Hundredth (4).jpg",
+   "Hundredth (5).jpg",
+   "Hundredth (6).jpg",
+   "Hundredth (7).jpg",
+   "HundredthPoster1.jpg"
+  ]
+ },
+ {
+  "id": 6141,
+  "link": "prisoner-91832",
+  "name": "Prisoner 91832",
+  "author": "johnnysnowball",
+  "crypticId": "HKSJP7RMW",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 57,
+  "updated": "2017-06-02",
+  "description": "You must unravel the mystery of Prisoner 91832.\nTravel to an infamous Klingon penal colony to uncover the truth.\n\nNOTE:\n*This mission can only be played by one captain at a time. (For reasons)\nIf you are interested in playing, please throw your name down in the mission thread in STO Foundry Missions forum, or contact @johnnysnowball in-game.\n*Experimental mission*\n\nINCLUDES:\n*Single FED player/ Level 57+\n*For Starfleet FED character roleplay\n*Ground and space with combat\n*Story-driven \n\n[March, 2017]",
+  "tags": [
+   "Story",
+   "Combat",
+   "Puzzles",
+   "Diplomacy",
+   "Federation"
+  ],
+  "videos": [],
+  "images": [
+   "91832- banner copy.jpg"
+  ]
+ },
+ {
+  "id": 6142,
+  "link": "23c-mirror-and-again",
+  "name": "[TOS] Mirror and Again",
+  "author": "helixfungus",
+  "crypticId": "HNKYE8H5B",
+  "faction": 0,
+  "length": 1,
+  "minLevel": 1,
+  "updated": "2017-04-23",
+  "description": "For your 23 century character and ship only.\n\nSeptember  15, 2268.\n\nA year after the incident where Enterprise key crew were accidentally swapped with evil alternate universe counterparts, you are dispatched on planet Halkan to oversee a summit with Federation and Halkan Council. In few months, Halkan government switched view on Starfleet politics, especially when Klingons came to knock at their planetary door.\n\nA tie in after TOS TV episode \"Mirror, Mirror\"\n\nInsert point is Omar system,  Beta quadrant\n\nYou will start on Planet Halkan surface, original timeframe.\n\nCheck for other stories by me set in the same timeframe.",
+  "tags": [
+   "Story",
+   "Orions",
+   "Mirror Federation",
+   "Federation"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 6143,
+  "link": "23c-the-antosian-gift",
+  "name": "[TOS] The Antosian Gift",
+  "author": "helixfungus",
+  "crypticId": "HTG2ONWUI",
+  "faction": 0,
+  "length": 1,
+  "minLevel": 1,
+  "updated": "2017-04-23",
+  "description": "June 1, 2269\nYou are bound for Elba II, to resupply the asylum and pick up Kelvar Leonard Garth, the captain who won the mighty Battle of Axanar. Doctor Graven claims his regained sanity. The former Captain is willing to return to Earth to teach in the Academy.\n\nThis mission follows the events depicted in TOS TV episode \"Whom Gods Destroy\"\n\nTo be played with your 23 century character and ship.\n\nPlay other missions by me set in the same timeframe.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Custom Aliens",
+   "Federation"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 7142,
+  "link": "23c-the-exchange-factor",
+  "name": "[TOS] The Exchange Factor",
+  "author": "helixfungus",
+  "crypticId": "HCE7JAL6A",
+  "faction": 0,
+  "length": 0,
+  "minLevel": 1,
+  "updated": "2017-04-23",
+  "description": "For your 23 century character and ship only.\n\nAugust 2, 2250\n\nYou are dispatched to K-10 to receive further instructions by local CO.\nWill investigate upon military project shared by Klingons and Romulans.\n\nProceed and you will play event in classic timeframe.\nThis is a series of mission set in TOS timeframe. Check all others browsing both here and ingame.",
+  "tags": [
+   "Combat",
+   "Exploration",
+   "Klingons",
+   "Romulans",
+   "Federation"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 7143,
+  "link": "23c-the-goers",
+  "name": "[TOS] The Goers",
+  "author": "helixfungus",
+  "crypticId": "HTOFMSFUS",
+  "faction": 0,
+  "length": 0,
+  "minLevel": 1,
+  "updated": "2017-04-23",
+  "description": "For your 23 century character and ship only.\n\nJune 22, 2267\n(Original Series era)\n\nThese very days the Prime Directive gains momentum as freshly emanated by the High Council.\nYou will reach K-5 station, and adjourn on Prime Directive under Admiral Grissaud guidance, then you 'll be \nexploring uncharted space, with high chance of first contacts. Who knows what painful decisions await out there? \n\n\nInsert point is Omar system, Beta quadrant.\n\nYou will start at K-5 space proximity, classic timeframe.\nPure explorative mission story based, for solo play.\n\nThis is a series of mission set in TOS timeframe. Check all others browsing both here and ingame.",
+  "tags": [
+   "Story",
+   "No Combat",
+   "Exploration",
+   "Federation"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 7144,
+  "link": "23c-in-a-mirror-lightly",
+  "name": "[TOS] In a Mirror Lightly",
+  "author": "helixfungus",
+  "crypticId": "HQJ2WRMUX",
+  "faction": 0,
+  "length": 1,
+  "minLevel": 1,
+  "updated": "2017-04-23",
+  "description": "For your 23 century character and ship only.\n\nJuly 18, 2267, Original Series era.\n\nThe USS Gallant recovered something unexpected from Mirror Universe in a Beta sector remote fringe 14 days ago. \n\nStarfleet Command evaluated it to be most important for the safety of the quadrant. Your unit has been chosen to \njoin the research team to solve this pivotal issue. Reach Jupiter Station ASAP.\n\nThe mission follows events depicted in ENT  \"In a Mirror Darkly\".\n\nStory driven mission, moderate combat.\n\nProceed and you will play event in classic timeframe.\n\nThis is a series of mission set in TOS timeframe.",
+  "tags": [
+   "Combat",
+   "Time Travel",
+   "Mirror Federation"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 7145,
+  "link": "23c-the-andorian-minuet",
+  "name": "[TOS] The Andorian Minuet",
+  "author": "helixfungus",
+  "crypticId": "HF7QNEQQ5",
+  "faction": 0,
+  "length": 0,
+  "minLevel": 1,
+  "updated": "2018-02-27",
+  "description": "January 12, 2266\nOriginal Series Era\n\nThe Exeter requires immediate assistance in order to contain a strain of Canopus plague. Reach Andoria orbit and \ncontact Exeter CO, Captain Garrovick, ASAP.\n\nTo be played only with your TOS 23 century character and ship.\n\nYou will begin right away at Andoria orbital proximity, original \ntimeframe.\n\nThis is a series of mission set in TOS timeframe. Check all others browsing\nboth here and ingame.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Ground",
+   "Exploration",
+   "Klingons"
+  ],
+  "videos": [],
+  "images": [
+   "___andorian_minuet.jpg",
+   "27788764_10160191139630650_4011224339976388562_o.jpg"
+  ]
+ },
+ {
+  "id": 7146,
+  "link": "tales-from-the-dominion-wars-02",
+  "name": "A Tale from the Dominion Wars",
+  "author": "helixfungus",
+  "crypticId": "HMTJPQ6XV",
+  "faction": 0,
+  "length": 1,
+  "minLevel": 35,
+  "updated": "2018-03-23",
+  "description": "A Tale from the Dominion Wars \n\"A Chilling Revenge\"\n\nLevel 35+\n\nMarch 23, 2375, the year of Dominion War.\nYour unit it's docked at Utopia Planitia shipyards for minor maintenance. Suddenly an unsettling news burst out: \nan huge Breen fleet is heading to Solar System.\n\nSome per-pew-pew for space battle aficionados here. And a retaliation story à la Sisko....\n\n\"Historical\" mission that has to be played with 24c ships and costumes.\n\nEntry point is Wolf 359. You will begin within indicated timeframe at Utopia Planitia, Mars.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Time Travel",
+   "Federation"
+  ],
+  "videos": [],
+  "images": [
+   "2e.jpg",
+   "4e.jpg",
+   "6e.jpg",
+   "5e.jpg"
+  ]
+ },
+ {
+  "id": 7147,
+  "link": "accusations",
+  "name": "Accusations",
+  "author": "nicomocosca",
+  "crypticId": "HIVZSANM3",
+  "faction": 0,
+  "length": 1,
+  "minLevel": 35,
+  "updated": "2017-04-24",
+  "description": "The Cardassian Union has requested the assistance of Federation negotiators. A prominent proponent for re-armament, Gul Lakor, has been assassinated. Many members of the Cardassian Defence Forces are claiming that Starfleet is responsible. Elements from the True Way and Cardassian Restorationist Party are attempting to force the civilian government to withdraw from the Bajor accords.\n\nLegate Shinta, head of the Defence forces, has asked for an experienced Starfleet officer to help ease tensions and discover the truth of Gul Lakor's death.\n\nYour priority is to stop the Cardassians from rearming. If they choose to break from the Bajor accords, we may very well have a war on our hands.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Diplomacy",
+   "True Way",
+   "Cardassians"
+  ],
+  "videos": [],
+  "images": [
+   "Screenshot (177).jpg"
+  ]
+ },
+ {
+  "id": 7148,
+  "link": "tos-the-shattered-grail",
+  "name": "[TOS] The Shattered Grail",
+  "author": "helixfungus",
+  "crypticId": "HF8RNHNU5",
+  "faction": 0,
+  "length": 1,
+  "minLevel": 1,
+  "updated": "2017-05-20",
+  "description": "This mission has to be played with your 23c TOS characters and ship.\n\nApril 22, 2267, The Original Series era.\n\nYour ship has been picked up to check and speed up work on Project Holy Grail, involving terraform of inospitable planets. \nYour Engineer has been recently trained on all the new duotronic technology behind dr.Marcus efforts.\nYou will also provide for necessary and urgent spare parts for Fladus III Research Outpost.\nReach Fladus system ASAP.\n\nYou will begin at said timeframe, on Fladus III surface.",
+  "tags": [
+   "Story",
+   "Exploration",
+   "Custom Aliens",
+   "Federation"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 7149,
+  "link": "tos-the-lesser-evil",
+  "name": "[TOS] The Lesser Evil",
+  "author": "helixfungus",
+  "crypticId": "HOW5Y3W4Q",
+  "faction": 0,
+  "length": 1,
+  "minLevel": 1,
+  "updated": "2018-02-21",
+  "description": "Best played with your 23c TOS characters and ship.\n\nMay 12, 2267, The Original Series era.\n\nU.S.S. Yaeger disappeared while checking on our outpost on Corinth IV. You are bound there to check on her and \nthe outpost. Captain Martinelli, Gemini CO, know that you have been assigned to assist him.\nYou will begin at said timeframe.\n\nBased upon a Star Trek Exeter episode.\n\nScreenshots by Captain_Farrior",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Tholians",
+   "Gorn"
+  ],
+  "videos": [],
+  "images": [
+   "27788291_10160187864115650_806471501590273084_o.jpg",
+   "27788067_10160187862405650_8209492748806256487_o.jpg",
+   "27788461_10160187863235650_4562770014574248361_o.jpg",
+   "27797702_10160187862830650_7542600105563705592_o.jpg",
+   "28061198_10160187863580650_7143699855782168923_o.jpg",
+   "27983538_10160192356885650_4405474619812335286_o.jpg"
+  ]
+ },
+ {
+  "id": 7150,
+  "link": "the-wounded-wolf",
+  "name": "The Wounded Wolf",
+  "author": "Akrilon",
+  "crypticId": "HTMG3VQR9",
+  "faction": 0,
+  "length": 3,
+  "minLevel": 31,
+  "updated": "2017-05-31",
+  "description": "“The Wounded Wolf” tasks you with tracking down a newly installed Starbase commander, who has reportedly gone rogue after militants from a nearby planet, launch an attack on station personnel.  The skeleton crew aboard the station is junior in service and largely inexperienced, and have found themselves ill-equipped to handle the growing situation.   Starfleet has dispatched you and your ship to the Trivas system in the Alpha Trianguli sector block, to locate Captain Wolf and to bring the situation under control.\n\nThe further you delve into the circumstances surrounding the Captain’s absence, the more it seems likely that Captain Wolf abandoned his post to embark on a mission of rage fueled vengeance.  What you find even more troubling is a growing belief that Captain Wolf, in his reckless retaliation, has been interfering with the evolution of life on the planet below.  It seems impossible; a Starfleet Captain's most solemn oath is that he will give his life, even his entire crew, rather than violate the Prime Directive.   What could possibly have cause a once decorated Captain to abandon his oath and his principals?  You’ll find very little help from the fiercely loyal station crew as your investigation unfolds, but the reason soon becomes glaringly apparent.\n\nYou’ll need to rely on all of your experience as a ship Captain to resolve this mission, and your success will depend on a combination of ground and space combat prowess, puzzle solving skills and diplomacy.  Good luck, Captain!",
+  "tags": [
+   "Combat",
+   "Space",
+   "Ground",
+   "Puzzles",
+   "Federation"
+  ],
+  "videos": [],
+  "images": [
+   "[Mission Header] Wounded Wolf2.jpg"
+  ]
+ },
+ {
+  "id": 7151,
+  "link": "a-smugglers-life-for-me",
+  "name": "A Smuggler’s Life for Me",
+  "author": "johnnysnowball",
+  "crypticId": "HJ2XXGANA",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 1,
+  "updated": "2017-06-02",
+  "description": "Roleplay as an independent non-aligned smuggler / rogue / privateer!\nTake a job no one else can handle and avoid (or cause) trouble on the way!\n\nWhen a client needs some hard-to-shift merchandise shifting hard, through dangerous territories and unfriendly space, only the best smuggler the galaxy has to offer can get the job done. It’s the payday you’ve been waiting for, buccaneer!\n\nINCLUDES: \n*Single FED player - Any level.\n*45mins+\n*Story & dialogue-driven with optional paths.\n*Optional Ground and Space combat.\n**Also playable on KDF side**\n\nTo play, go to the Beta Thoridor System in the Mempa Sector of the Beta Quadrant",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Diplomacy"
+  ],
+  "videos": [],
+  "images": [
+   "ThePlaces.jpg",
+   "ThePlayers.jpg"
+  ]
+ },
+ {
+  "id": 7152,
+  "link": "a-smugglers-life-for-me-klingon",
+  "name": "A Smuggler's Life for Me",
+  "author": "johnnysnowball",
+  "crypticId": "HC2PV3TYC",
+  "faction": 1,
+  "length": 2,
+  "minLevel": 1,
+  "updated": "2017-06-02",
+  "description": "Roleplay as an independent non-aligned smuggler / rogue / privateer!\nTake a job no one else can handle and avoid (or cause) trouble on the way!\n\nWhen a client needs some hard-to-shift merchandise shifting hard, through dangerous territories and unfriendly space, only the best smuggler the galaxy has to offer can get the job done. It’s the payday you’ve been waiting for, buccaneer!\n\nINCLUDES: \n*Single KDF player - Any level.\n*45mins+\n*Story & dialogue-driven with optional paths.\n*Optional Ground and Space combat.\n**Also playable on FED side**\n\nTo play, go to the Beta Thoridor System in the Mempa Sector of the Beta Quadrant",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Diplomacy"
+  ],
+  "videos": [],
+  "images": [
+   "ThePlaces.jpg",
+   "ThePlayers.jpg"
+  ]
+ },
+ {
+  "id": 7153,
+  "link": "commander-rihan",
+  "name": "Commander Rihan",
+  "author": "Zorbane",
+  "crypticId": "HO3WVM6DH",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 31,
+  "updated": "2019-04-04",
+  "description": "Length: 45 minutes\nSome Ground and Space Combat\nModerate Dialogue\n\nMany Romulan factions have fought against the Romulan Republic and its alliance with the Klingons and Federation.  These include the Tal Shiar and the remnants of the Star Empire but there are other smaller independent factions.  While they usually keep themselves occupied with minor acts of sabotage, one group has taken the brazen act to steal one of the most powerful elements known to the universe.\n\nNow it’s up to a brave Captain, crew and some help from a plucky Romulan.  Can they stop Romulan Separatists in time?\n\nThis mission starts at the Dyson Sphere Gateway in the Azure Sector, Beta Quadrant.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Time Travel",
+   "Romulans"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 7154,
+  "link": "temporal-backdrafts",
+  "name": "Temporal Backdrafts",
+  "author": "T.Diamonds",
+  "crypticId": "HO6ISYUPG",
+  "faction": 0,
+  "length": 1,
+  "minLevel": 31,
+  "updated": "2017-08-18",
+  "description": "This mission recounts about the backdrafts of the temporal war. \nGroups of dissidents are still attacking Federation main worlds in the 26th century, you will be sent by the Temporal Defense Initiative to aid the U.S.S. Odyssey stop an incursion on Betazed.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Exploration",
+   "Time Travel",
+   "Na'Kuhl",
+   "Federation"
+  ],
+  "videos": [],
+  "images": [
+   "screenshot_2017-05-12-17-26-29.jpg"
+  ]
+ },
+ {
+  "id": 7155,
+  "link": "faded-horizon-ssf31",
+  "name": "Faded Horizon [SSF3-1]",
+  "author": "Gorgonops",
+  "crypticId": "HLL7TLE5D",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 1,
+  "updated": "2017-08-18",
+  "description": "Beyond the edge of known space a demon sifts through the ashes of a dead world.  People scatter and crash against the Federation border with disruptors charged and shields primed.  You must end these raids and find out what has become of a Starfleet officer.  Join Cetsa Ji'Goro for the first episode of Starfleet Security Files season three.\n\nBegins at the Wolf 359 System, Sirius Sector, Beta Quadrant\n\nRelated missions:\nPolarity [SSF-2]\nEchoes [SSF2-1]\nRefraction [SSF2-4]\nEons [AEI]",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Diplomacy",
+   "Exploration",
+   "Custom Aliens",
+   "Federation"
+  ],
+  "videos": [
+   "eJ2B5-L-Vs4"
+  ],
+  "images": [
+   "screenshot_2017-07-11-14-45-32.jpg",
+   "screenshot_2017-06-29-22-02-41.jpg",
+   "screenshot_2017-06-17-14-34-21.jpg",
+   "screenshot_2017-07-25-15-49-38.jpg"
+  ]
+ },
+ {
+  "id": 7156,
+  "link": "aei-the-three-star-tale-part-1",
+  "name": "[AEI] The Three Star Tale Part 1",
+  "author": "djxprime",
+  "crypticId": "HDX45FRU2",
+  "faction": 0,
+  "length": 3,
+  "minLevel": 57,
+  "updated": "2017-08-28",
+  "description": "A wedding between the princess of a struggling world and a warlord may be the only way to bring their two worlds together and secure peace in the star cluster they are from.  However, the plan may be in jeopardy due to the princess' friendship with a Starfleet officer, which leads to the discovery of an artifact that could be the key to a lost civilization.\n\nThis mission is part of the Alliance Exploration Initiative (AEI).  It contains a heavy amount of dialogue and story with occasional combat.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Diplomacy",
+   "Federation"
+  ],
+  "videos": [],
+  "images": [
+   "STO_Foundry_Banner_3Star1.jpg"
+  ]
+ },
+ {
+  "id": 7157,
+  "link": "aei-the-three-star-tale-part-2",
+  "name": "[AEI] The Three Star Tale Part 2",
+  "author": "djxprime",
+  "crypticId": "HPGUY3BMQ",
+  "faction": 0,
+  "length": 3,
+  "minLevel": 57,
+  "updated": "2017-08-28",
+  "description": "Starbase Magellan has discovered something within the stone that Princess Alleria of Elara IV has in her possession; something that could either lead to one of the greatest discoveries in history or the destruction of all the peace-loving races in the galaxy.  Before that can be determined, a rescue mission for Alleria's missing father must be launched.\n\nThis mission is a sequel to [AEI] The Three Star Tale Part 1 and is part of the Alliance Exploration Initiative.  It contains a heavy amount of dialogue and story with occasional combat.  It is recommended that you play [AEI] The Three Star Tale Part 1 first to get the full story.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Federation"
+  ],
+  "videos": [],
+  "images": [
+   "STO_Foundry_Banner_3Star2.jpg"
+  ]
+ },
+ {
+  "id": 7158,
+  "link": "tos-son-of-izar",
+  "name": "[TOS] Son of Izar",
+  "author": "helixfungus",
+  "crypticId": "HIPZFAFAT",
+  "faction": 0,
+  "length": 1,
+  "minLevel": 1,
+  "updated": "2017-09-16",
+  "description": "January 20, 2245\nEarly Original Series era.\n\nThis mission allows you to relive the final days of the 4 Years War against the Klingon Empire. You will part of the naval group Captain Kelvar Garth assembled to fight with his legendary tactics at Axanar, Antos and other historical key core star systems. Set in the early days of the Original Series, when Robert April was TOS Enterprise CO, trying to fit her ready to sail.\nBest played with your 23c TOS Original Series character and ship. To enhance immersion it's advised to change color to the uniforms collars (black to shirt's color), and to use any TOS class ship BUT the Constitution class (NOT like the TOS Enterprise). The default TOS Pioneer class ship or any other TOS class will do.\n\nInsert point is Beytan system, Beta quadrant. After insertion, you will be inserted into the said historical timeframe, at Saphron Expanse.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Klingons",
+   "Custom Aliens"
+  ],
+  "videos": [],
+  "images": [
+   "immapubblicitarioa_sonofizar_0011.jpg"
+  ]
+ },
+ {
+  "id": 7160,
+  "link": "thieves-in-the-night-romf",
+  "name": "Thieves in the Night [Rom][F]",
+  "author": "NCC-89471",
+  "crypticId": "HH9DALJTK",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 31,
+  "updated": "2019-04-10",
+  "description": "Part of the Total ECLIPSE cross-factional series\n* Part 1 of 2 for Federation-allied Romulan Republic Militia\n* Part 1 of 4 across all factions\nStarting location: Aido System (Beta Quadrant, Unroth Sector)\n\nThe [ShipFullName] is recruited for a top-secret joint mission with Starfleet Intelligence - but are the Republic and its allies being played for fools?",
+  "tags": [
+   "Story",
+   "Mirror Federation",
+   "Romulans",
+   "Remans"
+  ],
+  "videos": [],
+  "images": [
+   "TiN (1).jpg",
+   "TiN (2).jpg",
+   "TiN (3).jpg",
+   "TiN (4).jpg",
+   "TiN (5).jpg",
+   "Thieves in the Night.jpg"
+  ]
+ },
+ {
+  "id": 7161,
+  "link": "thieves-in-the-night-romk",
+  "name": "Thieves in the Night [Rom][K]",
+  "author": "NCC-89471",
+  "crypticId": "HER745ITY",
+  "faction": 1,
+  "length": 2,
+  "minLevel": 31,
+  "updated": "2017-12-27",
+  "description": "Part of the Total ECLIPSE cross-factional series\n* Part 1 of 2 for KDF-allied Romulan Republic Militia\n* Part 1 of 5 across all factions\nStarting location: Aido System (Beta Quadrant, Unroth Sector)\n\nThe [ShipFullName] is recruited for a top-secret joint mission with Starfleet Intelligence - but are the Republic and its allies being played for fools?",
+  "tags": [
+   "Story",
+   "Mirror Federation",
+   "Romulans",
+   "Remans"
+  ],
+  "videos": [],
+  "images": [
+   "TiN (1).jpg",
+   "TiN (2).jpg",
+   "TiN (3).jpg",
+   "TiN (4).jpg",
+   "TiN (5).jpg",
+   "Thieves in the Night.jpg"
+  ]
+ },
+ {
+  "id": 7162,
+  "link": "the-shadow-of-fear",
+  "name": "The shadow of fear",
+  "author": "daniel96",
+  "crypticId": "12DMC1996",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 1,
+  "updated": "2017-12-29",
+  "description": "A strange signal from a lost ship. You must invastigate the unknown and decipher an unprecedented mystery.\nWhat is silent, it is better to leave in silence",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Puzzles",
+   "Custom Aliens",
+   "Federation"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 7163,
+  "link": "wavatlhdich-the-hundredth",
+  "name": "Wa'vatlhDIch (The Hundredth)",
+  "author": "NCC-89471",
+  "crypticId": "HTFTRZ07Z",
+  "faction": 1,
+  "length": 2,
+  "minLevel": 50,
+  "updated": "2019-04-10",
+  "description": "Starting location: Turei system (Delta Quadrant, Markonia sector)\nPlayable by allied Romulan Republic characters\n\nSent to investigate an alarming incident in Delta Quadrant, the [ShipFullName] and her crew are unexpectedly drawn into a desperate search for the last of a legendary cohort.",
+  "tags": [
+   "Story",
+   "Klingons",
+   "Borg",
+   "Romulans",
+   "Voth"
+  ],
+  "videos": [],
+  "images": [
+   "Wa'vatlhDIch (1).jpg",
+   "Wa'vatlhDIch (2).jpg",
+   "Wa'vatlhDIch (3).jpg",
+   "Wa'vatlhDIch (4).jpg",
+   "Wa'vatlhDIch (5).jpg",
+   "Wa'vatlhDIch (6).jpg",
+   "Wa'vatlhDIch (7).jpg",
+   "HundredthPoster1.jpg"
+  ]
+ },
+ {
+  "id": 7164,
+  "link": "sfi-pilot-s1e1",
+  "name": "SFI: Pilot S1E1",
+  "author": "logitech007",
+  "crypticId": "HPLOL6G3Q",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 1,
+  "updated": "2018-08-27",
+  "description": "A small Federation fleet is finishing up with a scientific mission, while out of nowhere several armed vessels appear and attack them, initiating a deadly first contact.\n\nStarting Location: Andoria system in the Vulcan Sector block of the Beta quadrant.\n\nVersion:V1.8/2018/08/27: Made a few major map changes.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Diplomacy",
+   "Custom Aliens",
+   "Federation"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 7165,
+  "link": "tng-ships-have-one-bridge",
+  "name": "[TNG] Ships Have One Bridge",
+  "author": "helixfungus",
+  "crypticId": "HAVBCINMO",
+  "faction": 0,
+  "length": 1,
+  "minLevel": 1,
+  "updated": "2018-02-25",
+  "description": "Best played with TNG costumes and ship pertaining to that era.\n\nNovember 22, 2364\nYou and your away team officers are scheduled to take a tour on the Tokearic Espanse aboard the Odyssey - apart from your ship.\nThis will accustom you to the new warp drive enhancement developed by a top warp tech theorist.\nYour ship and crew, as planned, will have a full shore leave on Risa during the whole duration of the update. \n\nThis mission is a tie-in to TNG episode \"Where No One Has Gone Before\".",
+  "tags": [
+   "Story",
+   "No Combat",
+   "Ground",
+   "Exploration",
+   "Custom Aliens"
+  ],
+  "videos": [],
+  "images": [
+   "Galaxy_class_lounge1.jpg",
+   "gabalna.jpg",
+   "Hangar Deck.jpg",
+   "MY_TLISS_interior.jpg"
+  ]
+ },
+ {
+  "id": 7166,
+  "link": "a-thorn-for-the-gorns",
+  "name": "A Thorn for the Gorns",
+  "author": "helixfungus",
+  "crypticId": "HQMOFWPEL",
+  "faction": 0,
+  "length": 1,
+  "minLevel": 1,
+  "updated": "2018-01-18",
+  "description": "\"Zedeeg, a Gorn ambassador, is missing. Our intel thinks that he may be held against his will somewhere near Cestus system.\nRetrieve him with discretion.\n\nQuinn out.\"\n\n(There is a bit of a ground combat area, not a major issue really.)",
+  "tags": [
+   "Story",
+   "Ground",
+   "Puzzles",
+   "Diplomacy",
+   "Exploration",
+   "Gorn",
+   "Federation"
+  ],
+  "videos": [],
+  "images": [
+   "USSshipAGAINST_ringsSCREENSHOT.jpg"
+  ]
+ },
+ {
+  "id": 7167,
+  "link": "a-disciplinary-measure",
+  "name": "A Disciplinary Measure",
+  "author": "helixfungus",
+  "crypticId": "HEOBTUWF2",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 1,
+  "updated": "2018-01-18",
+  "description": "You have to escort a sanctioned Starfleet unit to Starbase 77.\nCaptain McLane must be riassigned to space patrol there. His ship is a little Dervish tactical unit, manned by seven people. \nDespite all we believe he and his crew are good stuff, only too incline to twist orders in a way Admiral Quinn does not like. \nAt all. \nBe sure he and his crew arrive there without causing further problems. \nOne more thing: \nwe suddenly lost contact with them, reasons unknown. \nInvestigate the matter.",
+  "tags": [
+   "Combat",
+   "Space",
+   "Ground",
+   "Puzzles"
+  ],
+  "videos": [],
+  "images": [
+   "porogatto.jpg"
+  ]
+ },
+ {
+  "id": 7168,
+  "link": "the-prison-of-c",
+  "name": "The Prison of \"C\"",
+  "author": "helixfungus",
+  "crypticId": "HTPQXR57T",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 1,
+  "updated": "2018-02-26",
+  "description": "You have been called back to ESD for debriefing after a mission on the Palabra Cluster. \nYou were sent there to check on USS Gibbon and her crew, \nunder disguise to follow two pre-warp civilizations in the area. \n\nThis mission deals with a question: How a Starfleet Captain can comply to the First Directive and do nothing in the face of a blatant humanitarian crisis.\n\nBackground story narration, little combat. \nInsert by going in to ESD, turn 180 degrees and walk up the ramp to Club 47. Talk to Shoko Futagami to start.",
+  "tags": [
+   "Story",
+   "Space",
+   "Ground",
+   "Exploration",
+   "Federation"
+  ],
+  "videos": [],
+  "images": [
+   "promo1.jpg",
+   "promo4.jpg",
+   "promo0.jpg"
+  ]
+ },
+ {
+  "id": 7169,
+  "link": "orshans-eleven-part-1-of-2",
+  "name": "Orshan's Eleven (Part 1 of 2)",
+  "author": "johnnysnowball",
+  "crypticId": "HBYEJ2FNK",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 1,
+  "updated": "2018-02-06",
+  "description": "Part 1 of 2\n\nCrime caper.\nAn old fling calls you out of the blue inviting you to join her in a lucrative heist. With your ship and crew held to ransom, it's up to you and your best team to out-smart, out-fight and out-thieve a host of would-be robbers to find a horde of hidden treasure.\n\n INCLUDES:\n*The 1st mission I actually built in Foundry\n*For Single FED player (Starfleet officer)\n*Dialogue heavy\n*Custom built maps.\n*This is a sequel to Shore Leave Under Siege\n*45 mins+\n\nADVICE:\n*Take an Engineer, Tactical & Science officer\n*WARNING: You will be forced to do something unethical\n*2nd appearance of Kirri\n*There are no casinos\n\nTo begin, head for the Ferenginar System in the Ferenginar Sector of the Alpha Quadrant",
+  "tags": [
+   "Story",
+   "Combat",
+   "Ground",
+   "Puzzles",
+   "Orions",
+   "Klingons"
+  ],
+  "videos": [],
+  "images": [
+   "ORSHANS11 - final banner copy.jpg"
+  ]
+ },
+ {
+  "id": 7170,
+  "link": "orshans-eleven-part-2-of-2",
+  "name": "Orshan's Eleven (Part 2 of 2)",
+  "author": "johnnysnowball",
+  "crypticId": "HDW3JAFQH",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 1,
+  "updated": "2018-02-06",
+  "description": "Part 2 of 2\n\nCrime caper.\nAn old fling calls you out of the blue inviting you to join her in a lucrative heist. With your ship and crew held to ransom, it's up to you and your best team to out-smart, out-fight and out-thieve a host of would-be robbers to find a horde of hidden treasure.\n\n INCLUDES:\n*The 1st mission I actually built in Foundry\n*For Single FED player (Starfleet officer)\n*Dialogue heavy\n*Custom built maps.\n*This is a sequel to Shore Leave Under Siege\n*45 mins+\n\nADVICE:\n*Take an Engineer, Tactical & Science officer\n*WARNING: You will be forced to do something unethical\n*2nd appearance of Kirri\n*There are no casinos\n\nTo begin, head for the Ferenginar System in the Ferenginar Sector of the Alpha Quadrant",
+  "tags": [
+   "Story",
+   "Combat",
+   "Ground",
+   "Klingons"
+  ],
+  "videos": [],
+  "images": [
+   "ORSHANS11 - final banner copy.jpg"
+  ]
+ },
+ {
+  "id": 7172,
+  "link": "conviction",
+  "name": "Conviction",
+  "author": "johnnysnowball",
+  "crypticId": "HHYT5AAHR",
+  "faction": 0,
+  "length": 3,
+  "minLevel": 35,
+  "updated": "2018-03-11",
+  "description": "Tasked with protecting the Federation President from a ruthless anti-Fed group known as the Pro Myriad, how will you handle yourself when things go terribly wrong and the lines are blurred beyond reason? How far will you go to get to the truth? How strong is your conviction?\n\nINCLUDES:\n*Single Fed player/ Level 35+\n*1hr+ (This is a long one)\n*Story driven.\n*HEAVY Ground and Space combat\n*This is the 3rd appearance of Kirri (for her timeline)\n*Mission works even if you never met Kirri before\n*Designed for Starfleet captains\n*Please take a tactical, engineering, and science officer\n*Space suit optional (Take one if you have one)\n\nTo begin, go to Tellar System in the Tellar Sector of the Alpha Quadrant",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground"
+  ],
+  "videos": [],
+  "images": [
+   "CONVICTION - final banner copy.jpg"
+  ]
+ },
+ {
+  "id": 7173,
+  "link": "sfi-pilot-pt-2-s1e2",
+  "name": "SFI: Pilot PT 2 S1E2",
+  "author": "logitech007",
+  "crypticId": "HARIWJCV5",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 31,
+  "updated": "2018-05-08",
+  "description": "As you and your crew continue serving your prison term for crimes that you may or may not have committed. You race the clock to prove that you didn't commit those crimes and track down the real perpetrators. You and your crew are starting to piece together the events that have been happening. Will it be too late?\n\nStarting location: Pico system in the Vulcan sector block in the Beta Quadrant.\n\nVersion:V1.2/2018/05/08: Fixed an bug",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Puzzles",
+   "Diplomacy",
+   "Custom Aliens",
+   "Federation"
+  ],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 7178,
+  "link": "aa-adrift-s1e1",
+  "name": "AA: Adrift [S1-E1]",
+  "author": "Midnighttlc",
+  "crypticId": "HJHRJSTRY",
+  "faction": 0,
+  "length": 2,
+  "minLevel": 41,
+  "updated": "2019-04-11",
+  "description": "Classified: By Order of Starfleet Command:\n\nAs of stardate 91878.75, the U.S.S. Northstar has been missing for 6 days and is not responding to hails. Admiral Aaron, one of Starfleet’s most decorated officers, is missing along with his ship and 980 of Starfleet’s finest crew.\n\nThe Northstar's last known location was reported by Captain Dhalla of the U.S.S. Stromo in orbit of VL-245.\n\nMission Objective: Locate and recover Admiral Aaron, the U.S.S. Northstar, and the crew.\n\nStarfleet Command Out.\n\nMission Overview:\n*Mission starts at Omicron Kappa System - Hotep Sector\n*Heavy space and ground combat.\n*Medium amount of story to read.\n*Options to skip text dialogue.\n*Mission is difficult.\n*Intended to be played solo.\n*In a team, expect double the enemies.\n*Bring a frequency remodulator.\n*Bring a Sci, Eng and Tac officers.\n*Approximate play time is 35-55 minutes.\n**STO Admiral Aaron - Building Better - Foundry Missions**",
+  "tags": [],
+  "videos": [
+   "8bhmqjSXA-0"
+  ],
+  "images": []
+ },
+ {
+  "id": 7179,
+  "link": "aa-variance-s1e2",
+  "name": "AA: Variance [S1-E2]",
+  "author": "Midnighttlc",
+  "crypticId": "HOFI3NJGI",
+  "faction": 0,
+  "length": 3,
+  "minLevel": 46,
+  "updated": "2019-04-11",
+  "description": "Part two of the foundry mission ADRIFT series. \n\nFor the best gaming experience, this mission should be played after first playing ADRIFT. \n\nClassified: By order of Starfleet Command:\n\nYour mission is to save the timeline from a power-crazed madman. Admiral Aaron and the crew of the Northstar are counting on the success of this mission. You will need to go back in time and retrieve Mirror Admiral Aaron. Prepare for a battle to the bitter end of time.\n\nMission Objective: Locate and recover Mirror Universe Aaron and prevent any damage to the timeline. \n\nStarfleet Command out.\n\nMission Overview:\n*Mission starts at Kessik System – Located in Gamma Orionis\n*Heavy space and ground combat.\n*Medium amount of story to read.\n*Options to skip text dialogue.\n*Mission is difficult.\n*Intended to be played solo.\n*In a team, expect double the enemies.\n*Bring a frequency remodulator.\n*Bring SCI, ENG, and TAC officers. \n*Approximate play time is 45 minutes.\n\nSTO Admiral Aaron - Building Better - Foundry",
+  "tags": [],
+  "videos": [
+   "HRPBC7yv4As"
+  ],
+  "images": [
+   "variance17.jpg"
+  ]
+ },
+ {
+  "id": 7182,
+  "link": "aa-redacted-13-s1e3",
+  "name": "AA: Redacted 13 [S1-E3]",
+  "author": "Midnighttlc",
+  "crypticId": "HULJJN4UX",
+  "faction": 0,
+  "length": 3,
+  "minLevel": 41,
+  "updated": "2019-04-11",
+  "description": "REDACTED 13 is the conclusion of a three-part series of Foundry missions including ADRIFT and VARIANCE. For the best gaming experience, this mission should be played after playing the first two missions of the series. Successfully completing the REDACTED 13 mission does not require the knowledge gained from the previous two missions, but it is recommended for optimal enjoyment and comprehension of the plot.\n\nMission Objective:\n\nClassified: by order of Starfleet Command.\n\nYour mission is to apprehend the Admiral Aaron of the Mirror Universe, at all costs. You must discover who or what is pulling the strings in this nightmare-inducing plot against the Federation. \n\nMission Overview:\n\nMission start Omicron Kappa System Located in Hotep Sector\n\n*Minimum level 41+\n*Heavy space and ground combat.\n*Intended to be played solo.\n*Heavy combat for space and ground.\n*Bring SCI, ENG, and TAC officers. \n\n**STO Admiral Aaron - Building Better - Foundry Missions**",
+  "tags": [],
+  "videos": [
+   "KwcQuZuWydw"
+  ],
+  "images": [
+   "Redacted13.jpg"
+  ]
+ },
+ {
+  "id": 7184,
+  "link": "aa-invictus-s2e1",
+  "name": "AA: INVICTUS [S2-E1]",
+  "author": "Midnighttlc",
+  "crypticId": "HBATR3EE4",
+  "faction": 0,
+  "length": 3,
+  "minLevel": 1,
+  "updated": "2019-04-11",
+  "description": "INVICTUS is a storytelling foundry experience, from STO Admiral Aaron.\n\n[OOC]Mission Objective:\n\nClassified: by order of Starfleet Command.\n\nYour orders are to dock at Starbase Invictus in the Carinae Sector, Admiral Aaron will brief you on your new mission.\n\nThis assignment is critical to the Federation. Admiral Aaron has made First Contact with a new species of intelligent beings from the trans-dimensional realm. These beings have important information for the Federation that could shape the outcome of the Temporal Cold War.\n\nAlso, be informed that Admiral Aaron has reported an unexpected increase in Voth activity in that sector.  \n  \nStarfleet Command out.[/OOC]\n\n[MissionInfo]Mission Overview:\n*Minimum level 50+\n*Mission starts at the Kyana System \n*Heavy combat for space and ground combat.\n*Considerable amount of dialogue. \n*Intended to be played solo.\n*In a team, expect double the enemies.\n*Bring SCI, ENG, and TAC officers. \n*Average play time 50 minutes.[/MissionInfo]",
+  "tags": [],
+  "videos": [
+   "zfcm48SELZ8"
+  ],
+  "images": [
+   "Weapon2.jpg"
+  ]
+ },
+ {
+  "id": 7185,
+  "link": "aa-extinction-s2e2",
+  "name": "AA: EXTINCTION [S2-E2]",
+  "author": "Midnighttlc",
+  "crypticId": "HMTHTJZOE",
+  "faction": 0,
+  "length": 3,
+  "minLevel": 50,
+  "updated": "2019-04-11",
+  "description": "Extinction is the conclusion to Invictus foundry mission, from STO Admiral Aaron.\n\nPreviously on Foundry mission INVICTUS. \n\nAt the end of Invictus, the Player encounters Admiral Aaron while battling Kazon raiders in the NGC 6611 system of the Delta Quadrant. The Admiral requests the Player to accompany him on a rescue mission not sanctioned by Starfleet.\n\n[OOC]Mission Objective:\n\nYour orders are to follow Admiral Aaron to the Kyana system as he has requested. Ascertain his objectives in the Delta Quadrant and report back to Starfleet.[/OOC]\n\n[MissionInfo]Mission Overview:\n*Mission is difficult. \n*Minimum level 50+\n*Mission starts at Kyana System – Located in Delta Quadrant.\n*Heavy combat for space and ground.\n*Medium amount of plot to read. \n*Options to skip text dialogue.\n*Intended to be played solo.\n*In a team, expect double the enemies.\n*Bring SCI, ENG, and TAC officers. \n*Average play time is 60+ mins.[/MissionInfo]",
+  "tags": [],
+  "videos": [
+   "meXRk1pWy28"
+  ],
+  "images": [
+   "ExtinctionBanner.jpg"
+  ]
+ },
+ {
+  "id": 7188,
+  "link": "aa-firkins-chair-april-fools",
+  "name": "AA: Firkin's Chair [April Fools]",
+  "author": "Midnighttlc",
+  "crypticId": "HNR84GJUK",
+  "faction": 0,
+  "length": 0,
+  "minLevel": 31,
+  "updated": "2019-04-11",
+  "description": "Firkin's Chair is a unique stand alone storytelling foundry experience, from STO Admiral Aaron.\n\n[OOC]Mission Objective:\n\nClassified: by order of Starfleet Command.[/OOC]\n\n[MissionInfo]Mission Overview:\n*Minimum level 31+\n*Mission starts at Earth Space Dock - Exchange Door.\n*Heavy combat for space and ground combat.\n*Considerable amount of dialogue. \n*Intended to be played solo.\n*In a team, expect double the enemies.\n*Bring SCI, ENG, and TAC officers. \n*Average play time 10 min",
+  "tags": [],
+  "videos": [
+   "APNq_SfnQOg"
+  ],
+  "images": [
+   "FirkinsChair2.jpg"
+  ]
+ },
+ {
+  "id": 7190,
+  "link": "aa-resistance-borg",
+  "name": "AA: Resistance [BORG]",
+  "author": "Midnighttlc",
+  "crypticId": "HNP6OONY2",
+  "faction": 0,
+  "length": 1,
+  "minLevel": 41,
+  "updated": "2019-04-11",
+  "description": "[OOC]Resistance[/OOC]\n\n[OOC]Objective[/OOC]\n\nEarth is under attack by the Borg. Though they have repelled the first wave of the attack, it is highly likely that more Borg forces will resume the assault soon. We need the [ShipFullName] to assist Earth and defend it from Borg attack immediately.\n\n[MissionInfo]Go to Sol System and assist with its defense.[/MissionInfo]\n\n[OOC]Mission Starts: Earth Space Dock - Exchange Door (Located in the Exchange area of Earth Space Dock).[/OOC]\n\n[MissionInfo]Mission Overview:\n*Minimum level 41+ \n*Medium combat for space and ground.\n*Low amount of plot to read. \n*Intended to be played solo.\n*In a team, expect double the enemies.\n*Bring SCI, ENG, and TAC officers.\n*Bring a frequency remodulator. \n*Average play time is 20 mins .[/MissionInfo]",
+  "tags": [],
+  "videos": [],
+  "images": []
+ },
+ {
+  "id": 7193,
+  "link": "honor-of-orions",
+  "name": "Honor of Orions",
+  "author": "sirboulevard",
+  "crypticId": "HPVCAMDGH",
+  "faction": 1,
+  "length": 2,
+  "minLevel": 50,
+  "updated": "2019-04-10",
+  "description": "THIS IS A SEQUEL TO THE SPOTLIGHT MISSION HONOR OF FERASA, PLEASE PLAY THAT MISSION BEFORE THIS ONE.\n\nThree weeks after the Shiassi incident on Ferasa, you are called  back to Qo'nos at the request of Ambassador S'taass. Has the smoke cleared from that dark hour? Or has the darkness just started to move in?\n\nThis mission is intended for loyal KDF officers. Romulan Republic players may find dialogue inconsistant with their storyline.\n\nStarting point: A glowing door in Qo'nos' Red Light District.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Diplomacy",
+   "Orions",
+   "Klingons"
+  ],
+  "videos": [
+   "JKSL16aFg3k"
+  ],
+  "images": []
+ },
+ {
+  "id": 7194,
+  "link": "honor-of-the-empire",
+  "name": "Honor of the Empire",
+  "author": "sirboulevard",
+  "crypticId": "HAMH4P3R5",
+  "faction": 1,
+  "length": 3,
+  "minLevel": 50,
+  "updated": "2019-04-10",
+  "description": "This mission is the Finale to the three part \"Honor of\" series by sirboulevard. If you have not played \"Honor of Ferasa\" or \"Honor of Orions\" (and preferably in that order) you should do that before playing this mission.\n\nFollowing the incident with the Shiassi in the Azure Nebula, the Klingon High Council convenes to discuss the ongoing threat, only to find it knocking on their door. Win or lose, the Empire will be changed forever...\n\nThis mission is intended for loyal KDF officers. Romulan Republic players may find dialogue inconsistant with their storyline.\n\nMission also contains a very high level of difficulty. Please prepare yourself before playing.\n\nMission begins at a door way in the alley behind the Tailor on Qo'nos.",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Diplomacy",
+   "Orions",
+   "Klingons",
+   "Custom Aliens"
+  ],
+  "videos": [
+   "ZWQLrc-SBIo"
+  ],
+  "images": []
+ },
+ {
+  "id": 7196,
+  "link": "rom-nova-roma",
+  "name": "[ROM] Nova Roma",
+  "author": "sirboulevard",
+  "crypticId": "XLQATELQK",
+  "faction": 0,
+  "length": 1,
+  "minLevel": 50,
+  "updated": "2019-04-10",
+  "description": "[OOC]THIS MISSION IS INTENDED FOR ROMULAN REPUBLIC CHARACTERS ONLY. STARFLEET CHARACTERS ARE NOT WRITTEN FOR IN THIS MISSION.[/OOC]\n\nSela is missing. Hakeev is dead. The Romulan Republic has risen and the Star Empire is falling. Deliver the death blow to the Empire alongside the Republic's best and brightest and end the tyranny of the Tal Shiar.\n\n[OOC]Mission starts in the Rator System in Psi Velorum.\n\nTHIS MISSION IS INTENDED FOR ROMULAN REPUBLIC CHARACTERS ONLY[/OOC]",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Romulans",
+   "Remans"
+  ],
+  "videos": [
+   "CQ66WOR-DOs"
+  ],
+  "images": [
+   "SelasPalace.jpg",
+   "SelasThroneroom.jpg",
+   "NovaRoma.jpg",
+   "Rator3.jpg"
+  ]
+ },
+ {
+  "id": 7198,
+  "link": "aa-starbase-invictus-social-map",
+  "name": "AA: Starbase Invictus Social Map",
+  "author": "Midnighttlc",
+  "crypticId": "HBMSMG4XC",
+  "faction": 0,
+  "length": 1,
+  "minLevel": 50,
+  "updated": "2019-04-11",
+  "description": "Starbase Invictus was rebuilt after the conflict with the Voth. Its new location is on the edge of Kyana System.\n\n[MissionInfo]Starbase Invictus is a standalone Foundry Social Zone, from STO Admiral Aaron. Starbase Invictus was first introduced in the Foundry mission INVICTUS.[/MissionInfo]\n\n[OOC]Social Zone Objective:\n\nDock at Starbase Invictus the Kyana system and enjoy.[/OOC]\n\n[MissionInfo]Social Zone Overview:\n*Foundry Social Zone. \n*Minimum level 50+.\n*Mission starts at Kyana System – Located in the Delta Quadrant.\n*Optional ground combat.\n*Optional hidden dialogue.\n*Bring a Frequency Remodulator.\n*Bring a Floater Device.[/MissionInfo]",
+  "tags": [],
+  "videos": [
+   "QmcG-jQsN40"
+  ],
+  "images": [
+   "Outside.jpg"
+  ]
+ },
+ {
+  "id": 8193,
+  "link": "the-anger-in-the-sky",
+  "name": "The Anger in the Sky",
+  "author": "gethralkin1",
+  "crypticId": "J7TMTAJEU",
+  "faction": 0,
+  "length": 1,
+  "minLevel": 51,
+  "updated": "2019-04-17",
+  "description": "[MissionInfo]\"The dead call the dying, and finger at the doors.\" - XIX, A.E. Housman[/MissionInfo]\n\nPRIORITY ONE MESSAGE FROM STARFLEET COMING IN ON SECURE CHANNEL: Dyson Command has detected a Cooperative distress signal from a nebula near Jouret IV. An unusual anomaly has also been detected in the nebula and, given its proximity to the Dyson Gateway, it is imperative that your vessel approach with caution.\n\n[OOC]NOTE: Mission is STORY focused. Info in GREEN is important. Read it. It's assumed that neither you nor your character understand Klingon (though, if you can read Klingon, some dialog will enhance your experience).\n\nWARNING: Rank 51+. TEAMING NOT RECOMMENDED. Difficulty increases and players can get trapped at spawn points.[/OOC]\n\n[MissionInfo]Mission begins at Jouret IV (near Dyson Gateway). Time: 50+ minutes.[/MissionInfo]\n\n[OOC]Thanks for selecting this Foundry Mission. Your constructive comments help fix and improve the mission.[/OOC]",
+  "tags": [
+   "Story",
+   "Combat",
+   "Space",
+   "Ground",
+   "Puzzles",
+   "Diplomacy",
+   "Klingons",
+   "Borg",
+   "Federation",
+   "Undine"
+  ],
+  "videos": [
+   "5lArMw5Otag"
+  ],
+  "images": [
+   "Borg Coop Gateway.jpg",
+   "Borg Coop Rescue.jpg",
+   "Borg Cube Diplomacy.jpg",
+   "A mote to trouble.jpg",
+   "Fekrhi defeated.jpg",
+   "Danger in the valley.jpg",
+   "Force fields.jpg",
+   "Barrier Guardians.jpg",
+   "Elachi Lab.jpg",
+   "Nova burst.jpg"
+  ]
+ },
+ {
+  "id": 8194,
+  "link": "aei-lightning-in-a-bottle",
+  "name": "[AEI] Lightning in a Bottle",
+  "author": "gethralkin1",
+  "crypticId": "QTWJLSL8R",
+  "faction": 0,
+  "length": 1,
+  "minLevel": 1,
+  "updated": "2019-04-16",
+  "description": "[MissionInfo]A mysterious signal detected by the Enterprise-E crew has recently come under scrutiny when a probe left behind begins detecting unusual phenomena from a star system not far from Starbase Magellan. Your investigating crew must restore ancient tech to save the entire sector from a dangerous relic of a world lost to time and space.[/MissionInfo]\n\n\"Captain’s log, stardate 54089.6: En route to a conference at Nerendra III, we've intercepted a radio burst from Tyco 197-371. Lt. Cmdr. Data has determined it to be artificial rather than a natural phenomena, and even found patterns indicating subtext in the transmission. Tyco's second planet is believed the source. However, on arrival, we have detected no subspace activity and 197b appears to be abandoned. We are leaving a class-1 probe in the hopes that the mystery of the 'Tyco Signal' may one day be solved\" -- Capt. Jean-Luc Picard\n\n[MissionInfo]Mostly ground. REQUIRES EV suits. Jetpacks STRONGLY recommended.[/MissionInfo]",
+  "tags": [
+   "Story",
+   "Combat",
+   "Ground",
+   "Puzzles",
+   "Exploration",
+   "Custom Aliens",
+   "Federation"
+  ],
+  "videos": [],
+  "images": [
+   "Tyco 197B subterranean facility.jpg"
+  ]
+ }
+]

@@ -1,0 +1,15 @@
+---
+import Base from '../../layouts/Base.astro';
+import Row from '../../components/Row.astro';
+import { authors, groupPicture, missions, plural } from '../../lib/data';
+---
+<Base title="Authors" section="Authors" description={`The ${authors.length} authors whose missions are in the archive.`}>
+  <div class="title-row">
+    <div><h1>Authors</h1><p class="lead">{authors.length} authors, {missions.length} missions</p></div>
+    <select data-sorts="authors" aria-label="Sort by"><option value="name">Name, A to Z</option><option value="-count">Most missions</option></select>
+  </div>
+  <div class="rows three" id="authors">
+    {authors.map((a) => <Row href={`/authors/${a.slug}/`} name={a.name} detail={plural(a.missions.length, 'mission')} picture={groupPicture(a.missions)}
+      faction={a.missions.filter((m) => m.faction === 1).length > a.missions.length / 2 ? 1 : 0} data-name={a.name} data-count={a.missions.length} />)}
+  </div>
+</Base>

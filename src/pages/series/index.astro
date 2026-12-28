@@ -1,0 +1,22 @@
+---
+import Base from '../../layouts/Base.astro';
+import Row from '../../components/Row.astro';
+import { authorsLabel, collections, getMission, groupPicture, series } from '../../lib/data';
+const list = series.map((s) => ({ ...s, missions: s.parts.map(getMission) }));
+const total = list.reduce((n, s) => n + s.parts.length, 0);
+---
+<Base title="Series" section="Series" description={`${series.length} stories told over ${total} Star Trek Online Foundry missions.`}>
+  <div class="title-row">
+    <div><h1>Series</h1><p class="lead">{series.length} stories told over {total} missions</p></div>
+    <select data-sorts="series" aria-label="Sort by"><option value="name">Name, A to Z</option><option value="-count">Most parts</option></select>
+  </div>
+  <div class="rows" id="series">
+    {list.map((s) => <Row href={`/series/${s.slug}/`} name={s.name} detail={`${s.parts.length} parts ${authorsLabel(s.missions)}`} picture={groupPicture(s.missions)}
+      faction={s.missions[0].faction} segments={s.missions.map((m) => m.faction)} data-name={s.name} data-count={s.parts.length} />)}
+  </div>
+  <h2 class="spaced">Collections</h2>
+  <p class="lead">Missions that share a theme and can be read in any order.</p>
+  <div class="rows spaced-small">
+    {collections.map((c) => { const group = c.parts.map(getMission); return <Row href={`/series/${c.slug}/`} name={c.name} detail={`${c.parts.length} missions ${authorsLabel(group)}`} picture={groupPicture(group)} faction={group[0].faction} />; })}
+  </div>
+</Base>

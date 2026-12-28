@@ -1,0 +1,14 @@
+---
+// Compact row with a picture, used for series, collections and authors.
+import { emblem, pictureHtml, type CardData } from '../lib/card';
+interface Props { href: string; name: string; detail: string; picture?: CardData['image']; faction: number; segments?: number[]; [data: `data-${string}`]: string | number }
+const { href, name, detail, picture, faction, segments, ...rest } = Astro.props;
+---
+<a class={`row f${faction}`} href={href} {...rest}>
+  <div class="pic" set:html={picture ? pictureHtml(picture, faction) : `<div class="cover">${emblem(faction)}</div>`} />
+  <div class="row-text">
+    <b>{name}</b>
+    <small>{detail}</small>
+    {segments && <i class="segments" aria-hidden="true">{segments.map((f) => <i class={`f${f}`} />)}</i>}
+  </div>
+</a>

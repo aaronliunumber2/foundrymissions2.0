@@ -1,0 +1,87 @@
+---
+import Base from '../layouts/Base.astro';
+import { cardHtml, emblem, FACTIONS } from '../lib/card';
+import { authors, getMission, missions, tags, toCard, topImages, plural } from '../lib/data';
+
+const pool = topImages.map((t) => ({ image: `/images/missions/${t.image}.webp`, missions: t.missions }));
+const names = Object.fromEntries(pool.flatMap((p) => p.missions).map((l) => [l, [getMission(l).name, getMission(l).author]]));
+const first = pool.find((p) => p.missions.includes('a-thorn-for-the-gorns')) ?? pool[0];
+const [firstName, firstAuthor] = names[first.missions[0]];
+const themes = ['Story', 'Exploration', 'Diplomacy', 'Time Travel', 'Puzzles', 'Klingons', 'Romulans', 'Borg', 'Cardassians', 'Mirror Federation', 'Orions', 'Tholians'];
+const shown = themes.map((t) => tags.find((x) => x.name === t)!);
+const rest = tags.filter((t) => !themes.includes(t.name));
+const json = (value: unknown) => JSON.stringify(value).replace(/</g, '\\u003c');
+---
+<Base description={`${missions.length} player-made Star Trek Online Foundry missions by ${authors.length} authors, with their descriptions, screenshots and videos.`} image={first.image}>
+  <section class="hero">
+    <img id="hero-image" alt="" />
+    <noscript><img src={first.image} alt="" /></noscript>
+    <a class="caption" id="hero-credit" href={`/missions/${first.missions[0]}/`}>{firstName} by {firstAuthor}</a>
+    <div class="hero-text">
+      <h1>Star Trek Online Foundry Archive</h1>
+      <p>{missions.length} player-made missions by {authors.length} authors, saved from the days of the Foundry.</p>
+      <form class="hero-search" action="/missions/" role="search">
+        <input type="search" name="q" placeholder="Search missions" aria-label="Search missions" />
+        <button type="submit">Search</button>
+      </form>
+    </div>
+  </section>
+  <script type="application/json" id="hero-data" set:html={json({ pool, names })} />
+  <script is:inline>
+    // Runs before first paint. Picks a mission first, then one of its images, so missions with many images don't dominate.
+    (() => {
+      const { pool, names } = JSON.parse(document.getElementById('hero-data').textContent);
+      const pick = (list) => list[Math.floor(Math.random() * list.length)];
+      const link = pick(Object.keys(names));
+      document.getElementById('hero-image').src = pick(pool.filter((p) => p.missions.includes(link))).image;
+      const credit = document.getElementById('hero-credit');
+      credit.textContent = `${names[link][0]} by ${names[link][1]}`;
+      credit.href = `/missions/${link}/`;
+    })();
+  </script>
+
+  <section>
+    <div class="heading-row"><h2>Random missions</h2><button class="button quiet" id="shuffle" type="button" hidden>Show me others</button></div>
+    <div class="grid" id="random"><Fragment set:html={missions.slice(0, 3).map((m) => cardHtml(toCard(m))).join('')} /></div>
+  </section>
+  <script type="application/json" id="card-data" set:html={json(missions.map(toCard))} />
+
+  <section>
+    <h2>Browse by faction and theme</h2>
+    <div class="factions">
+      {FACTIONS.map((name, f) => (
+        <a class={`f${f}`} href={`/missions/?faction=${name.toLowerCase()}`}>
+          <Fragment set:html={emblem(f)} /><b>{name}</b><span>{plural(missions.filter((m) => m.faction === f).length, 'mission')}</span>
+        </a>
+      ))}
+    </div>
+    <div class="themes">
+      {shown.map((t) => <a href={`/missions/?tag=${encodeURIComponent(t.name)}`}><img src={t.icon} alt="" width="76" height="76" loading="lazy" />{t.name}<small>{t.count}</small></a>)}
+    </div>
+    <details class="more-themes">
+      <summary>See all {tags.length} tags</summary>
+      <div class="themes">
+        {rest.map((t) => <a href={`/missions/?tag=${encodeURIComponent(t.name)}`}><img src={t.icon} alt="" width="76" height="76" loading="lazy" />{t.name}<small>{t.count}</small></a>)}
+      </div>
+    </details>
+  </section>
+  <script>
+    import { cardHtml, type CardData } from '../lib/card';
+    const cards: CardData[] = JSON.parse(document.getElementById('card-data')!.textContent!);
+    const grid = document.getElementById('random')!;
+    let last = new Set<CardData>();
+    const shuffle = () => {
+      const next = new Set<CardData>();
+      while (next.size < 3) {
+        const card = cards[Math.floor(Math.random() * cards.length)];
+        if (!last.has(card)) next.add(card);
+      }
+      last = next;
+      grid.innerHTML = [...next].map((c) => cardHtml(c)).join('');
+    };
+    const button = document.getElementById('shuffle')!;
+    button.hidden = false;
+    button.addEventListener('click', shuffle);
+    shuffle();
+  </script>
+</Base>
