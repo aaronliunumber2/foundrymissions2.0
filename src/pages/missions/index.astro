@@ -41,12 +41,12 @@ const SHOWN_TAGS = 12;
         <div class="tools">
           <input type="search" name="q" id="q" form="filters" placeholder="Search missions" aria-label="Search missions" />
           <button type="button" class="button" id="open-filters" aria-expanded="false" aria-controls="filters">Filters</button>
-          <select name="sort" id="sort" form="filters" aria-label="Sort by"><option value="">Newest first</option><option value="name">Name, A to Z</option><option value="short">Shortest first</option></select>
+          <select name="sort" id="sort" form="filters" aria-label="Sort by"><option value="">Name, A to Z</option><option value="short">Shortest first</option></select>
         </div>
       </div>
       <div class="grid" id="missions">
         {missions.map((m) => (
-          <div class="cell" data-name={m.name} data-faction={FACTIONS[m.faction].toLowerCase()} data-length={m.length} data-level={m.minLevel}
+          <div class="cell" data-faction={FACTIONS[m.faction].toLowerCase()} data-length={m.length} data-level={m.minLevel}
             data-author={slugify(m.author)} data-tags={m.tags.join('|')} data-has={[imagesOf(m).length && 'images', m.videos.length && 'video'].filter(Boolean).join('|')}
             data-text={`${m.name} ${m.author} ST-${m.crypticId} ${m.tags.join(' ')} ${cleanDescription(m.description)}`.replace(/\s+/g, ' ').replace(/[’‘]/g, "'").toLowerCase()}
             set:html={cardHtml(toCard(m))} />

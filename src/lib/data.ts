@@ -7,15 +7,17 @@ import type { CardData } from './card';
 
 export interface Mission {
   id: number; link: string; name: string; author: string; crypticId: string; faction: number; length: number;
-  minLevel: number; updated: string; description: string; tags: string[]; videos: string[]; images: string[];
+  minLevel: number; description: string; tags: string[]; videos: string[]; images: string[];
 }
 export interface MissionImage { file: string; original: string; w: number; h: number; focus?: string }
 export interface Series { slug: string; name: string; parts: string[]; related?: string[]; groups?: { name: string; count: number }[] }
 interface Credit { source: string; uploader: string | null; uploaderPage?: string; uploadedByAuthor?: boolean; files: string[] }
 
-const byName = (a: string, b: string) => a.localeCompare(b, 'en', { sensitivity: 'base', numeric: true });
+/** A to Z, ignoring brackets and other punctuation at the start of a name. */
+const sortKey = (s: string) => s.replace(/^[^\p{L}\p{N}]+/u, '');
+const byName = (a: string, b: string) => sortKey(a).localeCompare(sortKey(b), 'en', { sensitivity: 'base', numeric: true });
 
-export const missions = (missionsJson as Mission[]).slice().sort((a, b) => b.updated.localeCompare(a.updated) || byName(a.name, b.name));
+export const missions = (missionsJson as Mission[]).slice().sort((a, b) => byName(a.name, b.name));
 export const series = (seriesJson.series as Series[]).slice().sort((a, b) => byName(a.name, b.name));
 export const collections = seriesJson.collections as Series[];
 const factionVersions = seriesJson.factionVersions as string[][];

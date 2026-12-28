@@ -9,7 +9,6 @@ const wide = matchMedia('(min-width: 901px)');
 let limit = PAGE;
 
 const list = (value?: string) => (value ? value.split('|') : []);
-const compareName = (a: HTMLElement, b: HTMLElement) => a.dataset.name!.localeCompare(b.dataset.name!, 'en', { numeric: true, sensitivity: 'base' });
 
 function readForm(): URLSearchParams {
   const params = new URLSearchParams();
@@ -44,9 +43,8 @@ function render(params: URLSearchParams) {
     has.every((h) => list(d.has).includes(h)) &&
     words.every((w) => d.text!.includes(w)));
 
-  const sort = params.get('sort');
-  if (sort === 'name') matches.sort(compareName);
-  if (sort === 'short') matches.sort((a, b) => Number(a.dataset.length) - Number(b.dataset.length) || compareName(a, b));
+  // The page lists missions A to Z, and sorting keeps that order for missions of the same length.
+  if (params.get('sort') === 'short') matches.sort((a, b) => Number(a.dataset.length) - Number(b.dataset.length));
 
   for (const cell of cells) cell.hidden = true;
   matches.slice(0, limit).forEach((cell) => { cell.hidden = false; });
