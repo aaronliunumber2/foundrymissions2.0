@@ -1,7 +1,7 @@
 // The playable mission: connects the rules (game.ts), the map (draw.ts) and the page.
 import { escapeHtml } from '../lib/card';
 import { Game, type Save } from './game.ts';
-import { barrierHalf, buildLayout, isBarrier, type Layout, type Point } from './layout.ts';
+import { buildLayout, crosses, isBarrier, reachOf, targetsOf, type Layout, type Point } from './layout.ts';
 import { draw, type View } from './draw.ts';
 import type { Item, Playable } from './types.ts';
 
@@ -18,6 +18,7 @@ export async function open(link: string): Promise<void> {
   if (!response?.ok) { $('start').innerHTML = '<div class="play-card"><h2>The mission could not be loaded</h2><p>Check your connection, then close this and try again.</p></div>'; return; }
   const data: Playable = await response.json();
   root.dataset.ready = 'true';
+  const targets = targetsOf(data);
 
   const canvas = $<HTMLCanvasElement>('map'), ctx = canvas.getContext('2d')!;
   const saveKey = `play:${link}`;
@@ -51,7 +52,7 @@ export async function open(link: string): Promise<void> {
     game = new Game(data, resume ? saved!.save : undefined);
     $('start').hidden = true;
     enter(resume ? saved!.at : undefined);
-    if (!resume) transition(data.acts[0], () => { running = true; changed(); });
+    if (!resume && game.map.style !== 'place') transition(data.acts[0], () => { running = true; changed(); });
     else { running = true; changed(); }
     canvas.focus();
     last = performance.now();
@@ -61,7 +62,7 @@ export async function open(link: string): Promise<void> {
   // --- Maps ---
   function enter(at?: Point) {
     act = game.act;
-    layout = buildLayout(game.map);
+    layout = buildLayout(game.map, targets);
     const spawn = game.map.items.find((i) => i.type === 'SPAWN')!;
     player = at ?? layout.nearest([spawn.x, spawn.z]);
     heading = (spawn.rot * Math.PI) / 180;
@@ -87,38 +88,34 @@ export async function open(link: string): Promise<void> {
     canvas.width = Math.round(box.width * ratio); canvas.height = Math.round(box.height * ratio);
     ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
     const small = Math.min(box.width, box.height * 1.4) < 700;
-    view.scale = game?.map.style === 'space' ? (small ? 0.5 : 0.75) : small ? 2.1 : 2.9;
+    view.scale = game?.map.style === 'place' ? 6 : game?.map.style === 'space' ? (small ? 0.5 : 0.75) : small ? 2.1 : 2.9;
   }
   new ResizeObserver(() => { if (game && root.open) resize(); }).observe(canvas);
 
-  const blocked = (a: Point, b: Point) => items.some((w) => isBarrier(w) && (a[1] - w.z) * (b[1] - w.z) <= 0 && Math.abs((a[0] + b[0]) / 2 - w.x) < barrierHalf);
-  const reach = (i: Item) => (game.map.style === 'space' ? (i.type === 'KILL' ? 190 : 95) : i.type === 'KILL' ? 42 : 17);
+  const blocked = (a: Point, b: Point) => items.some((w) => isBarrier(w) && crosses(layout.barriers.get(w.id), a, b));
+  const reach = (i: Item) => reachOf(i, game.map.style);
 
   // --- Moving ---
   function walkTo(p: Point, item: Item | null = null) {
+    if (game.map.style === 'place') return;
     // If something is in the way, walk up to it.
-    let found = layout.path(player, p, blocked);
-    if (!found) { const full = layout.path(player, p) ?? []; found = full.length ? cut(full) : []; }
-    route = found.slice(1); goal = item;
-  }
-  function cut(path: Point[]): Point[] {
-    const out: Point[] = [path[0]];
-    for (let i = 1; i < path.length; i++) {
-      const [a, b] = [path[i - 1], path[i]], n = Math.ceil(Math.hypot(a[0] - b[0], a[1] - b[1]) / 3);
-      for (let k = 1; k <= n; k++) { const q: Point = [a[0] + ((b[0] - a[0]) * k) / n, a[1] + ((b[1] - a[1]) * k) / n]; if (blocked(out.at(-1)!, q)) return out; out.push(q); }
-    }
-    return out;
+    route = layout.walk(player, p, blocked).slice(1); goal = item;
   }
   /** Where to go next: the objective, or whatever opens the way to it. */
   function lead(): Item | null {
     const targets = game.active().flatMap((o) => game.targets(o)).sort((a, b) => far(a) - far(b));
     if (!targets.length) return null;
-    if (layout.path(player, spot(targets[0]), blocked)) return targets[0];
-    return items.filter((i) => (i.type === 'ROOM_MARKER' ? !game.reached.has(i.id) : game.usable(i)?.kind === 'use') && layout.path(player, spot(i), blocked)).sort((a, b) => far(a) - far(b))[0] ?? targets[0];
+    const canReach = (i: Item) => { const p = spot(i), end = layout.walk(player, p, blocked).at(-1)!; return Math.hypot(p[0] - end[0], p[1] - end[1]) <= reach(i); };
+    const open = targets.find(canReach);
+    if (open) return open;
+    const others = items.filter((i) => (i.type === 'ROOM_MARKER' ? !game.reached.has(i.id) : ['use', 'fight'].includes(game.usable(i)?.kind ?? '')) && canReach(i));
+    // Only pick a fight when there is nothing else to try.
+    return others.sort((a, b) => Number(a.type === 'KILL') - Number(b.type === 'KILL') || far(a) - far(b))[0] ?? targets[0];
   }
   const far = (i: Item) => { const p = spot(i); return Math.hypot(p[0] - player[0], p[1] - player[1]); };
 
   function move(seconds: number) {
+    if (game.map.style === 'place') return;
     const speed = (game.map.style === 'space' ? 330 : 75) * seconds;
     let dx = Number(keys.has('right')) - Number(keys.has('left')), dz = Number(keys.has('up')) - Number(keys.has('down'));
     if (dx || dz) {
@@ -146,7 +143,7 @@ export async function open(link: string): Promise<void> {
     const free = running && !game.talking && !fight && $('panel').hidden;
     if (free) {
       move(seconds);
-      for (const i of items) if (i.type === 'ROOM_MARKER' && !game.reached.has(i.id) && Math.hypot(i.x - player[0], i.z - player[1]) <= Math.max(i.radius ?? 0, 10)) { game.reach(i); changed(); break; }
+      for (const i of items) if (i.type === 'ROOM_MARKER' && !game.reached.has(i.id) && Math.hypot(i.x - player[0], i.z - player[1]) <= reach(i)) { game.reach(i); changed(); break; }
     }
     if (fight && now - fight.start > 2600) { const foe = items.find((i) => i.id === fight!.id); fight = null; if (foe) game.use(foe); changed(); }
     const best = free ? items.filter((i) => game.usable(i) && far(i) <= reach(i)).sort((a, b) => Number(wanted.has(b.id)) - Number(wanted.has(a.id)) || far(a) - far(b))[0] ?? null : null;
@@ -179,7 +176,7 @@ export async function open(link: string): Promise<void> {
     const open = new Set(game.active().map((o) => o.id));
     $('objectives').innerHTML = game.objectives().filter((o) => o.text && (game.done.has(o.id) || open.has(o.id))).map((o) => `<li class="${game.done.has(o.id) ? 'done' : 'now'}">${escapeHtml(plain(o.text))}${game.done.has(o.id) ? '<span class="sr"> (done)</span>' : ''}</li>`).join('');
     $('objectives').querySelector('.now')?.scrollIntoView({ block: 'nearest' });
-    $('go').hidden = !running || !open.size;
+    $('go').hidden = !running || !open.size || game.map.style === 'place';
     $('leave').hidden = !(running && game.canLeave && !game.complete && staying);
     if (game.notes.length > notesShown) { notesShown = game.notes.length; $('note').textContent = plain(game.notes.at(-1)!); $('note').hidden = false; noteUntil = performance.now() + 4000; }
     if (!running) return;
@@ -203,7 +200,7 @@ export async function open(link: string): Promise<void> {
     const p = game.prompt!, options = game.choices();
     show(p.speaker, p.body, options.length ? options.map((a) => [a.text, () => { game.choose(a); changed(); }]) : [['Continue', () => { game.choose(); changed(); }]]);
   }
-  function transition(to: Playable['acts'][0], then: () => void, stay?: () => void) { show(to.entry.speaker, to.entry.body, [[to.entry.button, then], ...(stay ? [['Not yet', stay, true] as [string, () => void, boolean]] : [])]); }
+  function transition(to: Playable['acts'][0], then: () => void, stay?: () => void) { const { name, style } = data.maps[to.map]; show(to.entry.speaker, style === 'place' ? `Your next stop is ${name}.` : to.entry.body, [[to.entry.button, then], ...(stay ? [['Not yet', stay, true] as [string, () => void, boolean]] : [])]); }
   function nextMap() { transition(data.acts[game.act + 1], () => { hidePanel(); game.leave(); changed(); }, () => { staying = true; hidePanel(); changed(); }); }
   function finish() {
     write(saveKey, null); running = false; $('go').hidden = true;

@@ -11,5 +11,6 @@ export interface Action { text: string; next?: string; when?: Condition; hide?: 
 export interface Prompt { speaker: string; body: string; actions: Action[] }
 export interface Dialog { map?: string; actor?: number; objective?: number; isDefault?: boolean; when: Condition; prompts: Record<string, Prompt> }
 export interface Act { map: string; entry: { speaker: string; body: string; button: string }; steps: Step[] }
-export interface MapData { name: string; style: 'space' | 'rooms' | 'cave'; items: Item[] }
+/** A 'place' is in the normal game world. It has people to talk to but no layout, so the player stands still. */
+export interface MapData { name: string; style: 'space' | 'rooms' | 'cave' | 'place'; items: Item[] }
 export interface Playable { id: number; link: string; name: string; version: number; intro: string; acts: Act[]; maps: Record<string, MapData>; dialogs: Record<string, Dialog> }

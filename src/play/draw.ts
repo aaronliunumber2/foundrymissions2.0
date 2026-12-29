@@ -1,6 +1,6 @@
 // Draws the map on a canvas: a sensor-display view from straight above, with z pointing up the screen.
 import type { Item, MapData } from './types.ts';
-import { barrierHalf, isBarrier, isUnseen, isWall, type Layout, type Point } from './layout.ts';
+import { isBarrier, isUnseen, isWall, type Layout, type Point } from './layout.ts';
 
 export const COLORS = { bg: '#070b14', floor: '#16243a', edge: '#5f7fa8', you: '#ffcc66', person: '#66ccff', enemy: '#ff6b5e', use: '#7ee0a1', prop: '#4b6485', dim: '#7f95b1', text: '#dbe7f5' };
 export interface View { width: number; height: number; scale: number; x: number; z: number }
@@ -53,6 +53,13 @@ export function draw(ctx: CanvasRenderingContext2D, s: Scene): void {
     ctx.restore();
     ctx.font = '600 13px "Barlow Condensed", sans-serif'; ctx.fillStyle = COLORS.dim; ctx.textAlign = 'left';
     for (const r of layout.rooms) if (r.name) ctx.fillText(r.name.toUpperCase(), X(r.x0) + 10, Y(r.z1) + 20);
+  }
+
+  if (map.style === 'place') {
+    const cx = view.width / 2, cy = view.height / 2, r = Math.min(view.width * 0.44, 270);
+    const light = ctx.createRadialGradient(cx, cy, 0, cx, cy, r); light.addColorStop(0, COLORS.floor); light.addColorStop(1, 'rgba(22,36,58,0)');
+    ctx.fillStyle = light; ctx.beginPath(); ctx.arc(cx, cy, r, 0, 7); ctx.fill();
+    ctx.font = `600 ${Math.min(54, view.width / 8)}px "Barlow Condensed", sans-serif`; ctx.fillStyle = COLORS.text; ctx.textAlign = 'center'; ctx.fillText(map.name, cx, cy - 165);
   }
 
   if (s.route.length) {
@@ -150,7 +157,7 @@ function drawItem(ctx: CanvasRenderingContext2D, i: Item, s: Scene, important: b
   if (/Gas Cloud/.test(n)) { glow(ctx, 22 * scale, '185,194,106', 0.3); return 0; }
   if (/Fog|Dust|Steam/.test(n)) { glow(ctx, 24 * scale, '196,212,220', 0.22); return 0; }
   if (isWall(i)) { ctx.rotate(turn); ctx.fillStyle = '#8fb0d8'; ctx.fillRect(-20 * scale, -3, 40 * scale, 6); return 5; }
-  if (isBarrier(i)) { ctx.rotate(turn); ctx.fillStyle = `rgba(120,190,255,${0.55 + 0.25 * Math.sin(s.time / 200)})`; ctx.fillRect(-barrierHalf * 0.5 * scale, -4, barrierHalf * scale, 8); return 5; }
+  if (isBarrier(i)) { ctx.rotate(turn); ctx.fillStyle = `rgba(120,190,255,${0.55 + 0.25 * Math.sin(s.time / 200)})`; const b = s.layout.barriers.get(i.id)!; ctx.fillRect(b.from * scale, -4, (b.to - b.from) * scale, 8); return 5; }
   if (/^Mound/.test(n)) { ctx.fillStyle = '#6d5b43'; ctx.strokeStyle = '#8f7a5b'; ctx.lineWidth = 1; ctx.beginPath(); ctx.arc(0, 4, 11, Math.PI, 0); ctx.closePath(); ctx.fill(); ctx.stroke(); return 10; }
   if (/Fung|Plant/.test(n)) { ctx.strokeStyle = '#79a86b'; ctx.lineWidth = 3; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(0, 8); ctx.lineTo(0, -2); ctx.moveTo(0, 2); ctx.lineTo(-7, -6); ctx.moveTo(0, 2); ctx.lineTo(7, -6); ctx.stroke(); return 8; }
   if (/Bug Swarm/.test(n)) { for (let k = 0; k < 7; k++) { const a = next() * 7 + s.time / (400 + 300 * next()), r = 4 + next() * 12; dot(ctx, Math.cos(a) * r, Math.sin(a) * r, 1.6, '#a7a98a'); } return 0; }

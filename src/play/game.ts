@@ -65,7 +65,9 @@ export class Game {
     }
   }
 
-  visible(item: Item): boolean { return (!item.when || this.met(item.when, item.id)) && !(item.hide && this.met(item.hide, item.id)); }
+  /** Appearing and disappearing are permanent, so an objective that was in progress still counts once it is done. */
+  private triggered(c: Condition, self: number): boolean { return this.met(c, self) || (/^OBJECTIVE_(IN_PROGRESS|START)$/.test(c[0]) && c[1].some((id) => this.done.has(id))); }
+  visible(item: Item): boolean { return (!item.when || this.triggered(item.when, item.id)) && !(item.hide && this.triggered(item.hide, item.id)); }
   items(): Item[] { return this.map.items.filter((i) => this.visible(i) && !(i.type === 'KILL' && this.finished.has(i.id))); }
 
   /** The conversation this person would have now. */

@@ -2,6 +2,7 @@
 .play-box .button { width: 100%; display: flex; align-items: center; justify-content: center; gap: 10px; font-size: 24px; padding: 10px 24px; }
 .play-box svg { width: 20px; height: 20px; }
 .play-box p { color: var(--muted); font-size: 14px; margin-top: 7px; }
+.play-box .play-problem { color: var(--sand); }
 
 html:has(.player[open]) { overflow: hidden; scrollbar-gutter: auto; }
 .player { width: 100vw; height: 100dvh; max-width: none; max-height: none; border: 0; padding: 0; background: #070b14; color: var(--text); overflow: hidden; }

@@ -44,7 +44,7 @@ Everything comes from files in `src/data`, so the old database isn't needed.
 `scripts/create-mission-form.gs` creates the Google Form authors can use. Its address goes in `MISSION_FORM_URL` in `src/lib/data.ts`.
 ## Playable missions
 
-Some missions can be played in the browser from their page. `src/data/playable.json` lists them by id, with settings the export can't tell us, such as which squads are friendly.
+Every mission that has an export can be played in the browser from its page. `src/data/playable.json` lists them by id, with settings the export can't tell us, such as which squads are friendly. A `problem` is shown under the play button, for a mission that can't be finished.
 
 ```
 npm run playable   # rebuild public/play/*.json from ../MissionExports

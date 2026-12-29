@@ -8,6 +8,8 @@ import { authors, authorUrl, cleanDescription, collectionsOf, creditsOf, excerpt
 export const getStaticPaths = () => missions.map((mission) => ({ params: { link: mission.link }, props: { mission } }));
 const { mission: m } = Astro.props as { mission: Mission };
 
+const problem = (playable as Record<string, { problem?: string }>)[m.id]?.problem;
+
 const images = imagesOf(m);
 const main = images[0];
 const inSeries = seriesOf(m);
@@ -70,6 +72,7 @@ const groups = inSeries && (inSeries.series.groups ?? [{ name: '', count: inSeri
           <div class="play-box">
             <button type="button" class="button" id="play" data-link={m.link}><Fragment set:html={playIcon} />Play in browser</button>
             <p>Beta: a top-down remake of this mission</p>
+            {problem && <p class="play-problem">{problem}</p>}
           </div>
         )}
         <dl class="facts">

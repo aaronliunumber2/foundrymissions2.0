@@ -55,6 +55,8 @@ const ids = (value) => (value ?? '').split(',').map((s) => s.trim()).filter(Bool
 const localName = (value) => value.split(':')[1];
 
 // --- Converting ---
+// Places in the normal game world where a mission sends the player to talk to someone.
+const PLACES = { Dom_Bajor_Ground: 'Bajor', Crd_Ds9_Promenade_Ground: 'Deep Space 9', Klg_Qonos_Ground_02: "Qo'noS", Neu_Bar_Ground: 'Drozana Station', Kfr_Vulcan_Ground: 'Vulcan' };
 function convert(id, tree, options) {
   const mission = missions.find((m) => m.id === id);
   const story = child(tree, 'Mission');
@@ -106,7 +108,11 @@ function convert(id, tree, options) {
     const target = Number(raw(o, 'ComponentID'));
     return { id: Number(o.value), text: text(o, 'UIString'), kind: kinds[raw(components.get(target), 'Type')], targets: [target, ...ids(raw(o, 'ExtraComponentID'))], use: text(o, 'InteractText') || undefined, note: text(o, 'SuccessFloaterText') || undefined };
   };
-  const firstMap = (o) => raw(o, 'ComponentMapName') ?? all(o, 'Children').map(firstMap).find(Boolean);
+  const place = (cid) => raw(child(components.get(cid), 'Placement'), 'ExternalMap');
+  const firstMap = (o) => {
+    const target = Number(raw(o, 'ComponentID'));
+    return raw(o, 'ComponentMapName') ?? place(target) ?? place(Number(raw(components.get(target), 'ActorID'))) ?? all(o, 'Children').map(firstMap).find(Boolean);
+  };
   // Transitions are stored out of order, so the play order comes from the objectives.
   const links = all(story, 'MapLink');
   const acts = [];
@@ -121,6 +127,14 @@ function convert(id, tree, options) {
   }
 
   const maps = {};
+  // The export has no layout for these, so they are only a name and the people to talk to, side by side.
+  for (const { map: id } of acts) {
+    if (maps[id] || all(tree, 'Map').some((m) => localName(raw(m, 'Name')) === id)) continue;
+    if (!PLACES[id]) throw new Error(`Add a name for ${id} to PLACES`);
+    const people = [...components.keys()].filter((cid) => raw(components.get(cid), 'Type') === 'CONTACT' && place(cid) === id);
+    const name = (cid) => text(components.get(cid), 'VisibleName') || Object.values(dialogs).find((d) => d.actor === cid)?.prompts.root.speaker || '';
+    maps[id] = { name: PLACES[id], style: 'place', items: [{ id: 0, type: 'SPAWN', name: '', x: 0, z: 0, y: 0, rot: 0 }, ...people.map((cid, i) => ({ id: cid, type: 'CONTACT', name: name(cid), x: (i - (people.length - 1) / 2) * 14, z: 14, y: 0, rot: 180 }))] };
+  }
   for (const m of all(tree, 'Map')) {
     const mapId = localName(raw(m, 'Name'));
     if (!acts.some((a) => a.map === mapId)) continue;

@@ -4,7 +4,7 @@ For whoever continues this work. Written 2026-12-28.
 
 **The goal:** make the archived Star Trek Online Foundry missions playable in the browser, as far as the export files allow. The original game tool is gone, and these files are what's left of the missions.
 
-**Where it stands:** "The Great Escape" (mission 1) is live and playable at https://stofoundry.zorbane.com/missions/the-great-escape/. The owner wants the play button on **that mission only** for now, so that people can test it and send feedback.
+**Where it stands:** all 60 missions that have an export have a play button (owner's decision, 2026-12-28). "The Great Escape" came first and is the only one whose maps have been looked over by hand. The rest have only been tested automatically.
 
 ## Where things are
 
@@ -46,10 +46,11 @@ The mistakes that are easiest to make with this format:
 | `src/components/Play.astro`, `src/styles/play.css` | Page markup and styles |
 | `scripts/test-playable.mjs` | Plays every listed mission to the end. Run with `npm run test:play` |
 
-**Map styles.** The owner has seen and accepted these:
+**Map styles.** The owner has seen and accepted the first three, and agreed to the idea of the fourth:
 - `space`: open star field, no walls.
 - `rooms`: boxes joined by corridors with right-angle turns only. Things standing within 45 units share a room.
 - `cave`: rough, winding tunnels joining whatever was placed.
+- `place`: a stop in the normal game world, such as Qo'noS. The export has no layout for these, so the screen shows the name and the person, and the player chooses to talk. The converter finds them itself and takes the name from `PLACES`.
 
 Outdoor ground maps have no style yet and come out as `rooms`.
 
@@ -59,33 +60,27 @@ Outdoor ground maps have no style yet and come out as `rooms`.
 - Feedback goes to the owner on Discord (username Zorbane). The end of the mission and the Feedback button both say so. An earlier form that opened a GitHub issue was removed at the owner's request.
 - The default character (Captain Sam Reyes, U.S.S. Endeavour, NCC-93001) is invented. The owner was asked whether to change it and has not answered.
 
-## Trying the other missions
+## How well the missions work
 
-On 2026-12-28 the converter and the playthrough test were run on a scratch copy with all 60 missions that are in both `missions.json` and `MissionExports`.
+`npm run test:play` plays all 60. **59 play through.** A pass means the rules work and the player can get within reach of everything. It says nothing about whether a map looks right.
 
-**44 play through, 11 fail and 5 don't convert.** A pass means the rules work and everything can be reached. It says nothing about whether a map looks right, and no friendly squads had been marked.
+**The Mysteries of Pon Farr (48) can't be finished.** The prison has two floors. Height is ignored, so the force fields of both floors land in the same spot. Its `problem` setting in `playable.json` puts a warning under the play button, and the test reports it as "known".
 
-**Still failing**
+**Friendly squads are only marked in "The Great Escape".** Elsewhere allies are drawn in red and can be fought. About 160 squads in 30 missions have names that suggest they might be allies.
 
-| Problem | Missions |
-|---|---|
-| Don't convert: the first objective is in the normal game world, so it has no map | Remains of the DaiMon (10), Kai Hard (42), Mind Games (43), The Honour of Profit (47), The Mysteries of Pon Farr (48). Honor of Ferasa (2138) also has such objectives |
-| "Forcefield can be walked around": the layout doesn't close off the gap. The first three can still be finished | Ghosts of the Polmar Ree, Starfleet Experimentation, The Galaxy's Fair, Duritanium Man |
-| Can't get to an objective, probably because of a force field | AA: Adrift, Duritanium Man, Shore Leave Under Siege, The Improbable Bulk |
-| The target never appears. In Honor of Ferasa the person isn't on that map; the others weren't looked into | Honor of Ferasa, The Anger in the Sky, Wibbly Wobbly Timey Wimey |
-| The test goes round in circles; not looked into | Valley of the Shadow 1 |
+**Speed.** The biggest maps take one to two seconds to lay out on a desktop computer.
 
-[AEI] Lightning in a Bottle passes, but takes about 35 seconds to test. Not looked into.
+**Force fields.** They run at a right angle to the way they face. Fields side by side join up. A field with a `hide` condition is a gate: it divides rooms and is stretched to the walls so there is no way round. The others block only where they stand, even when they look like scenery. The owner wasn't sure about letting players through those, so they still block.
 
 ## Good next steps
 
 1. Ask the owner what playtest feedback has come in on Discord.
-2. Handle objectives in the normal game world.
-3. Before enabling a mission: mark its friendly squads, look at every map, and run the test. Raise its `version` whenever its data changes, so old saves aren't loaded.
+2. Handle maps with several floors.
+3. Go through the missions one at a time: mark friendly squads and look at every map. Raise a mission's `version` whenever its data changes, so old saves aren't loaded.
 4. Consider combining what different missions placed on the same stock map. The 303 ready-made maps use only 121 different layouts, so this could give much better floor plans. Not tried.
 5. Use asset names for better icons: `node scripts/export.mjs names` lists 458 of them.
 
-Most missions were written by other people, so consider asking the authors who can be reached before making theirs playable.
+Most missions were written by other people. If an author objects, remove their mission from `playable.json` and delete its file in `public/play`.
 
 ## Not tested
 

@@ -248,6 +248,8 @@ The game's own walls, rooms and terrain are not in the file. Only what the autho
 
 `When` and `HideWhen` are used on components, `ShowWhen` and `HideWhen` on dialog actions.
 
+On components both are permanent once triggered. Something that appears or disappears while an objective is in progress stays that way after the objective is done (confirmed by the site's owner, a Foundry author).
+
 | Trigger | Body | Fires |
 |---|---|---|
 | `MAP_START` | | Always there. The default for `When` and `ShowWhen` |
