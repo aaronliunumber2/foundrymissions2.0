@@ -54,6 +54,12 @@ export function mainPicture(m: Mission): CardData['image'] {
 /** First available picture from a group of missions. */
 export const groupPicture = (group: Mission[]) => group.map(mainPicture).find(Boolean);
 
+/** The same picture at full size, for link previews. */
+export const groupImage = (group: Mission[]) => {
+  const mission = group.find((m) => imagesOf(m).length);
+  return mission && imageUrl(mission, imagesOf(mission)[0]);
+};
+
 export const otherVersion = (m: Mission) => {
   const pair = factionVersions.find((v) => v.includes(m.link));
   return pair && getMission(pair.find((l) => l !== m.link)!);

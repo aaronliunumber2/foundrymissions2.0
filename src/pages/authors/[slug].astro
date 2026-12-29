@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { cardHtml, FACTIONS } from '../../lib/card';
-import { authors, plural, toCard } from '../../lib/data';
+import { authors, groupImage, plural, toCard } from '../../lib/data';
 
 export const getStaticPaths = () => authors.map((author) => ({ params: { slug: author.slug }, props: { author } }));
 const { author } = Astro.props as { author: (typeof authors)[number] };
@@ -10,7 +10,7 @@ const total = author.missions.length;
 const summary = counts.every(Boolean) ? `${plural(total, 'mission')}: ${counts[0]} Federation and ${counts[1]} Klingon`
   : `${plural(total, 'mission')}, ${total > 1 ? 'all ' : ''}${FACTIONS[counts[0] ? 0 : 1]}`;
 ---
-<Base title={author.name} section="Authors" description={`${plural(total, 'Star Trek Online Foundry mission')} by ${author.name}.`}>
+<Base title={author.name} section="Authors" description={`${plural(total, 'Star Trek Online Foundry mission')} by ${author.name}.`} image={groupImage(author.missions)}>
   <p class="crumbs"><a href="/authors/">Authors</a> / {author.name}</p>
   <div class="title-row">
     <div><h1>{author.name}</h1><p class="lead">{summary}</p></div>

@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import PartRow from '../../components/PartRow.astro';
-import { authorsLabel, collections, getMission, series, type Series } from '../../lib/data';
+import { authorsLabel, collections, getMission, groupImage, series, type Series } from '../../lib/data';
 
 export const getStaticPaths = () => [
   ...series.map((entry) => ({ params: { slug: entry.slug }, props: { entry, ordered: true } })),
@@ -18,7 +18,7 @@ const groups = (entry.groups ?? [{ name: '', count: parts.length }]).map((g) => 
 });
 const label = `${parts.length} ${ordered ? 'parts' : 'missions'} ${authorsLabel(parts)}`;
 ---
-<Base title={entry.name} section="Series" description={`${entry.name}: ${label}. A Star Trek Online Foundry ${ordered ? 'series' : 'collection'}.`}>
+<Base title={entry.name} section="Series" description={`${entry.name}: ${label}. A Star Trek Online Foundry ${ordered ? 'series' : 'collection'}.`} image={groupImage(parts)}>
   <p class="crumbs"><a href="/series/">Series</a> / {entry.name}</p>
   <div class="title-row"><div><h1>{entry.name}</h1><p class="lead">{label}{!ordered && ', in any order'}</p></div></div>
   {groups.map((g) => (

@@ -2,11 +2,13 @@
 import '@fontsource/barlow-condensed/latin-600.css';
 import '../styles/global.css';
 
-interface Props { title?: string; description: string; section?: string; image?: string }
-const { title, description, section, image } = Astro.props;
+interface Props { title?: string; description: string; section?: string; image?: string; preview?: boolean }
+const { title, description, section, image, preview = true } = Astro.props;
 const siteName = 'STO Foundry Archive';
 const fullTitle = title ? `${title} - ${siteName}` : 'Star Trek Online Foundry Archive';
 const url = new URL(Astro.url.pathname, Astro.site);
+// Pages without a screenshot get a picture drawn by src/pages/previews.
+const picture = image ?? (preview ? `/previews${Astro.url.pathname.replace(/\/$/, '')}.png` : undefined);
 const nav = [['Missions', '/missions/'], ['Series', '/series/'], ['Authors', '/authors/'], ['About', '/about/']];
 ---
 <!doctype html>
@@ -25,8 +27,8 @@ const nav = [['Missions', '/missions/'], ['Series', '/series/'], ['Authors', '/a
     <meta property="og:description" content={description} />
     <meta property="og:url" content={url} />
     <meta property="og:type" content="website" />
-    {image && <meta property="og:image" content={new URL(image, Astro.site)} />}
-    <meta name="twitter:card" content={image ? 'summary_large_image' : 'summary'} />
+    {picture && <meta property="og:image" content={new URL(picture, Astro.site)} />}
+    <meta name="twitter:card" content={picture ? 'summary_large_image' : 'summary'} />
   </head>
   <body>
     <a class="skip" href="#content">Skip to content</a>
