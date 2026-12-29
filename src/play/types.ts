@@ -3,7 +3,7 @@
 export type Condition = [string, number[], string[]?];
 export interface Item {
   id: number; type: string; name: string; x: number; z: number; y: number; rot: number;
-  when?: Condition; hide?: Condition; radius?: number; use?: string; friendly?: boolean; members?: [number, number][];
+  when?: Condition; hide?: Condition; radius?: number; use?: string; friendly?: boolean; idle?: boolean; members?: [number, number][];
 }
 export interface Objective { id: number; text: string; kind: 'use' | 'reach' | 'fight' | 'talk' | 'arrive'; targets: number[]; use?: string; note?: string }
 export type Step = Objective | { branches: Objective[][] };

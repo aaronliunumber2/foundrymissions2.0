@@ -4,7 +4,7 @@ import type { Item, MapData, Playable } from './types.ts';
 export type Point = [number, number];
 interface Room { items: Item[]; x0: number; x1: number; z0: number; z1: number; name?: string; doors: { x: number; z: number }[] }
 export interface Barrier { at: Point; along: Point; from: number; to: number }
-export interface Layout { barriers: Map<number, Barrier>; rooms: Room[]; corridors: Point[][]; tunnels: [Point, Point][]; spots: Point[]; width: number; walkable(x: number, z: number): boolean; path(a: Point, b: Point, blocked?: (a: Point, b: Point) => boolean): Point[] | null; nearest(p: Point): Point; walk(a: Point, b: Point, blocked: (a: Point, b: Point) => boolean): Point[] }
+export interface Layout { barriers: Map<number, Barrier>; rooms: Room[]; corridors: Point[][]; tunnels: [Point, Point][]; spots: Point[]; width: number; walkable(x: number, z: number): boolean; path(a: Point, b: Point, blocked?: (a: Point, b: Point) => boolean): Point[] | null; nearest(p: Point): Point; clear(a: Point, b: Point, blocked?: (a: Point, b: Point) => boolean): boolean; walk(a: Point, b: Point, blocked: (a: Point, b: Point) => boolean): Point[] }
 
 const CELL = 4, HALF = 8, PAD = 14, LINK = 45, WALL = 24, GAP = 3, CAVE = 13, FIELD = 17, BESIDE = 40, SPAN = 150;
 export const isWall = (i: Item) => i.type === 'OBJECT' && /^(Wall\b.*|.*\bWall( \d+)?)$/.test(i.name) && !/invisible/i.test(i.name);
@@ -180,6 +180,7 @@ export function buildLayout(map: MapData, targets: Set<number>): Layout {
   };
   const clear = (a: Point, b: Point, blocked?: (a: Point, b: Point) => boolean) => {
     if (blocked?.(a, b)) return false;
+    if (free) return true;
     const n = Math.ceil(Math.hypot(a[0] - b[0], a[1] - b[1]) / 1.5);
     for (let i = 0; i <= n; i++) {
       const x = a[0] + ((b[0] - a[0]) * i) / n, z = a[1] + ((b[1] - a[1]) * i) / n;
@@ -239,7 +240,7 @@ export function buildLayout(map: MapData, targets: Set<number>): Layout {
     };
     barriers.set(f.id, { at, along: line, from: -end(-1), to: end(1) });
   }
-  return { barriers, walk, rooms, corridors, tunnels, spots, width: map.style === 'cave' ? CAVE : HALF, walkable, path, nearest };
+  return { barriers, clear, walk, rooms, corridors, tunnels, spots, width: map.style === 'cave' ? CAVE : HALF, walkable, path, nearest };
 }
 
 export function toSegment(x: number, z: number, a: Point, b: Point): number {

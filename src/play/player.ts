@@ -151,7 +151,7 @@ export async function open(link: string): Promise<void> {
     const ease = 1 - Math.exp(-seconds * 6);
     view.x += (player[0] - view.x) * ease; view.z += (player[1] - view.z) * ease;
     const beam = fight && items.find((i) => i.id === fight!.id);
-    draw(ctx, { map: game.map, layout, items, spots, view, time: now, player, heading, targets: wanted, usable: usableIds, route, destination, fight: fight && { id: fight.id, progress: Math.min(1, (now - fight.start) / 2600) } });
+    draw(ctx, { map: game.map, layout, items, spots, view, time: now, player, heading, targets: wanted, usable: usableIds, battles, route, destination, fight: fight && { id: fight.id, progress: Math.min(1, (now - fight.start) / 2600) } });
     if (beam && Math.floor(now / 110) % 3) {
       const X = (x: number) => view.width / 2 + (x - view.x) * view.scale, Y = (z: number) => view.height / 2 - (z - view.z) * view.scale, p = spot(beam);
       ctx.strokeStyle = '#ffb060'; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(X(player[0]), Y(player[1])); ctx.lineTo(X(p[0]) + (Math.random() - 0.5) * 26, Y(p[1]) + (Math.random() - 0.5) * 26); ctx.stroke();
@@ -163,12 +163,26 @@ export async function open(link: string): Promise<void> {
   function saveSoon(now: number) { if (running && now - savedAt > 2000) { savedAt = now; write(saveKey, game.complete ? null : { version: data.version, save: game.save(), at: player }); } }
 
   // --- After anything changes ---
-  let wanted = new Set<number>(), usableIds = new Set<number>(), destination: Point | null = null;
+  /** Opposing squads near each other, who trade fire. It is only for show: the player has to finish the fight. */
+  function findBattles(): Map<number, Item> {
+    const pairs = new Map<number, Item>();
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return pairs;
+    const squads = items.filter((i) => i.type === 'KILL' && !i.idle), range = game.map.style === 'space' ? 700 : 110;
+    for (const a of squads) {
+      const p = spot(a), apart = (b: Item) => Math.hypot(spot(b)[0] - p[0], spot(b)[1] - p[1]);
+      const foe = squads.filter((b) => !b.friendly !== !a.friendly && apart(b) <= range && layout.clear(p, spot(b), blocked)).sort((b, c) => apart(b) - apart(c))[0];
+      if (foe) pairs.set(a.id, foe);
+    }
+    return pairs;
+  }
+
+  let battles = new Map<number, Item>(), wanted = new Set<number>(), usableIds = new Set<number>(), destination: Point | null = null;
   function changed() {
     if (act !== game.act) enter();
     items = game.items();
     wanted = new Set(game.active().flatMap((o) => game.targets(o)).map((i) => i.id));
     usableIds = new Set(items.filter((i) => game.usable(i)).map((i) => i.id));
+    battles = findBattles();
     const next = items.find((i) => wanted.has(i.id));
     destination = next ? spot(next) : null;
     near = null; $('use').hidden = true;

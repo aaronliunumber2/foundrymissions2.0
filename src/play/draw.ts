@@ -8,6 +8,7 @@ export interface Scene {
   map: MapData; layout: Layout; items: Item[]; spots: Map<number, Point>; view: View; time: number;
   player: Point; heading: number; targets: Set<number>; usable: Set<number>; route: Point[]; destination: Point | null;
   fight: { id: number; progress: number } | null;
+  battles: Map<number, Item>;
 }
 
 const random = (seed: number) => { let q = (Math.abs(seed) * 97 + 5) % 2147483647 || 1; return () => (q = (q * 16807) % 2147483647) / 2147483647; };
@@ -87,6 +88,25 @@ export function draw(ctx: CanvasRenderingContext2D, s: Scene): void {
     }
   }
 
+  // Each squad fires at the one it is facing, one member at a time.
+  for (const [id, foe] of s.battles) {
+    const squad = s.items.find((i) => i.id === id), at = (i: Item) => { const p = s.spots.get(i.id) ?? [i.x, i.z]; return [X(p[0]), Y(p[1])]; };
+    if (!squad) continue;
+    const [ax, ay] = at(squad), [bx, by] = at(foe);
+    if (Math.max(ax, bx) < -100 || Math.max(ay, by) < -100 || Math.min(ax, bx) > view.width + 100 || Math.min(ay, by) > view.height + 100) continue;
+    const from = members(squad, s), to = members(foe, s);
+    for (let gun = 0; gun < Math.min(3, from.length); gun++) {
+      const clock = s.time + id * 137 + gun * 610, turn = Math.floor(clock / 1500), age = (clock % 1500) / 260;
+      if (age > 1) continue;
+      const next = random(id * 31 + turn * 7 + gun); next();
+      const a = from[Math.floor(next() * from.length)], b = to[Math.floor(next() * to.length)], color = squad.friendly ? COLORS.person : COLORS.enemy;
+      const [x, y] = [bx + b[0] + (next() - 0.5) * 10, by + b[1] + (next() - 0.5) * 10];
+      ctx.globalAlpha = 1 - age; ctx.strokeStyle = color; ctx.lineWidth = 2; ctx.lineCap = 'round';
+      ctx.beginPath(); ctx.moveTo(ax + a[0], ay + a[1]); ctx.lineTo(x, y); ctx.stroke();
+      dot(ctx, x, y, 2 + age * 6, color); ctx.globalAlpha = 1;
+    }
+  }
+
   const [px, py] = [X(s.player[0]), Y(s.player[1])];
   ctx.save(); ctx.translate(px, py);
   ctx.strokeStyle = COLORS.you; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(0, 0, 17, 0, 7); ctx.stroke();
@@ -114,6 +134,12 @@ function arrow(ctx: CanvasRenderingContext2D, color: string, r: number) {
 const dot = (ctx: CanvasRenderingContext2D, x: number, y: number, r: number, color: string) => { ctx.fillStyle = color; ctx.beginPath(); ctx.arc(x, y, r, 0, 7); ctx.fill(); };
 const glow = (ctx: CanvasRenderingContext2D, r: number, rgb: string, alpha: number) => { const g = ctx.createRadialGradient(0, 0, 0, 0, 0, r); g.addColorStop(0, `rgba(${rgb},${alpha})`); g.addColorStop(1, `rgba(${rgb},0)`); ctx.fillStyle = g; ctx.fillRect(-r, -r, 2 * r, 2 * r); };
 
+/** Where each member of a squad is drawn, in pixels from its centre. */
+function members(i: Item, s: Scene): Point[] {
+  const list = i.members ?? [[i.x, i.z]], { scale } = s.view, spread = list.length > 1 ? 20 : 0;
+  return list.map(([x, z], k) => { const a = (k / list.length) * Math.PI * 2; return s.map.style === 'space' ? [Math.cos(a) * spread, Math.sin(a) * spread] : [(x - i.x) * scale, -(z - i.z) * scale]; });
+}
+
 /** Draws one thing at the origin and returns its size in pixels. */
 function drawItem(ctx: CanvasRenderingContext2D, i: Item, s: Scene, important: boolean): number {
   const { scale } = s.view, space = s.map.style === 'space', turn = (i.rot * Math.PI) / 180, n = i.name;
@@ -125,12 +151,11 @@ function drawItem(ctx: CanvasRenderingContext2D, i: Item, s: Scene, important: b
     return r;
   }
   if (i.type === 'KILL') {
-    const members = i.members ?? [[i.x, i.z]], fight = s.fight?.id === i.id ? s.fight.progress : 0, left = Math.ceil(members.length * (1 - fight));
-    members.slice(0, left).forEach(([x, z], k) => {
-      const a = (k / members.length) * Math.PI * 2, wide = members.length > 1 ? 1 : 0, spread = space ? 20 : 0;
-      const dx = space ? Math.cos(a) * spread * wide : (x - i.x) * scale, dy = space ? Math.sin(a) * spread * wide : -(z - i.z) * scale;
+    const places = members(i, s), fight = s.fight?.id === i.id ? s.fight.progress : 0, foe = s.battles.get(i.id);
+    const facing = foe ? Math.atan2(foe.x - i.x, foe.z - i.z) : i.friendly ? turn : Math.atan2(s.player[0] - i.x, s.player[1] - i.z);
+    places.slice(0, Math.ceil(places.length * (1 - fight))).forEach(([dx, dy]) => {
       ctx.save(); ctx.translate(dx, dy);
-      if (space) { ctx.rotate(i.friendly ? turn : Math.atan2(s.player[0] - i.x, s.player[1] - i.z)); arrow(ctx, i.friendly ? COLORS.person : COLORS.enemy, 10); } else dot(ctx, 0, 0, 6, i.friendly ? COLORS.person : COLORS.enemy);
+      if (space) { ctx.rotate(facing); arrow(ctx, i.friendly ? COLORS.person : COLORS.enemy, 10); } else dot(ctx, 0, 0, 6, i.friendly ? COLORS.person : COLORS.enemy);
       ctx.restore();
     });
     return space ? 28 : 18;

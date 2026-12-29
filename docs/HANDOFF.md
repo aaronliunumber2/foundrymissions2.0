@@ -30,14 +30,14 @@ The mistakes that are easiest to make with this format:
 3. `ObjectiveID -1` on a popup means the component's own `ObjectiveID`.
 4. A missing `Position` means 0, 0, 0. It does not mean "not placed".
 5. Keys repeat, so don't read blocks into a plain dictionary.
-6. Friendly and enemy squads look the same.
+6. Friendly and enemy squads look the same. Their stock squad number (`ObjectID`) tells them apart.
 7. The game's own walls and terrain are not in the file.
 
 ## How the game works
 
 | File | Job |
 |---|---|
-| `src/data/playable.json` | Which missions can be played, and settings the export can't supply: friendly squads and map styles |
+| `src/data/playable.json` | Which missions can be played, and settings the export can't supply: map styles, corrections to which squads are friendly, and known problems |
 | `scripts/build-playable.mjs` | Export to `public/play/<link>.json`. Run with `npm run playable` |
 | `src/play/types.ts` | The shape of that JSON |
 | `src/play/game.ts` | The rules: objectives, triggers, dialog, saving. No graphics |
@@ -56,6 +56,7 @@ Outdoor ground maps have no style yet and come out as `rooms`.
 
 **Decisions made so far**
 - Combat is one button and always won. The story is what matters.
+- Opposing squads near each other trade fire, for show only: just the player can defeat a squad. Only squads fight, never standalone characters. Crowds and squads playing an animation (`idle` in the JSON) stay out of it, and nothing fires if the player's device asks for reduced motion.
 - The play button is in the right sidebar, and under the title on phones. The owner turned down a large banner.
 - Feedback goes to the owner on Discord (username Zorbane). The end of the mission and the Feedback button both say so. An earlier form that opened a GitHub issue was removed at the owner's request.
 - The default character (Captain Sam Reyes, U.S.S. Endeavour, NCC-93001) is invented. The owner was asked whether to change it and has not answered.
@@ -66,7 +67,7 @@ Outdoor ground maps have no style yet and come out as `rooms`.
 
 **The Mysteries of Pon Farr (48) can't be finished.** The prison has two floors. Height is ignored, so the force fields of both floors land in the same spot. Its `problem` setting in `playable.json` puts a warning under the play button, and the test reports it as "known".
 
-**Friendly squads are only marked in "The Great Escape".** Elsewhere allies are drawn in red and can be fought. About 160 squads in 30 missions have names that suggest they might be allies.
+**Friendly squads.** The converter works out sides from `src/data/squads.json` (see FORMAT.md). A squad stays hostile if defeating it is an objective or triggers something. 185 squads whose side isn't known are also hostile; `node scripts/build-playable.mjs --unknown` lists them. To correct one, add its id to `friendly` or `hostile` for that mission in `playable.json`.
 
 **Speed.** The biggest maps take one to two seconds to lay out on a desktop computer.
 
@@ -76,7 +77,7 @@ Outdoor ground maps have no style yet and come out as `rooms`.
 
 1. Ask the owner what playtest feedback has come in on Discord.
 2. Handle maps with several floors.
-3. Go through the missions one at a time: mark friendly squads and look at every map. Raise a mission's `version` whenever its data changes, so old saves aren't loaded.
+3. Go through the missions one at a time: look at every map and settle the squads whose side isn't known. Raise a mission's `version` whenever its data changes in a way that breaks old saves.
 4. Consider combining what different missions placed on the same stock map. The 303 ready-made maps use only 121 different layouts, so this could give much better floor plans. Not tried.
 5. Use asset names for better icons: `node scripts/export.mjs names` lists 458 of them.
 

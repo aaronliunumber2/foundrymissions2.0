@@ -6,6 +6,7 @@ import { inflateRawSync } from 'node:zlib';
 
 const root = new URL('../', import.meta.url);
 const settings = JSON.parse(readFileSync(new URL('src/data/playable.json', root), 'utf8'));
+const squads = JSON.parse(readFileSync(new URL('src/data/squads.json', root), 'utf8'));
 const missions = JSON.parse(readFileSync(new URL('src/data/missions.json', root), 'utf8'));
 
 function unzip(buffer) {
@@ -55,6 +56,7 @@ const ids = (value) => (value ?? '').split(',').map((s) => s.trim()).filter(Bool
 const localName = (value) => value.split(':')[1];
 
 // --- Converting ---
+const unknown = [];
 // Places in the normal game world where a mission sends the player to talk to someone.
 const PLACES = { Dom_Bajor_Ground: 'Bajor', Crd_Ds9_Promenade_Ground: 'Deep Space 9', Klg_Qonos_Ground_02: "Qo'noS", Neu_Bar_Ground: 'Drozana Station', Kfr_Vulcan_Ground: 'Vulcan' };
 function convert(id, tree, options) {
@@ -126,6 +128,26 @@ function convert(id, tree, options) {
     acts.at(-1).steps.push(raw(o, 'Type') === 'ALL_OF' ? { branches: all(o, 'Children').map((b) => all(b, 'Children').map(objective)) } : objective(o));
   }
 
+  // Which squads are on the player's side. Needing to defeat one settles it, then the author's label, then its stock squad.
+  const side = raw(child(child(tree, 'Project'), 'RestrictionProperties'), 'Faction');
+  const needed = new Set([...acts.flatMap((a) => a.steps.flatMap((s) => (s.branches ? s.branches.flat() : [s]))).flatMap((o) => o.targets)]);
+  for (const c of components.values()) for (const n of [c, ...all(c, 'Action'), ...all(c, 'Prompt').flatMap((p) => all(p, 'Action'))]) for (const k of ['When', 'HideWhen', 'ShowWhen']) if (child(n, k)?.value === 'COMPONENT_COMPLETE') ids(raw(child(n, k), 'ComponentID')).forEach((i) => needed.add(i));
+  const isFriendly = (cid, c) => {
+    if (options.friendly?.includes(cid)) return true;
+    if (options.hostile?.includes(cid) || needed.has(cid)) return false;
+    const label = /^(frn|ext|hst)/.exec(text(c, 'VisibleName'))?.[1];
+    if (label) return label !== 'hst';
+    const stock = squads[raw(c, 'ObjectID')];
+    if (!stock) unknown.push({ mission: mission.name, map: raw(child(c, 'Placement'), 'MapName'), id: cid, name: text(c, 'VisibleName'), stock: raw(c, 'ObjectID') });
+    return stock === 'everyone' || `Allegiance_${stock}` === side;
+  };
+
+  // Crowds, extras and anyone playing an animation stay out of the fighting.
+  const isIdle = (cid, c) => {
+    const stock = squads[raw(c, 'ObjectID')];
+    return /animate|timid|chat/i.test(raw(c, 'FSMRef') ?? '') || stock === 'everyone' || /^ext/.test(text(c, 'VisibleName')) || (options.friendly?.includes(cid) && !stock);
+  };
+
   const maps = {};
   // The export has no layout for these, so they are only a name and the people to talk to, side by side.
   for (const { map: id } of acts) {
@@ -152,7 +174,7 @@ function convert(id, tree, options) {
         when: when(child(c, 'When'), cid), hide: hide(child(c, 'HideWhen'), cid),
         radius: raw(c, 'VolumeRadius') ? Math.round(Number(raw(c, 'VolumeRadius'))) : undefined,
         use: child(c, 'InteractTriggerGroup') && type !== 'ROOM_MARKER' ? text(child(c, 'InteractTriggerGroup'), 'InteractText') || 'Interact' : undefined,
-        friendly: options.friendly?.includes(cid) || undefined, members: members.length ? members : undefined,
+        friendly: (type === 'KILL' && isFriendly(cid, c)) || undefined, idle: (type === 'KILL' && isIdle(cid, c)) || undefined, members: members.length ? members : undefined,
       });
     }
     maps[mapId] = { name: text(m, 'DisplayName'), style, items };
@@ -168,3 +190,5 @@ for (const [id, options] of Object.entries(settings)) {
   writeFileSync(new URL(`public/play/${data.link}.json`, root), json);
   console.log(`${data.name}: ${data.acts.length} maps, ${Object.keys(data.dialogs).length} conversations, ${Math.round(json.length / 1024)} KB`);
 }
+console.log(`${unknown.length} squads are treated as hostile because their side isn't known`);
+if (process.argv[2] === '--unknown') console.log(JSON.stringify(unknown));
