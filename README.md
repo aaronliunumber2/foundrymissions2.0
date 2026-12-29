@@ -47,6 +47,7 @@ Everything comes from files in `src/data`, so the old database isn't needed.
 Every mission that has an export can be played in the browser from its page. `src/data/playable.json` lists them by id, with settings the export can't tell us, such as which squads are friendly. A `problem` is shown under the play button, for a mission that can't be finished.
 
 ```
+npm run squads     # rebuild the list of stock squads, docs/SQUADS.md, after correcting it
 npm run playable   # rebuild public/play/*.json from ../MissionExports
 npm run test:play  # play each one from start to finish and report where it gets stuck
 ```

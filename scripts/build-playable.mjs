@@ -137,15 +137,15 @@ function convert(id, tree, options) {
     if (options.hostile?.includes(cid) || needed.has(cid)) return false;
     const label = /^(frn|ext|hst)/.exec(text(c, 'VisibleName'))?.[1];
     if (label) return label !== 'hst';
-    const stock = squads[raw(c, 'ObjectID')];
-    // "not Klingon" says nothing about a Starfleet mission, and the other way round.
-    if (!stock || (stock.startsWith('not ') && `Allegiance_${stock.slice(4)}` !== side)) unknown.push({ mission: mission.name, map: raw(child(c, 'Placement'), 'MapName'), id: cid, name: text(c, 'VisibleName'), stock: raw(c, 'ObjectID') });
-    return stock === 'everyone' || `Allegiance_${stock}` === side;
+    const stock = squads[raw(c, 'ObjectID')]?.side;
+    // "not Klingon" and "ally of Klingon" say nothing about a Starfleet mission, and the other way round.
+    if (!stock || (/^(not|ally of) /.test(stock) && `Allegiance_${stock.split(' ').at(-1)}` !== side)) unknown.push({ mission: mission.name, map: raw(child(c, 'Placement'), 'MapName'), id: cid, name: text(c, 'VisibleName'), stock: raw(c, 'ObjectID') });
+    return stock === 'everyone' || `Allegiance_${stock?.replace('ally of ', '')}` === side;
   };
 
   // Crowds, extras and anyone playing an animation stay out of the fighting.
   const isIdle = (cid, c) => {
-    const stock = squads[raw(c, 'ObjectID')];
+    const stock = squads[raw(c, 'ObjectID')]?.side;
     return /animate|timid|chat/i.test(raw(c, 'FSMRef') ?? '') || stock === 'everyone' || /^ext/.test(text(c, 'VisibleName')) || options.bystanders?.includes(cid);
   };
 

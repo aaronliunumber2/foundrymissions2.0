@@ -217,7 +217,7 @@ One per transition onto a map.
 
 The links between groups and their members agree in both directions in every file.
 
-**A `KILL` group's side comes from its stock squad.** `ObjectID` is the number of the ready-made squad the author started from, and the mission's own side is `Faction` in `Project/RestrictionProperties`. Starfleet squads are friendly in Starfleet missions and Klingon squads in Klingon missions, whatever name or costumes they were given. The site's owner remembers it this way, and the exports agree: no known Starfleet squad is a kill target in a Starfleet mission, and no known Klingon squad in a Klingon one. The export never names the number. `scripts/build-squads.mjs` works out what it can from default names, authors' labels (`frn`, `hst`, `ext`) and kill targets, and writes `src/data/squads.json`.
+**A `KILL` group's side comes from its stock squad.** `ObjectID` is the number of the ready-made squad the author started from, and the mission's own side is `Faction` in `Project/RestrictionProperties`. Starfleet squads are friendly in Starfleet missions and Klingon squads in Klingon missions, whatever name or costumes they were given. The site's owner remembers it this way, and the exports agree: no known Starfleet squad is a kill target in a Starfleet mission, and no known Klingon squad in a Klingon one. The export never names the number. `scripts/build-squads.mjs` works out what it can from default names, authors' labels (`frn`, `hst`, `ext`) and kill targets, and writes `src/data/squads.json` and the readable [SQUADS.md](SQUADS.md).
 
 Members of a group usually stand close together. When they are spread far apart, the group seems to be walking around the map.
 

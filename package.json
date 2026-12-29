@@ -9,6 +9,7 @@
     "preview": "astro preview",
     "images": "node scripts/build-images.mjs",
     "check": "astro check",
+    "squads": "node scripts/build-squads.mjs",
     "playable": "node scripts/build-playable.mjs",
     "test:play": "node scripts/test-playable.mjs"
   },
