@@ -77,9 +77,14 @@ function convert(id, tree, options) {
   };
   const when = (node, self) => { const c = condition(node, self); return !c || c[0] === 'MAP_START' ? undefined : c; };
   const hide = (node, self) => { const c = condition(node, self); return !c || c[0] === 'MANUAL' ? undefined : c; };
+  // Characters without a name of their own go by the name of their costume, minus any number the author gave it.
+  const nameOf = (cid) => {
+    const c = components.get(cid);
+    return text(c, 'VisibleName') || (costumes.get(raw(c, 'CostumeName')) ?? '').replace(/(?<=[a-z]{3}) ?\d+$/, '');
+  };
   const speaker = (n, actor) => {
     if (text(n, 'PromptTitle')) return text(n, 'PromptTitle');
-    if (actor) return text(components.get(actor), 'VisibleName');
+    if (actor) return nameOf(actor);
     const costume = raw(n, 'PromptCostume');
     if (costume && costumes.has(costume)) return costumes.get(costume);
     const officer = raw(n, 'PromptPetCostume');
@@ -149,14 +154,17 @@ function convert(id, tree, options) {
     return /animate|timid|chat/i.test(raw(c, 'FSMRef') ?? '') || stock === 'everyone' || /^ext/.test(text(c, 'VisibleName')) || options.bystanders?.includes(cid);
   };
 
+  // The editor numbers its default names: "Klingon enemy squadron 3 - Cruiser" becomes "Klingon squadron".
+  const label = (type, name) => { const plain = name.replace(/ #\d+$/, ''); return type === 'KILL' ? plain.replace(/(?: enemy)? (squad(?:ron)?)\b.*/i, ' $1') : plain; };
+  const contactName = (cid) => nameOf(cid) || Object.values(dialogs).find((d) => d.actor === cid)?.prompts.root.speaker || '';
+
   const maps = {};
   // The export has no layout for these, so they are only a name and the people to talk to, side by side.
   for (const { map: id } of acts) {
     if (maps[id] || all(tree, 'Map').some((m) => localName(raw(m, 'Name')) === id)) continue;
     if (!PLACES[id]) throw new Error(`Add a name for ${id} to PLACES`);
     const people = [...components.keys()].filter((cid) => raw(components.get(cid), 'Type') === 'CONTACT' && place(cid) === id);
-    const name = (cid) => text(components.get(cid), 'VisibleName') || Object.values(dialogs).find((d) => d.actor === cid)?.prompts.root.speaker || '';
-    maps[id] = { name: PLACES[id], style: 'place', items: [{ id: 0, type: 'SPAWN', name: '', x: 0, z: 0, y: 0, rot: 0 }, ...people.map((cid, i) => ({ id: cid, type: 'CONTACT', name: name(cid), x: (i - (people.length - 1) / 2) * 14, z: 14, y: 0, rot: 180 }))] };
+        maps[id] = { name: PLACES[id], style: 'place', items: [{ id: 0, type: 'SPAWN', name: '', x: 0, z: 0, y: 0, rot: 0 }, ...people.map((cid, i) => ({ id: cid, type: 'CONTACT', name: contactName(cid), x: (i - (people.length - 1) / 2) * 14, z: 14, y: 0, rot: 180 }))] };
   }
   for (const m of all(tree, 'Map')) {
     const mapId = localName(raw(m, 'Name'));
@@ -171,7 +179,7 @@ function convert(id, tree, options) {
       const [x, y, z] = (raw(place, 'Position') ?? '0,0,0').split(',').map((n) => Math.round(Number(n) * 10) / 10);
       const members = ids(raw(c, 'ChildIDs')).map((n) => raw(child(components.get(n), 'Placement'), 'Position')).filter(Boolean).map((p) => p.split(',').map((n) => Math.round(Number(n) * 10) / 10)).map((p) => [p[0], p[2]]);
       items.push({
-        id: cid, type, name: text(c, 'VisibleName').replace(/ #\d+$/, '').replace(type === 'KILL' ? /(?: enemy)? (squad(?:ron)?)\b.*/i : /$^/, ' $1'), x, z, y, rot: Math.round(Number(raw(place, 'Rotation') ?? 0)),
+        id: cid, type, name: type === 'CONTACT' ? label(type, contactName(cid)) : label(type, text(c, 'VisibleName')), x, z, y, rot: Math.round(Number(raw(place, 'Rotation') ?? 0)),
         when: when(child(c, 'When'), cid), hide: hide(child(c, 'HideWhen'), cid),
         radius: raw(c, 'VolumeRadius') ? Math.round(Number(raw(c, 'VolumeRadius'))) : undefined,
         use: child(c, 'InteractTriggerGroup') && type !== 'ROOM_MARKER' ? text(child(c, 'InteractTriggerGroup'), 'InteractText') || 'Interact' : undefined,

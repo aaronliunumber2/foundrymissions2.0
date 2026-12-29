@@ -1,10 +1,10 @@
 # STO Foundry exports: handoff
 
-For whoever continues this work. Written 2026-12-28.
+For whoever continues this work. Written 2026-12-28, updated 2026-12-29.
 
 **The goal:** make the archived Star Trek Online Foundry missions playable in the browser, as far as the export files allow. The original game tool is gone, and these files are what's left of the missions.
 
-**Where it stands:** all 60 missions that have an export have a play button (owner's decision, 2026-12-28). "The Great Escape" came first and is the only one whose maps have been looked over by hand. The rest have only been tested automatically.
+**Where it stands:** all 74 missions on the site that have an export have a play button (the first 60 by the owner's decision, 2026-12-28; 14 by Gorgonops added 2026-12-29). "The Great Escape" came first and is the only one whose maps have been looked over by hand. The rest have only been tested automatically.
 
 ## Where things are
 
@@ -14,6 +14,7 @@ For whoever continues this work. Written 2026-12-28.
 | Stock squads: what each number is, and its side | [SQUADS.md](SQUADS.md). Corrections go in `src/data/squad-corrections.json` |
 | Tool for reading and checking exports | [scripts/export.mjs](../scripts/export.mjs) |
 | The exports | `../MissionExports/<mission id>/exports/export.zip` |
+| Exports of missions that aren't on the site yet | `../MissionExports/not-on-site/<name>/exports/export.zip` (4 by Gorgonops) |
 | The site and the game | This repository |
 | Early map drawings and screenshots | `../mockups/playable-maps`, `../mockups/play*.png` |
 | The old site and its parser | `../foundrymissions` (see FORMAT.md for its mistakes) |
@@ -33,6 +34,8 @@ The mistakes that are easiest to make with this format:
 5. Keys repeat, so don't read blocks into a plain dictionary.
 6. Friendly and enemy squads look the same. Their stock squad number (`ObjectID`) tells them apart.
 7. The game's own walls and terrain are not in the file.
+8. A character without a `VisibleName` goes by the `DisplayName` of their costume.
+9. A stock map with "cave" in its name may hold a ship or station the author built inside it. Set those to `rooms` in `mapStyles`.
 
 ## How the game works
 
@@ -64,15 +67,15 @@ Outdoor ground maps have no style yet and come out as `rooms`.
 
 ## How well the missions work
 
-`npm run test:play` plays all 60. **59 play through.** A pass means the rules work and the player can get within reach of everything. It says nothing about whether a map looks right.
+`npm run test:play` plays all 74. **73 play through.** A pass means the rules work and the player can get within reach of everything. It says nothing about whether a map looks right.
 
 **The Mysteries of Pon Farr (48) can't be finished.** The prison has two floors. Height is ignored, so the force fields of both floors land in the same spot. Its `problem` setting in `playable.json` puts a warning under the play button, and the test reports it as "known".
 
-**Friendly squads.** The converter works out sides from `src/data/squads.json` (see FORMAT.md). A squad stays hostile if defeating it is an objective or triggers something. 158 squads whose side isn't known are also hostile; `node scripts/build-playable.mjs --unknown` lists them. To correct one, add its id to `friendly`, `bystanders` (friendly, but never fights) or `hostile` for that mission in `playable.json`.
+**Friendly squads.** The converter works out sides from `src/data/squads.json` (see FORMAT.md). A squad stays hostile if defeating it is an objective or triggers something. 163 squads whose side isn't known are also hostile; `node scripts/build-playable.mjs --unknown` lists them. To correct one, add its id to `friendly`, `bystanders` (friendly, but never fights) or `hostile` for that mission in `playable.json`.
 
 **Speed.** The biggest maps take one to two seconds to lay out on a desktop computer.
 
-**Force fields.** They run at a right angle to the way they face. Fields side by side join up. A field with a `hide` condition is a gate: it divides rooms and is stretched to the walls so there is no way round. The others block only where they stand, even when they look like scenery. The owner wasn't sure about letting players through those, so they still block.
+**Force fields.** They run at a right angle to the way they face. Fields side by side join up. A field with a `hide` condition is a gate: it divides rooms and is stretched to the walls, however far, so there is no way round. The others block only where they stand, even when they look like scenery. The owner wasn't sure about letting players through those, so they still block.
 
 ## Good next steps
 

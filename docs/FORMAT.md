@@ -193,7 +193,7 @@ One per transition onto a map.
 
 | Field | Meaning |
 |---|---|
-| `VisibleName` | Label (optional). Either typed by the author, or apparently filled in by the editor as `<asset name> #<n>`, such as `Asteroid - Rock XL 01 #1` |
+| `VisibleName` | Label (optional). Either typed by the author, or apparently filled in by the editor as `<asset name> #<n>`, such as `Asteroid - Rock XL 01 #1`. A character without one goes by the `DisplayName` of their costume |
 | `Placement` | Where it is |
 | `MapType` | `PREFAB_GROUND`, `PREFAB_INTERIOR`, `PREFAB_SPACE`, `SPACE`, `GROUND`, `INTERIOR`. Absent when not on a custom map |
 | `When`, `HideWhen` | When it appears and disappears. Dialog trees have no `HideWhen` |

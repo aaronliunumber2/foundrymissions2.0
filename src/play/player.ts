@@ -146,7 +146,7 @@ export async function open(link: string): Promise<void> {
       for (const i of items) if (i.type === 'ROOM_MARKER' && !game.reached.has(i.id) && Math.hypot(i.x - player[0], i.z - player[1]) <= reach(i)) { game.reach(i); changed(); break; }
     }
     if (fight && now - fight.start > 2600) { const foe = items.find((i) => i.id === fight!.id); fight = null; if (foe) game.use(foe); changed(); }
-    const best = free ? items.filter((i) => game.usable(i) && far(i) <= reach(i)).sort((a, b) => Number(wanted.has(b.id)) - Number(wanted.has(a.id)) || far(a) - far(b))[0] ?? null : null;
+    const best = free ? items.filter((i) => game.usable(i) && far(i) <= reach(i)).sort((a, b) => Number(b === goal) - Number(a === goal) || Number(wanted.has(b.id)) - Number(wanted.has(a.id)) || far(a) - far(b))[0] ?? null : null;
     if (best !== near) { near = best; const what = near && game.usable(near); $('use').hidden = !what; if (what) $('use-text').textContent = plain(what.text); }
     const ease = 1 - Math.exp(-seconds * 6);
     view.x += (player[0] - view.x) * ease; view.z += (player[1] - view.z) * ease;

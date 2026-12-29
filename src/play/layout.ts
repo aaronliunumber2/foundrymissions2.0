@@ -6,7 +6,7 @@ interface Room { items: Item[]; x0: number; x1: number; z0: number; z1: number; 
 export interface Barrier { at: Point; along: Point; from: number; to: number }
 export interface Layout { barriers: Map<number, Barrier>; rooms: Room[]; corridors: Point[][]; tunnels: [Point, Point][]; spots: Point[]; width: number; walkable(x: number, z: number): boolean; path(a: Point, b: Point, blocked?: (a: Point, b: Point) => boolean): Point[] | null; nearest(p: Point): Point; clear(a: Point, b: Point, blocked?: (a: Point, b: Point) => boolean): boolean; walk(a: Point, b: Point, blocked: (a: Point, b: Point) => boolean): Point[] }
 
-const CELL = 4, HALF = 8, PAD = 14, LINK = 45, WALL = 24, GAP = 3, CAVE = 13, FIELD = 17, BESIDE = 40, SPAN = 150;
+const CELL = 4, HALF = 8, PAD = 14, LINK = 45, WALL = 24, GAP = 3, CAVE = 13, FIELD = 17, BESIDE = 40, SPAN = 150, REACH = 800;
 export const isWall = (i: Item) => i.type === 'OBJECT' && /^(Wall\b.*|.*\bWall( \d+)?)$/.test(i.name) && !/invisible/i.test(i.name);
 export const isBarrier = (i: Item) => i.type === 'OBJECT' && /^Force ?field/i.test(i.name) && !/console/i.test(i.name);
 export const isUnseen = (i: Item) => /invisible/i.test(i.name);
@@ -230,12 +230,12 @@ export function buildLayout(map: MapData, targets: Set<number>): Layout {
   const barriers = new Map<number, Barrier>(), fields = items.filter(isBarrier);
   for (const f of fields) {
     const at: Point = [f.x, f.z], line = along(f);
-    const beside = fields.filter((o) => o !== f && Math.abs(measure(along(o), [0, 0], line)[1]) < 0.1).map((o) => measure([o.x, o.z], at, line)).filter(([t, d]) => Math.abs(d) < 3 && Math.abs(t) > 1).map(([t]) => t);
+    const beside = fields.filter((o) => o !== f && Math.abs(measure(along(o), [0, 0], line)[1]) < 0.1).map((o) => measure([o.x, o.z], at, line)).filter(([t, d]) => Math.abs(d) < 3 && Math.abs(t) > 4).map(([t]) => t);
     const end = (side: 1 | -1) => {
       const next = Math.min(...beside.map((t) => t * side).filter((t) => t > 0));
       if (next <= BESIDE) return next / 2;
       let t = FIELD;
-      if (isGate(f) && !free && walkable(...at)) while (t < Math.min(SPAN, next / 2) && walkable(at[0] + line[0] * side * t, at[1] + line[1] * side * t)) t += 2;
+      if (isGate(f) && !free) while (t < Math.min(REACH, next / 2) && walkable(at[0] + line[0] * side * t, at[1] + line[1] * side * t)) t += 2;
       return t;
     };
     barriers.set(f.id, { at, along: line, from: -end(-1), to: end(1) });

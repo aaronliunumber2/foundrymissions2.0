@@ -80,11 +80,12 @@ export class Game {
   /** What the player can do with something, if anything. */
   usable(item: Item): Usable | null {
     if (item.type === 'KILL') return item.friendly || this.finished.has(item.id) ? null : { text: `Engage ${item.name || 'enemies'}`, kind: 'fight' };
-    if (this.dialogFor(item.id)) return { text: `Talk to ${item.name || 'them'}`, kind: 'talk' };
+    const examine = item.use && item.use !== 'Interact' ? item.use : item.name ? `Examine ${item.name}` : 'Interact';
+    if (this.dialogFor(item.id)) return { text: item.type === 'CONTACT' ? `Talk to ${item.name || 'them'}` : examine, kind: 'talk' };
     if (this.finished.has(item.id)) return null;
     const objective = this.active().find((o) => o.kind === 'use' && o.targets.includes(item.id));
     if (objective) return { text: objective.use ?? 'Interact', kind: 'use' };
-    return item.use ? { text: item.use === 'Interact' && item.name ? `Examine ${item.name}` : item.use, kind: 'use' } : null;
+    return item.use ? { text: examine, kind: 'use' } : null;
   }
 
   /** The things that would complete an objective: people for conversations, otherwise its own targets. */
