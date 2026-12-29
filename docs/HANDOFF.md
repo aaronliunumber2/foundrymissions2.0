@@ -67,7 +67,7 @@ Outdoor ground maps have no style yet and come out as `rooms`.
 
 **The Mysteries of Pon Farr (48) can't be finished.** The prison has two floors. Height is ignored, so the force fields of both floors land in the same spot. Its `problem` setting in `playable.json` puts a warning under the play button, and the test reports it as "known".
 
-**Friendly squads.** The converter works out sides from `src/data/squads.json` (see FORMAT.md). A squad stays hostile if defeating it is an objective or triggers something. 185 squads whose side isn't known are also hostile; `node scripts/build-playable.mjs --unknown` lists them. To correct one, add its id to `friendly` or `hostile` for that mission in `playable.json`.
+**Friendly squads.** The converter works out sides from `src/data/squads.json` (see FORMAT.md). A squad stays hostile if defeating it is an objective or triggers something. 154 squads whose side isn't known are also hostile; `node scripts/build-playable.mjs --unknown` lists them. To correct one, add its id to `friendly`, `bystanders` (friendly, but never fights) or `hostile` for that mission in `playable.json`.
 
 **Speed.** The biggest maps take one to two seconds to lay out on a desktop computer.
 

@@ -133,19 +133,20 @@ function convert(id, tree, options) {
   const needed = new Set([...acts.flatMap((a) => a.steps.flatMap((s) => (s.branches ? s.branches.flat() : [s]))).flatMap((o) => o.targets)]);
   for (const c of components.values()) for (const n of [c, ...all(c, 'Action'), ...all(c, 'Prompt').flatMap((p) => all(p, 'Action'))]) for (const k of ['When', 'HideWhen', 'ShowWhen']) if (child(n, k)?.value === 'COMPONENT_COMPLETE') ids(raw(child(n, k), 'ComponentID')).forEach((i) => needed.add(i));
   const isFriendly = (cid, c) => {
-    if (options.friendly?.includes(cid)) return true;
+    if (options.friendly?.includes(cid) || options.bystanders?.includes(cid)) return true;
     if (options.hostile?.includes(cid) || needed.has(cid)) return false;
     const label = /^(frn|ext|hst)/.exec(text(c, 'VisibleName'))?.[1];
     if (label) return label !== 'hst';
     const stock = squads[raw(c, 'ObjectID')];
-    if (!stock) unknown.push({ mission: mission.name, map: raw(child(c, 'Placement'), 'MapName'), id: cid, name: text(c, 'VisibleName'), stock: raw(c, 'ObjectID') });
+    // "not Klingon" says nothing about a Starfleet mission, and the other way round.
+    if (!stock || (stock.startsWith('not ') && `Allegiance_${stock.slice(4)}` !== side)) unknown.push({ mission: mission.name, map: raw(child(c, 'Placement'), 'MapName'), id: cid, name: text(c, 'VisibleName'), stock: raw(c, 'ObjectID') });
     return stock === 'everyone' || `Allegiance_${stock}` === side;
   };
 
   // Crowds, extras and anyone playing an animation stay out of the fighting.
   const isIdle = (cid, c) => {
     const stock = squads[raw(c, 'ObjectID')];
-    return /animate|timid|chat/i.test(raw(c, 'FSMRef') ?? '') || stock === 'everyone' || /^ext/.test(text(c, 'VisibleName')) || (options.friendly?.includes(cid) && !stock);
+    return /animate|timid|chat/i.test(raw(c, 'FSMRef') ?? '') || stock === 'everyone' || /^ext/.test(text(c, 'VisibleName')) || options.bystanders?.includes(cid);
   };
 
   const maps = {};
