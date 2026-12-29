@@ -81,8 +81,9 @@ footer { background: var(--raised); border-radius: 0 0 0 32px; padding: 16px 32p
 .author { color: #a9b4c5; font-size: 15px; }
 .meta { display: flex; flex-wrap: wrap; gap: 2px 14px; align-items: center; color: var(--muted); font-size: 14px; margin-top: 6px; }
 .faction-icon { width: 20px; height: 20px; }
-.has-video { display: flex; gap: 4px; align-items: center; color: var(--sand); }
-.card .has-video { margin-left: auto; }
+.labels { display: flex; gap: 12px; color: var(--sand); }
+.label { display: flex; gap: 4px; align-items: center; }
+.card .labels { margin-left: auto; }
 .part { color: var(--link); font-size: 14px; margin-top: 4px; }
 
 /* Home */

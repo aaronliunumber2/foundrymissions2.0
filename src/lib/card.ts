@@ -8,6 +8,7 @@ export interface CardData {
   length: number;
   minLevel: number;
   video: boolean;
+  playable: boolean;
   part?: string;
   image?: { src: string; whole: boolean; focus?: string };
 }
@@ -26,6 +27,8 @@ const EMBLEMS = [
 export const emblem = (faction: number) => EMBLEMS[faction];
 export const playIcon = '<svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M7 4l13 8-13 8z"/></svg>';
 
+const gameIcon = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M7 6h10a6 6 0 0 1 0 12c-1.8 0-2.8-2-4-2h-2c-1.2 0-2.2 2-4 2A6 6 0 0 1 7 6Zm0 3v2H5v2h2v2h2v-2h2v-2H9V9Zm8.5 3a1.3 1.3 0 1 0 0 2.6 1.3 1.3 0 0 0 0-2.6Zm2.5-3a1.3 1.3 0 1 0 0 2.6A1.3 1.3 0 0 0 18 9Z"/></svg>';
+
 /** Fills its container; banners and posters are shown whole over a blurred copy. */
 export function pictureHtml(image: CardData['image'], faction: number, label = ''): string {
   if (!image) return `<div class="cover">${emblem(faction)}${label ? `<span>${escapeHtml(label)}</span>` : ''}</div>`;
@@ -35,10 +38,11 @@ export function pictureHtml(image: CardData['image'], faction: number, label = '
   return `${blur}<img class="art${image.whole ? ' whole' : ''}" src="${src}" alt="" loading="lazy" decoding="async"${focus}>`;
 }
 
-export function metaHtml(m: Pick<CardData, 'faction' | 'length' | 'minLevel' | 'video'>): string {
+export function metaHtml(m: Pick<CardData, 'faction' | 'length' | 'minLevel' | 'video' | 'playable'>): string {
   const faction = FACTIONS[m.faction];
+  const labels = (m.playable ? `<span class="label">${gameIcon}Playable</span>` : '') + (m.video ? `<span class="label">${playIcon}Video</span>` : '');
   return `<p class="meta"><img class="faction-icon" src="/icons/${faction.toLowerCase()}.png" alt="${faction}" width="20" height="20">` +
-    `<span>${LENGTHS[m.length]}</span><span>${levelLabel(m.minLevel)}</span>${m.video ? `<span class="has-video">${playIcon}Video</span>` : ''}</p>`;
+    `<span>${LENGTHS[m.length]}</span><span>${levelLabel(m.minLevel)}</span>${labels && `<span class="labels">${labels}</span>`}</p>`;
 }
 
 export function cardHtml(m: CardData, showAuthor = true): string {

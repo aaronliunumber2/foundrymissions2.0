@@ -3,6 +3,7 @@ import imagesJson from '../data/images.json';
 import seriesJson from '../data/series.json';
 import topImagesJson from '../data/top-images.json';
 import creditsJson from '../data/credits.json';
+import playableJson from '../data/playable.json';
 import type { CardData } from './card';
 
 export interface Mission {
@@ -70,11 +71,13 @@ export function seriesOf(m: Mission) {
 export const collectionsOf = (m: Mission) => collections.filter((c) => c.parts.includes(m.link));
 export const relatedSeriesOf = (m: Mission) => series.find((s) => s.related?.includes(m.link));
 
+export const isPlayable = (m: Mission) => String(m.id) in playableJson;
+
 export function toCard(m: Mission): CardData {
   const s = seriesOf(m);
   return {
     link: m.link, name: m.name, author: m.author, crypticId: m.crypticId, faction: m.faction, length: m.length, minLevel: m.minLevel,
-    video: m.videos.length > 0, part: s && `${s.series.name}, part ${s.index + 1} of ${s.parts.length}`, image: mainPicture(m),
+    video: m.videos.length > 0, playable: isPlayable(m), part: s && `${s.series.name}, part ${s.index + 1} of ${s.parts.length}`, image: mainPicture(m),
   };
 }
 

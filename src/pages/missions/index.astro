@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { cardHtml, FACTIONS, LENGTHS } from '../../lib/card';
-import { authors, cleanDescription, imagesOf, missions, slugify, tags, toCard } from '../../lib/data';
+import { authors, cleanDescription, imagesOf, isPlayable, missions, slugify, tags, toCard } from '../../lib/data';
 
 const count = (test: (m: (typeof missions)[number]) => boolean) => missions.filter(test).length;
 const levels = [...new Set(missions.map((m) => m.minLevel))].sort((a, b) => a - b).filter((l) => l > 1);
@@ -11,6 +11,9 @@ const SHOWN_TAGS = 12;
   <div class="browse">
     <form class="filters" id="filters" action="/missions/">
       <h2 class="filters-title">Filters</h2>
+      <fieldset><legend>Play</legend>
+        <label class="option"><input type="checkbox" name="has" value="playable" />Playable<em>{count(isPlayable)}</em></label>
+      </fieldset>
       <fieldset><legend>Faction</legend>
         {FACTIONS.map((name, f) => <label class="option"><input type="checkbox" name="faction" value={name.toLowerCase()} /><img class="faction-icon" src={`/icons/${name.toLowerCase()}.png`} alt="" width="20" height="20" />{name}<em>{count((m) => m.faction === f)}</em></label>)}
       </fieldset>
@@ -47,7 +50,7 @@ const SHOWN_TAGS = 12;
       <div class="grid" id="missions">
         {missions.map((m) => (
           <div class="cell" data-faction={FACTIONS[m.faction].toLowerCase()} data-length={m.length} data-level={m.minLevel}
-            data-author={slugify(m.author)} data-tags={m.tags.join('|')} data-has={[imagesOf(m).length && 'images', m.videos.length && 'video'].filter(Boolean).join('|')}
+            data-author={slugify(m.author)} data-tags={m.tags.join('|')} data-has={[imagesOf(m).length && 'images', m.videos.length && 'video', isPlayable(m) && 'playable'].filter(Boolean).join('|')}
             data-text={`${m.name} ${m.author} ${m.crypticId && `ST-${m.crypticId}`} ${m.tags.join(' ')} ${cleanDescription(m.description)}`.replace(/\s+/g, ' ').replace(/[’‘]/g, "'").toLowerCase()}
             set:html={cardHtml(toCard(m))} />
         ))}

@@ -1,6 +1,6 @@
 ---
 import { metaHtml, pictureHtml } from '../lib/card';
-import { excerpt, mainPicture, missionUrl, type Mission } from '../lib/data';
+import { excerpt, isPlayable, mainPicture, missionUrl, type Mission } from '../lib/data';
 interface Props { mission: Mission; number?: number }
 const { mission: m, number } = Astro.props;
 const picture = mainPicture(m);
@@ -12,6 +12,6 @@ const picture = mainPicture(m);
     <h3>{m.name}</h3>
     <p class="author">{m.author}</p>
     <p>{excerpt(m, 230)}</p>
-    <Fragment set:html={metaHtml({ ...m, video: m.videos.length > 0 })} />
+    <Fragment set:html={metaHtml({ ...m, video: m.videos.length > 0, playable: isPlayable(m) })} />
   </div>
 </a>
