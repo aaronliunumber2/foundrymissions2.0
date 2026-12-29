@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import { authors, imageCount, MISSION_FORM_URL, missions, videoCount } from '../lib/data';
+import playable from '../data/playable.json';
 const stats = [[missions.length, 'missions'], [authors.length, 'authors'], [imageCount, 'screenshots and banners'], [videoCount, 'videos']];
 ---
 <Base title="About" section="About" description="What the Star Trek Online Foundry was, and what this archive keeps.">
@@ -13,7 +14,7 @@ const stats = [[missions.length, 'missions'], [authors.length, 'authors'], [imag
       <h2>What is this site?</h2>
       <p>This archive began as FoundryMissions.com, a catalog where authors listed their missions and players searched for something new to play. It has been rebuilt as a permanent record of those missions and the people who made them.</p>
       <h2>Can I still play these missions?</h2>
-      <p>No. They can’t be played in the game any more. What remains here are the descriptions, screenshots and videos their authors shared.</p>
+      <p>Not in the game. But {Object.keys(playable).length} of them can be played here in your browser, in a simplified version rebuilt from their authors’ exported files. Look for the Playable label on the <a class="link" href="/missions/">Missions page</a>.</p>
       <h2>Is every Foundry mission here?</h2>
       <p>No. Only missions that were added to FoundryMissions.com, or sent in by their authors since, are included. Many more were published in the game.</p>
       <h2 id="contribute">Can I add a mission, images or a correction?</h2>
