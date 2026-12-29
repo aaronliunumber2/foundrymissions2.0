@@ -19,8 +19,8 @@ interface Credit { source?: string; uploader: string; uploaderPage?: string; upl
 const sortKey = (s: string) => s.replace(/^[^\p{L}\p{N}]+/u, '');
 const byName = (a: string, b: string) => sortKey(a).localeCompare(sortKey(b), 'en', { sensitivity: 'base', numeric: true });
 
-/** The Google Form for new missions. The About page shows a button for it once this is filled in. */
-export const MISSION_FORM_URL: string = '';
+/** The Google Form for new missions. The About page links to it, or shows no button if this is empty. */
+export const MISSION_FORM_URL: string = 'https://docs.google.com/forms/d/e/1FAIpQLSeQWCJzXbZl-DkZeeI41a-xX4VWtuLt4OuFRqcKBO0F1GCq3w/viewform';
 
 export const missions = (missionsJson as Mission[]).slice().sort((a, b) => byName(a.name, b.name));
 export const series = (seriesJson.series as Series[]).slice().sort((a, b) => byName(a.name, b.name));
